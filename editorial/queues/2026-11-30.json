@@ -3,7 +3,7 @@
   "edition_type": "weekly",
   "coverage_start_hkt": "2026-11-23T00:00:00+08:00",
   "coverage_end_hkt": "2026-11-29T23:59:59+08:00",
-  "updated_at_hkt": "2026-11-30T07:26:51+08:00",
+  "updated_at_hkt": "2026-11-30T07:28:23+08:00",
   "candidate_count": 41,
   "publication_floor": 15,
   "items": [
@@ -683,10 +683,13 @@
       "next_action": "Reusable complete packet; include in weekly edition after final snapshot checks."
     }
   ],
-  "next_action": "Submit approved weekly packet and scoped compatibility changes to main, then inspect actual CI/live receipt.",
+  "next_action": "Inspect this actual run; repair only a concrete failed step or wait for deploy/live byte acceptance and shared receipt. Do not resend or send email.",
   "approved_count": 15,
   "held_count": 0,
   "rejected_count": 7,
   "reserve_count": 19,
-  "stage": "15 COMPLETE APPROVALS — WEEKLY COMPATIBILITY CHECKS"
+  "stage": "CI_RUNNING",
+  "workflow_run_id": 46323444783,
+  "workflow_run_url": "https://github.com/carriehw/ai-marketing-daily/actions/runs/46323444783",
+  "submitted_main_sha": "4fe390d885d5e27167d772426167b5d4bb2bf6bf"
 }
