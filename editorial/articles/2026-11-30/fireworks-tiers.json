@@ -1,0 +1,193 @@
+{
+  "edition_date_hkt": "2026-11-30",
+  "state": "APPROVED",
+  "article": {
+    "title": "Fireworks分開即時與背景推理：DeepSeek加速檔正式提供，Spot不保可用",
+    "title_en": "Fireworks expands inference tiers: DeepSeek Ultra-fast GA and best-effort Spot",
+    "summary": "Fireworks在11月24至25日更新推理檔位：DeepSeek Ultra-fast正式提供，Kimi版本仍為preview；GLM5.3新增較便宜的Spot，但沒有可用性保證。",
+    "summary_en": "Fireworks’ November 24–25 updates make DeepSeek Ultra-fast generally available, keep the Kimi variant in preview, and add cheaper but best-effort GLM 5.3 Spot access.",
+    "highlights": [
+      "DeepSeek加速檔仍有價格溢價，不是另一個更強模型。",
+      "Spot價格為Standard一半，限Tier3+及Enterprise，亦不自動回退。"
+    ],
+    "highlights_en": [
+      "DeepSeek’s speed tier retains premium pricing and is not a different model.",
+      "Spot costs half Standard, is limited to Tier 3+ and Enterprise, and has no automatic fallback."
+    ],
+    "why": "編輯推論：同一供應商可把背景內容批次與即時客服分流，影響重試、交付時間及成本預算；能容忍等待的任務才適合評估Spot，不能只看每token價格。",
+    "why_en": "Editorial inference: separate tiers change retry, delivery-time and budget decisions for content batches versus live support. Evaluate Spot only for work that tolerates delay, not solely by token price.",
+    "next_step": "把批次與即時任務分開，為Spot設超時及重試政策，再比較完成成本與等待時間。",
+    "next_step_en": "Separate batch and live tasks, define Spot timeout/retry policies, and compare completed-task cost and waiting time.",
+    "detail": "本篇把11月23至29日內的檔位調整整合處理，避免按每個模型拆成多條新聞。官方指Spot在繁忙時排於其他流量之後，吞吐量可降至零，亦不會自動切回Standard；較低單價因此不代表每個流程都能節省一半總成本。Ultra-fast的正式提供及preview狀態也須按模型分辨。行銷團隊應以完成任務所需重試、品質檢查與延遲作比較，不能把供應商速度目標當成本刊實測。",
+    "detail_en": "The same-week tier updates are consolidated into one story. Spot can drop to zero throughput under load and does not fall back automatically, so half-price tokens do not guarantee half the completed-workflow cost. Ultra-fast maturity differs by model. Compare retries, quality checks and latency rather than treating vendor speed targets as independently measured results.",
+    "section": "即學技巧 & 玩法",
+    "region": "國際",
+    "action": "可即用",
+    "action_en": "Use Now",
+    "source": "Fireworks AI",
+    "url": "https://docs.fireworks.ai/updates/changelog",
+    "time": "11月25日",
+    "source_kind": "official",
+    "editorial_slug": "fireworks-tiers"
+  },
+  "evidence": {
+    "story_id": "2026-11-30-fireworks-tiers",
+    "title_zh": "Fireworks分開即時與背景推理：DeepSeek加速檔正式提供，Spot不保可用",
+    "source_story_url": "https://docs.fireworks.ai/updates/changelog",
+    "published_article_url": "https://docs.fireworks.ai/updates/changelog",
+    "source_date_display": "11月25日",
+    "event_date": "2026-11-25",
+    "first_published_date": "2026-11-25",
+    "source_documents": [
+      {
+        "url": "https://docs.fireworks.ai/updates/changelog",
+        "publisher": "Fireworks AI",
+        "evidence_locator": "Official changelog Nov24–25 L22–62: preview, GA, rate limits and Spot conditions",
+        "source_publication_date": "2026-11-25",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-11-30T07:16:24+08:00",
+        "access_method": "Original page read, then separately reopened using web retrieval",
+        "limitations": "Vendor API release notes; speed and same-quality statements are vendor descriptions, not independent tests. Spot best-effort throughput can fall to zero with no automatic Standard fallback. Models and tiers have different eligibility."
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "11月25日DeepSeek V4.1 Flash 1017的Ultra-fast由preview轉為正式提供，仍有溢價。",
+        "evidence_locator": "Official changelog L35–40 GA and premium",
+        "support_url": "https://docs.fireworks.ai/updates/changelog",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor API release notes; speed and same-quality statements are vendor descriptions, not independent tests. Spot best-effort throughput can fall to zero with no automatic Standard fallback. Models and tiers have different eligibility."
+      },
+      {
+        "claim_zh": "Kimi K3.1 Pro Ultra-fast於11月25日仍為preview。",
+        "evidence_locator": "Official changelog L22–27 Kimi preview",
+        "support_url": "https://docs.fireworks.ai/updates/changelog",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor API release notes; speed and same-quality statements are vendor descriptions, not independent tests. Spot best-effort throughput can fall to zero with no automatic Standard fallback. Models and tiers have different eligibility."
+      },
+      {
+        "claim_zh": "11月24日GLM5.3 Spot為Standard價格50%，限Tier3+及Enterprise，吞吐量可降至零且不自動回退。",
+        "evidence_locator": "Official changelog L57–62 Spot price, eligibility and no-fallback",
+        "support_url": "https://docs.fireworks.ai/updates/changelog",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor API release notes; speed and same-quality statements are vendor descriptions, not independent tests. Spot best-effort throughput can fall to zero with no automatic Standard fallback. Models and tiers have different eligibility."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "11月25日DeepSeek V4.1 Flash 1017的Ultra-fast由preview轉為正式提供，仍有溢價。",
+        "evidence_locator": "Official changelog L35–40 GA and premium",
+        "support_url": "https://docs.fireworks.ai/updates/changelog",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor API release notes; speed and same-quality statements are vendor descriptions, not independent tests. Spot best-effort throughput can fall to zero with no automatic Standard fallback. Models and tiers have different eligibility."
+      },
+      {
+        "claim_zh": "Kimi K3.1 Pro Ultra-fast於11月25日仍為preview。",
+        "evidence_locator": "Official changelog L22–27 Kimi preview",
+        "support_url": "https://docs.fireworks.ai/updates/changelog",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor API release notes; speed and same-quality statements are vendor descriptions, not independent tests. Spot best-effort throughput can fall to zero with no automatic Standard fallback. Models and tiers have different eligibility."
+      },
+      {
+        "claim_zh": "11月24日GLM5.3 Spot為Standard價格50%，限Tier3+及Enterprise，吞吐量可降至零且不自動回退。",
+        "evidence_locator": "Official changelog L57–62 Spot price, eligibility and no-fallback",
+        "support_url": "https://docs.fireworks.ai/updates/changelog",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor API release notes; speed and same-quality statements are vendor descriptions, not independent tests. Spot best-effort throughput can fall to zero with no automatic Standard fallback. Models and tiers have different eligibility."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-11-30T07:16:24+08:00",
+    "independent_review": {
+      "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+      "second_pass_accessed_at_hkt": "2026-11-30T07:16:24+08:00",
+      "source_reopen_reference": [
+        "turn419644140view1",
+        "turn168423428view1",
+        "turn899984200view2"
+      ],
+      "finding": "Second pass retained DeepSeek Ultra-fast GA versus Kimi Ultra-fast preview, GLM5.3 Spot limited accounts and 50% Standard price with availability caveats. Consolidated same-week tier changes into one story and omitted speed multiplier promises."
+    },
+    "review_notes": "Second pass retained DeepSeek Ultra-fast GA versus Kimi Ultra-fast preview, GLM5.3 Spot limited accounts and 50% Standard price with availability caveats. Consolidated same-week tier changes into one story and omitted speed multiplier promises.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 25,
+      "business_impact": 21,
+      "actionability": 17,
+      "market_relevance": 13,
+      "novelty": 8,
+      "total": 84
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "Inference tiers let AI workflows trade latency, availability and token pricing.",
+      "source_locator": "Official changelog Nov24–25 L22–62: preview, GA, rate limits and Spot conditions",
+      "source_url": "https://docs.fireworks.ai/updates/changelog",
+      "event_change": "Nov24 Spot and Nov25 Ultra-fast maturity/tier changes extend serverless routing choices.",
+      "affected_workflow": "Asynchronous marketing content batches versus interactive customer-agent responses.",
+      "specific_decision": "把批次與即時任務分開，為Spot設超時及重試政策，再比較完成成本與等待時間。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "Spot's zero-throughput risk and lack of fallback determine which batch tasks can move and which customer-facing tasks cannot.",
+      "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+      "reviewed_at_hkt": "2026-11-30T07:16:24+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Test"
+  },
+  "localization_review": {
+    "url": "https://docs.fireworks.ai/updates/changelog",
+    "title_zh_hant": "Fireworks分開即時與背景推理：DeepSeek加速檔正式提供，Spot不保可用",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "source_dates",
+      "risk_qualifiers",
+      "ai_relevance",
+      "substitution_test"
+    ],
+    "simplified_editorial_note": "简体用“推理档位、吞吐量、尽力提供、自动回退”。11月24至25日同平台更新整合一篇，GA与preview分开，50%只对指定Spot价格，不承诺实际总成本减半或速度实测。",
+    "decision": "approved_for_ai_assisted_localization",
+    "simplified_copy": {
+      "title": "Fireworks分开即时与背景推理：DeepSeek加速档正式提供，Spot不保可用",
+      "summary": "Fireworks在11月24至25日更新推理档位：DeepSeek Ultra-fast正式提供，Kimi版本仍为preview；GLM5.3新增较便宜的Spot，但没有可用性保证。",
+      "highlights": [
+        "DeepSeek加速档仍有价格溢价，不是另一个更强模型。",
+        "Spot价格为Standard一半，限Tier3+及Enterprise，亦不自动回退。"
+      ],
+      "why": "编辑推论：同一供应商可把背景内容批次与即时客服分流，影响重试、交付时间及成本预算；能容忍等待的任务才适合评估Spot，不能只看每token价格。",
+      "next_step": "把批次与即时任务分开，为Spot设超时及重试政策，再比较完成成本与等待时间。",
+      "detail": "本篇把11月23至29日内的档位调整整合处理，避免按每个模型拆成多条新闻。官方指Spot在繁忙时排于其他流量之后，吞吐量可降至零，亦不会自动切回Standard；较低单价因此不代表每个流程都能节省一半总成本。Ultra-fast的正式提供及preview状态也须按模型分辨。营销团队应以完成任务所需重试、品质检查与延迟作比较，不能把供应商速度目标当成本刊实测。"
+    },
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "Inference tiers let AI workflows trade latency, availability and token pricing.",
+    "source_locator": "Official changelog Nov24–25 L22–62: preview, GA, rate limits and Spot conditions",
+    "source_url": "https://docs.fireworks.ai/updates/changelog",
+    "event_change": "Nov24 Spot and Nov25 Ultra-fast maturity/tier changes extend serverless routing choices.",
+    "affected_workflow": "Asynchronous marketing content batches versus interactive customer-agent responses.",
+    "specific_decision": "把批次與即時任務分開，為Spot設超時及重試政策，再比較完成成本與等待時間。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "Spot's zero-throughput risk and lack of fallback determine which batch tasks can move and which customer-facing tasks cannot.",
+    "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+    "reviewed_at_hkt": "2026-11-30T07:16:24+08:00"
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "scope": "Chinese/English clarity and factual parity; exact generated Simplified copy read and reviewed. Dates, company attribution, availability stages and inference labels retained. Original factual-review timestamps unchanged."
+  }
+}

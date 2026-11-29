@@ -1315,9 +1315,13 @@ if str(data.get("thesis", "") or data.get("thesis_en", "")).strip():
     _note = ""
     if str(data.get("thesis_note", "") or data.get("thesis_note_en", "")).strip():
         _note = f'<p>{bi(data.get("thesis_note",""), data.get("thesis_note_en"))}</p>'
+    if data.get("edition_type") == "weekly":
+        _note += '<ol class="weekly-takeaways">' + ''.join(
+            '<li><strong>' + bi(t["title"], t["title_en"]) + '</strong><p>' +
+            bi(t["body"], t["body_en"]) + '</p></li>' for t in data["weekly_takeaways"]) + '</ol>'
     thesis_html = f'''<section class="section">
 <div class="thesis">
-  <div class="eyebrow">{bi("今日核心訊號", "Today's signal")}</div>
+  <div class="eyebrow">{bi("本期核心訊號" if data.get("edition_type")=="weekly" else "今日核心訊號", "This week's signal" if data.get("edition_type")=="weekly" else "Today's signal")}</div>
   <blockquote>{bi(data.get("thesis",""), data.get("thesis_en"))}</blockquote>
   {_note}
 </div>
@@ -2356,7 +2360,7 @@ body.is-filtering-news .more-brief{{display:initial}}
 
 <header class="hero"><div class="wrap">
   <div class="hero-feature-grid"><div class="hero-intro">
-  <div class="eyebrow">{bi("每日情報", "Daily Brief")}　·　{bi(date_disp, date_disp_en)}</div>
+  <div class="eyebrow">{bi("星期一週報" if data.get("edition_type")=="weekly" else "每日情報", "Monday Weekly Brief" if data.get("edition_type")=="weekly" else "Daily Brief")}　·　{bi(date_disp, date_disp_en)}</div>
   <h1>{_h1(HEADLINE, HEADLINE_EN)}</h1>
   <p class="hero-sub">{bi(STANDFIRST, STANDFIRST_EN)}</p>
   <div class="issue-meta">
@@ -2433,7 +2437,7 @@ body.is-filtering-news .more-brief{{display:initial}}
 </main>
 
 <footer><div class="wrap">
-<p><span class="l-zh">今天共 <b>{total}</b> 則精選　·　每日更新　·　為 AI 驅動的行銷團隊而設</span><span class="l-en"><b>{total}</b> stories today　·　updated every morning　·　built for AI-driven agencies</span></p>
+<p>{bi(f'本期共 {total} 則精選 · 星期一更新 · 為 AI 驅動的行銷團隊而設', f'{total} stories this issue · updated Mondays · built for AI-driven agencies') if data.get("edition_type")=="weekly" else bi(f'今天共 {total} 則精選 · 每日更新 · 為 AI 驅動的行銷團隊而設', f'{total} stories today · updated every morning · built for AI-driven agencies')}</p>
 <p>{bi("資料來源：", "Sources: ")}{bi(sources_note, sources_note_en)}</p>
 <p>{bi("內容僅供資訊參考。", "For informational reference only.")}</p>
 </div></footer>

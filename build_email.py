@@ -213,6 +213,8 @@ DATE_ISO      = data.get("date", "")
 _zh_d, DATE_EN = _canon_dates(DATE_ISO,
                               data.get("date_display", ""),
                               data.get("date_display_en", data.get("date_display", "")))
+if data.get("edition_type") == "weekly":
+    DATE_EN += " · Weekly briefing · " + data["coverage_start"] + " to " + data["coverage_end"]
 # Subject-line date: no weekday at all (Carrie's choice — keep the date, drop the
 # weekday so no day-name can ever be wrong in the title). e.g. "July 22, 2026".
 try:
@@ -661,7 +663,7 @@ page = f'''<!DOCTYPE html>
                 <!-- eyebrow + headline + standfirst -->
                 <tr>
                   <td class="px hero-pad" style="padding:26px 32px 4px 32px;">
-                    <div style="font-family:{SANS};font-size:11.5px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:{LIME};">Daily Brief&#12288;&middot;&#12288;{esc(DATE_EN)}</div>
+                    <div style="font-family:{SANS};font-size:11.5px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:{LIME};">{"Monday Weekly Brief" if data.get("edition_type")=="weekly" else "Daily Brief"}&#12288;&middot;&#12288;{esc(DATE_EN)}</div>
                     <div class="h1 hero-head" style="font-family:{SANS};font-size:38px;font-weight:800;letter-spacing:-1.6px;line-height:1.04;color:{ON_DARK};padding:14px 0 0 0;">{headline_html}</div>
                     <p class="m-hide" style="margin:14px 0 0 0;font-family:{SANS};font-size:15px;line-height:1.55;color:{ON_DARK_2};max-width:430px;">{esc(STANDFIRST_EN)}</p>
                   </td>

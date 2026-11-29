@@ -1,0 +1,192 @@
+{
+  "edition_date_hkt": "2026-11-30",
+  "state": "APPROVED",
+  "article": {
+    "title": "Workspace正式提供MCP與CLI，AI代理接入須準備2027年新規",
+    "title_en": "Workspace makes MCP and CLI generally available with 2027 agent access deadlines",
+    "summary": "Google於11月25日公布Workspace代理接入更新：MCP servers與CLI正式提供，新條款要求AI代理使用這兩個入口，技術強制執行由2027年2月1日開始。",
+    "summary_en": "Google’s November 25 update makes Workspace MCP servers and CLI generally available and sets February 1, 2027 for technical enforcement of the new agent access route.",
+    "highlights": [
+      "涵蓋Gmail、Drive、Docs等服務；Keep仍待加入。",
+      "外部代理須有專用OAuth識別；用量計費2027年4月1日開始。"
+    ],
+    "highlights_en": [
+      "Gmail, Drive, Docs and other services are covered; Keep is still coming.",
+      "External agents need dedicated OAuth identities; usage billing starts April 1, 2027."
+    ],
+    "why": "編輯推論：代理接入改為受管入口，會影響客戶電郵與文件自動化的授權及維護；代理商應先列出仍走REST的AI流程，排定遷移與成本預算。",
+    "why_en": "Editorial inference: governed agent entry points change authorization and maintenance for client email and document automation. Agencies should inventory AI workflows using REST and budget their migration.",
+    "next_step": "盤點讀寫Workspace的AI代理，按專用OAuth、確認規則及兩個生效日期建立遷移清單。",
+    "next_step_en": "Inventory Workspace agents and build a migration list covering dedicated OAuth, confirmation rules and both effective dates.",
+    "detail": "這次改變同時涉及接入工具及代理治理，不能只當成多一個連接器。Google說明MCP與CLI已有使用者確認、權限及稽核機制；限時批准、使用者活動檢視及部分敏感檔案限制仍列後續推出。團隊須按實際管理員設定檢查可用權限，並把傳統應用與AI代理的要求分開。公告沒有證明任何客戶流程已通過安全驗證，也沒有給出可直接套用的省時或回報數字。",
+    "detail_en": "The announcement combines access tools with agent governance. Some controls, including time-limited approvals and user activity views, remain forthcoming. Check actual administrator settings and distinguish AI agents from conventional applications. The announcement does not certify a client workflow or establish savings.",
+    "section": "AI 大模型 & 市場動態",
+    "region": "國際",
+    "action": "影響生意",
+    "action_en": "Business Impact",
+    "source": "Google Workspace",
+    "url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+    "time": "11月25日",
+    "source_kind": "official",
+    "editorial_slug": "workspace-agent-access"
+  },
+  "evidence": {
+    "story_id": "2026-11-30-workspace-agent-access",
+    "title_zh": "Workspace正式提供MCP與CLI，AI代理接入須準備2027年新規",
+    "source_story_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+    "published_article_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+    "source_date_display": "11月25日",
+    "event_date": "2026-11-25",
+    "first_published_date": "2026-11-25",
+    "source_documents": [
+      {
+        "url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+        "publisher": "Google Workspace",
+        "evidence_locator": "Original blog L42 date; L52–68 GA, access terms, future enforcement and billing",
+        "source_publication_date": "2026-11-25",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-11-30T07:10:12+08:00",
+        "access_method": "Original page read, then separately reopened using web retrieval",
+        "limitations": "Google's product and contractual announcement; not independent security certification. Several user controls remain coming soon; implementation details require current documentation."
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "Workspace MCP servers及CLI已正式提供。",
+        "evidence_locator": "Original blog L52–57 GA and governed access",
+        "support_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Google's product and contractual announcement; not independent security certification. Several user controls remain coming soon; implementation details require current documentation."
+      },
+      {
+        "claim_zh": "新附加條款要求AI代理改用MCP或CLI，技術強制執行2027年2月1日開始。",
+        "evidence_locator": "Original blog L61–62 access terms and enforcement",
+        "support_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Google's product and contractual announcement; not independent security certification. Several user controls remain coming soon; implementation details require current documentation."
+      },
+      {
+        "claim_zh": "外部代理須用專用OAuth client IDs；用量計費2027年4月1日開始。",
+        "evidence_locator": "Original blog L63 identities, quotas and billing",
+        "support_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Google's product and contractual announcement; not independent security certification. Several user controls remain coming soon; implementation details require current documentation."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "Workspace MCP servers及CLI已正式提供。",
+        "evidence_locator": "Original blog L52–57 GA and governed access",
+        "support_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Google's product and contractual announcement; not independent security certification. Several user controls remain coming soon; implementation details require current documentation."
+      },
+      {
+        "claim_zh": "新附加條款要求AI代理改用MCP或CLI，技術強制執行2027年2月1日開始。",
+        "evidence_locator": "Original blog L61–62 access terms and enforcement",
+        "support_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Google's product and contractual announcement; not independent security certification. Several user controls remain coming soon; implementation details require current documentation."
+      },
+      {
+        "claim_zh": "外部代理須用專用OAuth client IDs；用量計費2027年4月1日開始。",
+        "evidence_locator": "Original blog L63 identities, quotas and billing",
+        "support_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Google's product and contractual announcement; not independent security certification. Several user controls remain coming soon; implementation details require current documentation."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-11-30T07:10:12+08:00",
+    "independent_review": {
+      "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+      "second_pass_accessed_at_hkt": "2026-11-30T07:10:12+08:00",
+      "source_reopen_reference": [
+        "turn685345410view1",
+        "turn951034392view0"
+      ],
+      "finding": "Second opening confirmed blog is Nov25, not Nov24. Keep GA MCP/CLI separate from future controls, Feb1 technical enforcement and Apr1 billing. No general REST ban on conventional apps asserted."
+    },
+    "review_notes": "Second opening confirmed blog is Nov25, not Nov24. Keep GA MCP/CLI separate from future controls, Feb1 technical enforcement and Apr1 billing. No general REST ban on conventional apps asserted.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 28,
+      "business_impact": 24,
+      "actionability": 19,
+      "market_relevance": 14,
+      "novelty": 9,
+      "total": 94
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "AI agents get a governed Workspace access route and specific access obligations.",
+      "source_locator": "Original blog L42 date; L52–68 GA, access terms, future enforcement and billing",
+      "source_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+      "event_change": "Google-managed MCP/CLI GA and announced agent access deadlines.",
+      "affected_workflow": "Agency agents reading client Gmail/Drive and editing campaign documents.",
+      "specific_decision": "盤點讀寫Workspace的AI代理，按專用OAuth、確認規則及兩個生效日期建立遷移清單。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "Dates, dedicated OAuth identity and Workspace-specific MCP migration define an actual integration decision.",
+      "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+      "reviewed_at_hkt": "2026-11-30T07:10:12+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Monitor"
+  },
+  "localization_review": {
+    "url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+    "title_zh_hant": "Workspace正式提供MCP與CLI，AI代理接入須準備2027年新規",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "source_dates",
+      "risk_qualifiers",
+      "ai_relevance",
+      "substitution_test"
+    ],
+    "simplified_editorial_note": "简体用“代理、权限范围、数据防泄漏、技术强制执行”。保留2027年2月1日与4月1日，不将即将推出的用户控制写成现有功能，也不扩大到所有普通应用。",
+    "decision": "approved_for_ai_assisted_localization",
+    "simplified_copy": {
+      "title": "Workspace正式提供MCP与CLI，AI代理接入须准备2027年新规",
+      "summary": "Google于11月25日公布Workspace代理接入更新：MCP servers与CLI正式提供，新条款要求AI代理使用这两个入口，技术强制执行由2027年2月1日开始。",
+      "highlights": [
+        "涵盖Gmail、Drive、Docs等服务；Keep仍待加入。",
+        "外部代理须有专用OAuth识别；用量计费2027年4月1日开始。"
+      ],
+      "why": "编辑推论：代理接入改为受管入口，会影响客户电邮与文件自动化的授权及维护；代理商应先列出仍走REST的AI流程，排定迁移与成本预算。",
+      "next_step": "盘点读写Workspace的AI代理，按专用OAuth、确认规则及两个生效日期建立迁移清单。",
+      "detail": "这次改变同时涉及接入工具及代理治理，不能只当成多一个连接器。Google说明MCP与CLI已有使用者确认、权限及稽核机制；限时批准、使用者活动检视及部分敏感文件限制仍列后续推出。团队须按实际管理员设定检查可用权限，并把传统应用与AI代理的要求分开。公告没有证明任何客户流程已通过安全验证，也没有给出可直接套用的省时或回报数字。"
+    },
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "AI agents get a governed Workspace access route and specific access obligations.",
+    "source_locator": "Original blog L42 date; L52–68 GA, access terms, future enforcement and billing",
+    "source_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+    "event_change": "Google-managed MCP/CLI GA and announced agent access deadlines.",
+    "affected_workflow": "Agency agents reading client Gmail/Drive and editing campaign documents.",
+    "specific_decision": "盤點讀寫Workspace的AI代理，按專用OAuth、確認規則及兩個生效日期建立遷移清單。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "Dates, dedicated OAuth identity and Workspace-specific MCP migration define an actual integration decision.",
+    "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+    "reviewed_at_hkt": "2026-11-30T07:10:12+08:00"
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "scope": "Chinese/English clarity and factual parity; exact generated Simplified copy read and reviewed. Dates, company attribution, availability stages and inference labels retained. Original factual-review timestamps unchanged."
+  }
+}

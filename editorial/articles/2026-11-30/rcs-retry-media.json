@@ -1,0 +1,193 @@
+{
+  "edition_date_hkt": "2026-11-30",
+  "state": "APPROVED",
+  "article": {
+    "title": "RCS過載回應改為503，CRM須重查重試、備用短信與防重複",
+    "title_en": "RCS changes overload responses to 503, requiring retry and fallback review",
+    "summary": "Google的RCS for Business在11月26日更新指定API過載回應，改用503；指引要求先退避重試並保留messageId。同週亦新增富卡片完整顯示媒體的設定。",
+    "summary_en": "Google’s November 26 RCS update changes specified overload responses to 503, with backoff retries and messageId reuse. The same week also adds uncropped rich-card media scaling.",
+    "highlights": [
+      "策略檢查過載的503代表請求未接收或排隊，先重試再考慮備用渠道。",
+      "409 ALREADY_EXISTS代表先前成功，不再重試或改發短信。"
+    ],
+    "highlights_en": [
+      "A policy-check overload 503 means the request was not accepted or queued; retry before fallback.",
+      "409 ALREADY_EXISTS means an earlier attempt succeeded; stop retries and fallback."
+    ],
+    "why": "編輯推論：錯誤語義改變會影響CRM發送器的重試與短信備援，錯誤分流可能造成重複訊息或額外費用；營運與開發應共同檢查實作，而非只更新文案。",
+    "why_en": "Editorial inference: changed error semantics affect CRM retries and SMS fallback. Incorrect handling risks duplicate messages or extra costs, requiring an implementation review alongside campaign operations.",
+    "next_step": "在測試環境模擬503與409，核對退避、同一messageId及停止備用發送的條件。",
+    "next_step_en": "Simulate 503 and 409 in a test environment and verify backoff, messageId reuse and fallback-stop conditions.",
+    "detail": "這是實質MarTech工作流程改變，並不涉及新增AI模型。官方列明受影響的方法包括訊息建立、刪除、事件、能力查詢及檔案建立；不可把特定過載狀況推廣成所有錯誤都同樣處理。11月24日新增的SCALE_TO_FIT則影響素材檢查，可避免富卡片預設置中裁切遮掉重要內容。兩項更新整合為同一則RCS週報新聞，技術機制本身沒有證明送達率或轉化提升。",
+    "detail_en": "This is a substantive messaging-workflow change, not a new AI model. The specified overload condition affects message creation/deletion, events, capability checks and file creation; it should not be generalized to every error. November 24’s SCALE_TO_FIT setting also changes creative QA by preserving whole media assets. These channel updates are consolidated without claiming delivery or conversion gains.",
+    "section": "廣告平台 & 行銷科技",
+    "region": "國際",
+    "action": "可即用",
+    "action_en": "Use Now",
+    "source": "Google Developers",
+    "url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+    "time": "11月26日",
+    "source_kind": "official",
+    "editorial_slug": "rcs-retry-media"
+  },
+  "evidence": {
+    "story_id": "2026-11-30-rcs-retry-media",
+    "title_zh": "RCS過載回應改為503，CRM須重查重試、備用短信與防重複",
+    "source_story_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+    "published_article_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+    "source_date_display": "11月26日",
+    "event_date": "2026-11-26",
+    "first_published_date": "2026-11-26",
+    "source_documents": [
+      {
+        "url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+        "publisher": "Google Developers",
+        "evidence_locator": "RCS official release notes L44–72: Nov26 overload responses and Nov24 media scaling",
+        "source_publication_date": "2026-11-26",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-11-30T07:17:33+08:00",
+        "access_method": "Original page read, then separately reopened using web retrieval",
+        "limitations": "Official API changes, not a claim of AI functionality or guaranteed delivery uplift. Changes concern the specified overload condition and supported RCS clients; no universal carrier availability asserted."
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "11月26日起指定RCS API在策略檢查暫時過載時改回503 UNAVAILABLE。",
+        "evidence_locator": "RCS release notes L44–55 specified methods and condition",
+        "support_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Official API changes, not a claim of AI functionality or guaranteed delivery uplift. Changes concern the specified overload condition and supported RCS clients; no universal carrier availability asserted."
+      },
+      {
+        "claim_zh": "該503代表未接收或排隊，應先退避重試；重用messageId，409後停止重試及備用發送。",
+        "evidence_locator": "RCS release notes L57–59 retry and dedup semantics",
+        "support_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Official API changes, not a claim of AI functionality or guaranteed delivery uplift. Changes concern the specified overload condition and supported RCS clients; no universal carrier availability asserted."
+      },
+      {
+        "claim_zh": "11月24日新增SCALE_TO_FIT，讓富卡片圖片或影片保留完整比例而不裁切。",
+        "evidence_locator": "RCS release notes L61–72 media scaling",
+        "support_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Official API changes, not a claim of AI functionality or guaranteed delivery uplift. Changes concern the specified overload condition and supported RCS clients; no universal carrier availability asserted."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "11月26日起指定RCS API在策略檢查暫時過載時改回503 UNAVAILABLE。",
+        "evidence_locator": "RCS release notes L44–55 specified methods and condition",
+        "support_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Official API changes, not a claim of AI functionality or guaranteed delivery uplift. Changes concern the specified overload condition and supported RCS clients; no universal carrier availability asserted."
+      },
+      {
+        "claim_zh": "該503代表未接收或排隊，應先退避重試；重用messageId，409後停止重試及備用發送。",
+        "evidence_locator": "RCS release notes L57–59 retry and dedup semantics",
+        "support_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Official API changes, not a claim of AI functionality or guaranteed delivery uplift. Changes concern the specified overload condition and supported RCS clients; no universal carrier availability asserted."
+      },
+      {
+        "claim_zh": "11月24日新增SCALE_TO_FIT，讓富卡片圖片或影片保留完整比例而不裁切。",
+        "evidence_locator": "RCS release notes L61–72 media scaling",
+        "support_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Official API changes, not a claim of AI functionality or guaranteed delivery uplift. Changes concern the specified overload condition and supported RCS clients; no universal carrier availability asserted."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-11-30T07:17:33+08:00",
+    "independent_review": {
+      "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+      "second_pass_accessed_at_hkt": "2026-11-30T07:17:33+08:00",
+      "source_reopen_reference": [
+        "turn872474953view3",
+        "turn168423428view2",
+        "turn899984200view3"
+      ],
+      "finding": "Second pass verified503 means not accepted/queued under policy-check overload, same messageId on retry and409 stops retry/fallback. Integrated Nov24 scaling change; did not use search snippet's unsupported PDF feature."
+    },
+    "review_notes": "Second pass verified503 means not accepted/queued under policy-check overload, same messageId on retry and409 stops retry/fallback. Integrated Nov24 scaling change; did not use search snippet's unsupported PDF feature.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 29,
+      "business_impact": 20,
+      "actionability": 19,
+      "market_relevance": 13,
+      "novelty": 8,
+      "total": 89
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "Substantive messaging technology and workflow change, eligible MarTech even without new AI model.",
+      "source_locator": "RCS official release notes L44–72: Nov26 overload responses and Nov24 media scaling",
+      "source_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+      "event_change": "RCS overload response changes to503 and rich-card scaling gains SCALE_TO_FIT.",
+      "affected_workflow": "CRM message retries, SMS fallback, duplicate prevention and creative cropping QA.",
+      "specific_decision": "在測試環境模擬503與409，核對退避、同一messageId及停止備用發送的條件。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "Exact503/409 behavior and messageId reuse require a particular retry/fallback implementation change.",
+      "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+      "reviewed_at_hkt": "2026-11-30T07:17:33+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Test"
+  },
+  "localization_review": {
+    "url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+    "title_zh_hant": "RCS過載回應改為503，CRM須重查重試、備用短信與防重複",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "source_dates",
+      "risk_qualifiers",
+      "ai_relevance",
+      "substitution_test"
+    ],
+    "simplified_editorial_note": "简体用“重试、指数退避、备用短信、富卡片”。只针对策略检查过载情形，不扩大到所有503；保留messageId与409逻辑，不能把技术改动说成送达率或ROI提升。",
+    "decision": "approved_for_ai_assisted_localization",
+    "simplified_copy": {
+      "title": "RCS过载回应改为503，CRM须重查重试、备用短信与防重复",
+      "summary": "Google的RCS for Business在11月26日更新指定API过载回应，改用503；指引要求先退避重试并保留messageId。同周亦新增富卡片完整显示媒体的设定。",
+      "highlights": [
+        "策略检查过载的503代表请求未接收或排队，先重试再考虑备用渠道。",
+        "409 ALREADY_EXISTS代表先前成功，不再重试或改发短信。"
+      ],
+      "why": "编辑推论：错误语义改变会影响CRM发送器的重试与短信备援，错误分流可能造成重复消息或额外费用；运营与开发应共同检查实作，而非只更新文案。",
+      "next_step": "在测试环境模拟503与409，核对退避、同一messageId及停止备用发送的条件。",
+      "detail": "这是实质MarTech工作流程改变，并不涉及新增AI模型。官方列明受影响的方法包括消息建立、删除、事件、能力查询及文件建立；不可把特定过载状况推广成所有错误都同样处理。11月24日新增的SCALE_TO_FIT则影响素材检查，可避免富卡片默认置中裁切遮掉重要内容。两项更新整合为同一则RCS周报新闻，技术机制本身没有证明送达率或转化提升。"
+    },
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "Substantive messaging technology and workflow change, eligible MarTech even without new AI model.",
+    "source_locator": "RCS official release notes L44–72: Nov26 overload responses and Nov24 media scaling",
+    "source_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+    "event_change": "RCS overload response changes to503 and rich-card scaling gains SCALE_TO_FIT.",
+    "affected_workflow": "CRM message retries, SMS fallback, duplicate prevention and creative cropping QA.",
+    "specific_decision": "在測試環境模擬503與409，核對退避、同一messageId及停止備用發送的條件。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "Exact503/409 behavior and messageId reuse require a particular retry/fallback implementation change.",
+    "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+    "reviewed_at_hkt": "2026-11-30T07:17:33+08:00"
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "scope": "Chinese/English clarity and factual parity; exact generated Simplified copy read and reviewed. Dates, company attribution, availability stages and inference labels retained. Original factual-review timestamps unchanged."
+  }
+}

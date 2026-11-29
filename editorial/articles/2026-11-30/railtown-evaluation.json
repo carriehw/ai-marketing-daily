@@ -1,0 +1,192 @@
+{
+  "edition_date_hkt": "2026-11-30",
+  "state": "APPROVED",
+  "article": {
+    "title": "Railtown擬用代理執行紀錄評估模型，開發者存取仍待推出",
+    "title_en": "Railtown plans model evaluation from agent runs, with developer access still forthcoming",
+    "summary": "Railtown於11月27日公布按實際代理執行資料比較替代模型的新能力，支援評估較小模型與不同部署環境；公司仍說預計很快向開發者提供。",
+    "summary_en": "Railtown announced evaluation of alternative models using actual agent-run data on November 27. Developer access is still expected soon, rather than established as generally available.",
+    "highlights": [
+      "比較依據是歷史工作負載，並非單一通用排行榜。",
+      "可評估端側、私有或主權基建；Apple相關能力仍受可用環境限制。"
+    ],
+    "highlights_en": [
+      "Comparisons use historical application workloads rather than a generic leaderboard.",
+      "On-device, private and sovereign deployments can be assessed, subject to platform availability."
+    ],
+    "why": "編輯推論：模型選型可由通用分數轉向真實代理任務，影響行銷內容及研究流程的路由；團隊應先保存合規的任務樣本及失敗標準，才判斷較小模型是否值得替換。",
+    "why_en": "Editorial inference: workload-based evaluation can shift routing decisions for marketing agents away from generic scores. Preserve permitted task samples and failure thresholds before considering smaller models.",
+    "next_step": "先整理一組可合法重播的代理任務及品質門檻，待工具可用時測試替代模型。",
+    "next_step_en": "Prepare permitted replayable agent tasks and quality thresholds, then evaluate alternative models when access becomes available.",
+    "detail": "官方說明評估能力延伸自本機或Conductr雲端的代理觀察工具，目的是檢查不同模型能否滿足同一應用的可靠性需求。裝置端或私有部署可作為比較選項，不代表任何任務都能搬走，也不代表資料處理已自動符合所在地要求。成本下降屬可能結果，必須同時衡量錯誤、延遲與重試。這篇報道批准的是已公布的技術方向及推出階段，並沒有聲稱完成產品測試。",
+    "detail_en": "The capability builds on local or Conductr cloud observability to compare models against application requirements. On-device and private deployment are options, not guaranteed substitutes for every task or automatic data-compliance approval. Savings would need to be assessed alongside errors, latency and retries. This report covers the announcement and its forthcoming stage, without claiming a product trial.",
+    "section": "即學技巧 & 玩法",
+    "region": "國際",
+    "action": "要留意",
+    "action_en": "Watch",
+    "source": "Railtown AI",
+    "url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+    "time": "11月27日",
+    "source_kind": "official",
+    "editorial_slug": "railtown-evaluation"
+  },
+  "evidence": {
+    "story_id": "2026-11-30-railtown-evaluation",
+    "title_zh": "Railtown擬用代理執行紀錄評估模型，開發者存取仍待推出",
+    "source_story_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+    "published_article_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+    "source_date_display": "11月27日",
+    "event_date": "2026-11-27",
+    "first_published_date": "2026-11-27",
+    "source_documents": [
+      {
+        "url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+        "publisher": "Railtown AI",
+        "evidence_locator": "Original release L21–42: announcement, historical runs, Apple/private deployment, availability soon",
+        "source_publication_date": "2026-11-27",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-11-30T07:15:07+08:00",
+        "access_method": "Original page read, then separately reopened using web retrieval",
+        "limitations": "Company announcement of capabilities expected available soon. Not a released benchmark, universal Apple eligibility or independently demonstrated reduction in costs."
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "Railtown於11月27日公布利用實際代理執行資料比較模型的新評估能力。",
+        "evidence_locator": "Original release L21–28 announcement and execution data",
+        "support_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Company announcement of capabilities expected available soon. Not a released benchmark, universal Apple eligibility or independently demonstrated reduction in costs."
+      },
+      {
+        "claim_zh": "可評估較小模型、裝置端或私有基建是否符合現有應用品質要求。",
+        "evidence_locator": "Original release L29–37 alternative deployment evaluation",
+        "support_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Company announcement of capabilities expected available soon. Not a released benchmark, universal Apple eligibility or independently demonstrated reduction in costs."
+      },
+      {
+        "claim_zh": "公司預計很快向開發者提供，並計劃發布技術示範。",
+        "evidence_locator": "Original release L42 future availability",
+        "support_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Company announcement of capabilities expected available soon. Not a released benchmark, universal Apple eligibility or independently demonstrated reduction in costs."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "Railtown於11月27日公布利用實際代理執行資料比較模型的新評估能力。",
+        "evidence_locator": "Original release L21–28 announcement and execution data",
+        "support_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Company announcement of capabilities expected available soon. Not a released benchmark, universal Apple eligibility or independently demonstrated reduction in costs."
+      },
+      {
+        "claim_zh": "可評估較小模型、裝置端或私有基建是否符合現有應用品質要求。",
+        "evidence_locator": "Original release L29–37 alternative deployment evaluation",
+        "support_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Company announcement of capabilities expected available soon. Not a released benchmark, universal Apple eligibility or independently demonstrated reduction in costs."
+      },
+      {
+        "claim_zh": "公司預計很快向開發者提供，並計劃發布技術示範。",
+        "evidence_locator": "Original release L42 future availability",
+        "support_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Company announcement of capabilities expected available soon. Not a released benchmark, universal Apple eligibility or independently demonstrated reduction in costs."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-11-30T07:15:07+08:00",
+    "independent_review": {
+      "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+      "second_pass_accessed_at_hkt": "2026-11-30T07:15:07+08:00",
+      "source_reopen_reference": [
+        "turn647307194view0",
+        "turn460934806view1"
+      ],
+      "finding": "Second pass found explicit expected available soon at L42. Corrected launch-ready impression from syndication; retained workload-based comparison and where-available Apple qualification without claimed savings."
+    },
+    "review_notes": "Second pass found explicit expected available soon at L42. Corrected launch-ready impression from syndication; retained workload-based comparison and where-available Apple qualification without claimed savings.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 24,
+      "business_impact": 20,
+      "actionability": 16,
+      "market_relevance": 12,
+      "novelty": 8,
+      "total": 80
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "AI-agent execution traces become evidence for model selection rather than generic leaderboards.",
+      "source_locator": "Original release L21–42: announcement, historical runs, Apple/private deployment, availability soon",
+      "source_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+      "event_change": "Railtown announces on-demand model evaluation from historical agent execution data.",
+      "affected_workflow": "Model routing and deployment decisions for marketing research or content agents.",
+      "specific_decision": "先整理一組可合法重播的代理任務及品質門檻，待工具可用時測試替代模型。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "Real run traces and private/on-device alternatives determine a specific evaluation dataset and acceptance threshold.",
+      "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+      "reviewed_at_hkt": "2026-11-30T07:15:07+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Monitor"
+  },
+  "localization_review": {
+    "url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+    "title_zh_hant": "Railtown擬用代理執行紀錄評估模型，開發者存取仍待推出",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "source_dates",
+      "risk_qualifiers",
+      "ai_relevance",
+      "substitution_test"
+    ],
+    "simplified_editorial_note": "简体用“历史执行数据、模型评估、端侧、私有基础设施”。明确预计很快提供，不写已全面上线；Apple能力限合资格及可用环境，不承诺自动降本或离线能力。",
+    "decision": "approved_for_ai_assisted_localization",
+    "simplified_copy": {
+      "title": "Railtown拟用代理执行记录评估模型，开发者访问仍待推出",
+      "summary": "Railtown于11月27日公布按实际代理执行资料比较替代模型的新能力，支持评估较小模型与不同部署环境；公司仍说预计很快向开发者提供。",
+      "highlights": [
+        "比较依据是历史工作负载，并非单一通用排行榜。",
+        "可评估端侧、私有或主权基建；Apple相关能力仍受可用环境限制。"
+      ],
+      "why": "编辑推论：模型选型可由通用分数转向真实代理任务，影响营销内容及研究流程的路由；团队应先保存合规的任务样本及失败标准，才判断较小模型是否值得替换。",
+      "next_step": "先整理一组可合法重播的代理任务及品质门槛，待工具可用时测试替代模型。",
+      "detail": "官方说明评估能力延伸自本机或Conductr云端的代理观察工具，目的是检查不同模型能否满足同一应用的可靠性需求。装置端或私有部署可作为比较选项，不代表任何任务都能搬走，也不代表资料处理已自动符合所在地要求。成本下降属可能结果，必须同时衡量错误、延迟与重试。这篇报道批准的是已公布的技术方向及推出阶段，并没有声称完成产品测试。"
+    },
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "AI-agent execution traces become evidence for model selection rather than generic leaderboards.",
+    "source_locator": "Original release L21–42: announcement, historical runs, Apple/private deployment, availability soon",
+    "source_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+    "event_change": "Railtown announces on-demand model evaluation from historical agent execution data.",
+    "affected_workflow": "Model routing and deployment decisions for marketing research or content agents.",
+    "specific_decision": "先整理一組可合法重播的代理任務及品質門檻，待工具可用時測試替代模型。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "Real run traces and private/on-device alternatives determine a specific evaluation dataset and acceptance threshold.",
+    "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+    "reviewed_at_hkt": "2026-11-30T07:15:07+08:00"
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "scope": "Chinese/English clarity and factual parity; exact generated Simplified copy read and reviewed. Dates, company attribution, availability stages and inference labels retained. Original factual-review timestamps unchanged."
+  }
+}

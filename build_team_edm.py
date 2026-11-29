@@ -24,7 +24,8 @@ DATA = json.loads((ROOT / "data.json").read_text(encoding="utf-8"))
 ISSUE = dt.date.fromisoformat(DATA["date"])
 TODAY = ISSUE.isoformat()
 ITEMS = DATA["items"]
-assert len(ITEMS) >= 10, "Not enough verified stories to make a team EDM"
+WEEKLY = DATA.get("edition_type") == "weekly"
+assert len(ITEMS) >= (15 if WEEKLY else 10), "Not enough verified stories to make a team EDM"
 from verify_editorial import audit
 EVIDENCE_PATH = ROOT / "editorial" / "evidence" / (TODAY + ".json")
 EVIDENCE = json.loads(EVIDENCE_PATH.read_text(encoding="utf-8"))
@@ -134,6 +135,28 @@ def card(story, i):
             f'<td bgcolor="{WHITE}" style="background-color:{WHITE};border:1px solid {BORDER};border-top:4px solid {accent};border-radius:14px;padding:18px 20px">'
             '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">' + ''.join(rows) + '</table></td></tr></table></td></tr>' + gap(16))
 
+def weekly_card(story, i):
+    """One complete approved story; the first six retain highlight treatment."""
+    link = esc(url_for(story, "story-%d" % (i+1)))
+    accent = CATCOLORS.get(story["section"], VIOLET)
+    source_date = re.fullmatch(r"(\d{1,2})月(\d{1,2})日", story["time"])
+    proof = next(e for e in EVIDENCE["stories"] if e["source_story_url"]==story["url"])
+    published = dt.date.fromisoformat(proof["first_published_date"]).strftime("%d %b %Y")
+    style = f"background-color:{WHITE};border:1px solid {BORDER};padding:18px 20px;border-radius:14px"
+    if i < 6:
+        style += f";border-top:4px solid {accent}"
+    parts = [f'<div style="font-size:11px;color:{accent};line-height:17px">{esc(story["source"])} · {published}</div>',
+             f'<p style="font-size:19px;line-height:26px;font-weight:700;margin:8px 0"><a href="{link}" style="color:{INK};text-decoration:none">{esc(story["title_en"])}</a></p>']
+    for field in ("summary_en", "highlights_en", "why_en", "next_step_en", "detail_en"):
+        value = story[field]
+        if field == "highlights_en":
+            value = " • ".join(value)
+        label = {"why_en":"WHY IT MATTERS — ", "next_step_en":"NEXT STEP — ", "detail_en":"CONTEXT & LIMITS — "}.get(field, "")
+        parts.append(f'<p style="font-size:13px;line-height:20px;color:#3C3F45;margin:9px 0">{esc(label + value)}</p>')
+    if i < 6:
+        parts.append(pill(story))
+    return (f'<tr><td class="mobile-pad" style="padding:0 22px"><table data-news-story="{esc(story["editorial_slug"])}" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="{WHITE}" style="{style}">' + ''.join(parts) + '</td></tr></table></td></tr>' + gap(16))
+
 actions = []
 seen_actions = set()
 for story in picked:
@@ -153,6 +176,19 @@ site_link = esc(track(SITE + "?lang=en", "read-full-brief"))
 actions_html = "".join('<tr><td valign="top" style="padding:0 10px 10px 0;color:%s;font-size:15px;font-weight:800">0%d</td><td style="padding:0 0 10px;font-size:14px;line-height:1.5;color:%s">%s</td></tr>' % (VIOLET,i+1,INK,esc(a)) for i,a in enumerate(actions))
 stories_html = "".join(card(story, i) for i,story in enumerate(picked))
 preheader = "Six verified stories, what they mean for marketers, and what to do next."
+if WEEKLY:
+    coverage = dt.date.fromisoformat(DATA["coverage_start"]).strftime("%d %b") + "–" + dt.date.fromisoformat(DATA["coverage_end"]).strftime("%d %b %Y")
+    SUBJECT = "AI Marketing Daily | %s | Weekly briefing | 6 key highlights" % TODAY
+    DATE += " · Weekly briefing · " + coverage
+    ordered_stories = picked + [story for story in ITEMS if story not in picked]
+    stories_html = ""
+    for i, story in enumerate(ordered_stories):
+        if i == 6:
+            stories_html += f'<tr><td style="padding:8px 22px 18px;font-size:20px;font-weight:700;color:{INK}">More verified stories</td></tr>'
+        stories_html += weekly_card(story, i)
+    inference_html = ''.join(f'<p style="font-size:13px;line-height:20px"><b>{esc(t["title_en"])}</b><br>{esc(t["body_en"])}</p>' for t in DATA["weekly_takeaways"])
+    stories_html += f'<tr><td style="padding:10px 22px 20px;color:{INK}"><div style="font-size:18px;font-weight:700">Three cross-story editorial inferences</div>{inference_html}</td></tr>'
+    preheader = "%d complete verified stories covering %s, plus three editorial inferences." % (len(ITEMS), coverage)
 doc = '''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>%s</title>
@@ -207,6 +243,9 @@ Internal agency briefing · Headlines link to the online edition.<br>
     PAPER, PAPER, VIOLET, INK, actions_html,
     PAPER, PAPER, VIOLET, VIOLET, site_link, FONT, MUTED, len(ITEMS),
     esc(DATE))
+if WEEKLY:
+    doc = doc.replace("MORNING BRIEF", "MONDAY WEEKLY BRIEF").replace("TODAY’S BIG PICTURE", "THIS WEEK’S BIG PICTURE")
+    doc = doc.replace("stories on the site", "complete stories in this briefing")
 # Email clients commonly discard body/head inheritance. Declare the font on
 # every text-bearing element, including nested table cells and inline links.
 doc = doc.replace('<html lang="en">', '<html lang="en" xmlns:o="urn:schemas-microsoft-com:office:office">')
@@ -240,6 +279,10 @@ payload = {
     "subject": SUBJECT,
     "headline_count": len(ITEMS),
     "featured_count": len(picked),
+    "full_story_count": len(ITEMS) if WEEKLY else 0,
+    "edition_type": DATA.get("edition_type", "daily"),
+    "coverage_start": DATA.get("coverage_start"),
+    "coverage_end": DATA.get("coverage_end"),
     "template_version": "outlook-2026-10-26-v2",
     "verification_status": "editorial_approved",
     "evidence_sha256": hashlib.sha256(EVIDENCE_PATH.read_bytes()).hexdigest(),

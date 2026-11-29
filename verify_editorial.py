@@ -29,9 +29,34 @@ def audit(data, proof, expected_date=None):
     try: dt.date.fromisoformat(date)
     except (ValueError, TypeError): bad.append("invalid edition ISO date")
     if proof.get("edition_date_hkt")!=date: bad.append("evidence edition date mismatch")
-    target=int(proof.get("coverage_floor",10))
-    if target!=10: bad.append("daily service-level floor must be 10")
-    if len(items)<10: bad.append("verified full-news count below 10; exception requires human review")
+    weekly = date >= "2026-11-30"
+    target = 15 if weekly else 10
+    if proof.get("coverage_floor", 10) != target:
+        bad.append(f"service-level floor must be {target}")
+    if len(items)<target: bad.append(f"verified full-news count below {target}; publication held")
+    if weekly:
+        try:
+            edition = dt.date.fromisoformat(date)
+            start, end = edition-dt.timedelta(days=7), edition-dt.timedelta(days=1)
+            if edition.weekday()!=0: bad.append("weekly publication must be Monday")
+            for record in (data, proof):
+                if record.get("edition_type")!="weekly": bad.append("weekly edition type required")
+                if record.get("coverage_start")!=start.isoformat() or record.get("coverage_end")!=end.isoformat():
+                    bad.append("weekly coverage must be the previous complete Monday to Sunday")
+            for story in proof.get("stories", []):
+                publication = dt.date.fromisoformat(story.get("first_published_date", ""))
+                if not start <= publication <= end: bad.append("source publication outside weekly coverage")
+        except (ValueError, TypeError): bad.append("invalid weekly coverage or source date")
+        takeaways=data.get("weekly_takeaways", [])
+        if len(takeaways)!=3: bad.append("three cross-story editorial inferences required")
+        slugs={it.get("editorial_slug") for it in items}
+        for takeaway in takeaways:
+            if not all(takeaway.get(k) for k in ("title", "title_en", "body", "body_en")):
+                bad.append("incomplete bilingual weekly inference")
+            if "推論" not in takeaway.get("title", "") or "inference" not in takeaway.get("title_en", "").lower():
+                bad.append("weekly takeaway must be labelled inference")
+            links=set(takeaway.get("story_slugs", []))
+            if len(links)<2 or not links <= slugs: bad.append("weekly inference needs at least two selected stories")
     if len(items)>30: bad.append("suspicious unusually large issue")
     evid=proof.get("stories",[])
     if len(evid)!=len(items): bad.append("evidence/issue item count mismatch")

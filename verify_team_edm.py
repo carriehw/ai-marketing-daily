@@ -17,11 +17,12 @@ body = (root/"edm/team.html").read_text(encoding="utf-8")
 subject = (root/"edm/subject.txt").read_text(encoding="utf-8").strip()
 index = (root/"index.html").read_text(encoding="utf-8")
 date = dt.date.fromisoformat(data["date"]).isoformat()
+weekly = data.get("edition_type") == "weekly"
 
 checks = {
     "English-only payload": p.get("language") == "en" and '<html lang="en"' in body,
     "Single data source": p.get("edition_date") == date and p.get("headline_count") == len(data["items"]),
-    "Editorial news floor": len(data["items"]) >= 10,
+    "Editorial news floor": len(data["items"]) >= (15 if weekly else 10),
     "Exactly six highlighted": p.get("featured_count") == 6 and body.count("border-top:4px solid") == 6,
     "Body matches payload": p.get("html") == body,
     "Subject matches payload": p.get("subject") == subject and date in subject,
@@ -57,10 +58,7 @@ encoded = feed_items[0].findtext("description")
 checks["RSS decodes byte-for-byte to canonical JSON"] = base64.b64decode(encoded, validate=True) == (root/"edm/payload.json").read_bytes()
 anchors = set(re.findall(r'id="([a-z0-9][a-z0-9-]*-[0-9a-f]{6})"', index))
 urls = re.findall(r'href="([^"]+)"', body)
-if len(urls) != 7:
-    checks["Exactly six story links and one CTA"] = False
-else:
-    checks["Exactly six story links and one CTA"] = True
+checks["One link per complete story and one CTA" if weekly else "Exactly six story links and one CTA"] = len(urls) == (len(data["items"])+1 if weekly else 7)
 checks["Links target source site only"] = all(
     urlsplit(html.unescape(url)).netloc.lower() == "carriehw.github.io" for url in urls
 )
@@ -72,8 +70,20 @@ checks["All links tracked and English"] = all(
     for url in urls
 )
 checks["All story deep-links resolve"] = all(
-    urlsplit(html.unescape(url)).fragment in anchors for url in urls[:6]
+    urlsplit(html.unescape(url)).fragment in anchors for url in urls[:-1]
 )
+if weekly:
+    full_stories = re.findall(r'data-news-story="([^"]+)"', body)
+    checks["At least fifteen complete different newsletter stories"] = (len(full_stories)>=15 and
+        len(full_stories)==len(set(full_stories))==p.get("full_story_count")==len(data["items"]))
+    checks["Newsletter contains the complete approved English copy"] = all(
+        esc in body for story in data["items"] for esc in [html.escape(str(story[k]), quote=True)
+        for k in ("summary_en", "why_en", "next_step_en", "detail_en")]) and all(
+        html.escape(bullet, quote=True) in body for story in data["items"] for bullet in story["highlights_en"])
+    checks["Weekly coverage and three labelled inferences"] = (p.get("coverage_start")==data["coverage_start"] and
+        p.get("coverage_end")==data["coverage_end"] and "MONDAY WEEKLY BRIEF" in body and
+        all(html.escape(t["title_en"], quote=True) in body and html.escape(t["body_en"], quote=True) in body
+            for t in data["weekly_takeaways"]))
 for name, passed in checks.items():
     print(("PASS" if passed else "FAIL") + " " + name)
 if not all(checks.values()):

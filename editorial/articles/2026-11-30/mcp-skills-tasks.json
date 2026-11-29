@@ -1,0 +1,192 @@
+{
+  "edition_date_hkt": "2026-11-30",
+  "state": "APPROVED",
+  "article": {
+    "title": "Claude的MCP連接加入技能beta與背景任務，確認流程可中途停下",
+    "title_en": "Claude adds MCP skills beta, background tasks and mid-call confirmations",
+    "summary": "Anthropic於11月24日把Skills over MCP帶入公開beta，讓伺服器連工具一併提供工作指引；Tasks及Elicitation正式提供，檔案傳送仍列即將推出。",
+    "summary_en": "Anthropic’s November 24 update introduces Skills over MCP in public beta, makes Tasks and Elicitation generally available, and keeps File Uploads forthcoming.",
+    "highlights": [
+      "技能按需載入，隨伺服器更新，不需另行安裝。",
+      "Tasks可背景處理；Elicitation可在付費或刪除等操作前要求輸入。"
+    ],
+    "highlights_en": [
+      "Skills load when needed and update with the server.",
+      "Tasks run in the background; Elicitation can pause consequential operations for input."
+    ],
+    "why": "編輯推論：連接器開始同時傳遞操作指引及確認流程，CRM研究與商店更新不再只靠一次工具呼叫；團隊應把背景任務的完成通知及批准責任寫入工作流程。",
+    "why_en": "Editorial inference: connectors now carry guidance and confirmation steps as well as tool calls. CRM research and store updates need explicit completion handling and approval ownership for background work.",
+    "next_step": "檢查現有MCP連接是否支援新能力，先在測試帳戶確認長任務完成通知與高影響操作批准。",
+    "next_step_en": "Check connector support, then test task completion handling and consequential-action approval in a test account.",
+    "detail": "各項能力的開放階段不同。Skills beta在Pro、Max及Ultra預設開啟，Team須管理員啟用，Enterprise仍待加入。Tasks及Elicitation在上述個人方案正式提供，Team及Enterprise逐步推出。官方以CRM研究及商店設計說明用途，這些是功能例子，不能當作本刊實測。File Uploads仍未列為已正式提供，不能先承諾客戶可以在所有方案傳送試算表或圖片。",
+    "detail_en": "Availability differs by feature. Skills beta is on by default for Pro, Max and Ultra, requires Team admin enablement and is still forthcoming for Enterprise. Tasks and Elicitation are rolling out to Team and Enterprise. Vendor examples illustrate workflows rather than independently tested gains. File Uploads should not yet be promised across all plans.",
+    "section": "AI 大模型 & 市場動態",
+    "region": "國際",
+    "action": "可即用",
+    "action_en": "Use Now",
+    "source": "Anthropic",
+    "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+    "time": "11月24日",
+    "source_kind": "official",
+    "editorial_slug": "mcp-skills-tasks"
+  },
+  "evidence": {
+    "story_id": "2026-11-30-mcp-skills-tasks",
+    "title_zh": "Claude的MCP連接加入技能beta與背景任務，確認流程可中途停下",
+    "source_story_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+    "published_article_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+    "source_date_display": "11月24日",
+    "event_date": "2026-11-24",
+    "first_published_date": "2026-11-24",
+    "source_documents": [
+      {
+        "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+        "publisher": "Anthropic",
+        "evidence_locator": "Original article L27 publication; L39–69 Skills beta, Tasks/Elicitation GA, File Uploads soon",
+        "source_publication_date": "2026-11-24",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-11-30T07:11:01+08:00",
+        "access_method": "Original page read, then separately reopened using web retrieval",
+        "limitations": "Vendor announcement of client features; plan rollouts differ. Skills beta and upcoming File Uploads must not be described as universally available or as measured productivity gains."
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "Skills over MCP在Claude及Claude Code進入公開beta。",
+        "evidence_locator": "Original article L39, L45, L52 Skills beta and plan scope",
+        "support_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement of client features; plan rollouts differ. Skills beta and upcoming File Uploads must not be described as universally available or as measured productivity gains."
+      },
+      {
+        "claim_zh": "Tasks讓伺服器在背景處理長任務，再讓Claude取得結果。",
+        "evidence_locator": "Original article L58 Tasks asynchronous handoff",
+        "support_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement of client features; plan rollouts differ. Skills beta and upcoming File Uploads must not be described as universally available or as measured productivity gains."
+      },
+      {
+        "claim_zh": "Tasks與Elicitation於Pro/Max/Ultra正式提供，Team及Enterprise逐步推出；File Uploads仍待推出。",
+        "evidence_locator": "Original article L61–69 GA, rollout and upcoming files",
+        "support_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement of client features; plan rollouts differ. Skills beta and upcoming File Uploads must not be described as universally available or as measured productivity gains."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "Skills over MCP在Claude及Claude Code進入公開beta。",
+        "evidence_locator": "Original article L39, L45, L52 Skills beta and plan scope",
+        "support_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement of client features; plan rollouts differ. Skills beta and upcoming File Uploads must not be described as universally available or as measured productivity gains."
+      },
+      {
+        "claim_zh": "Tasks讓伺服器在背景處理長任務，再讓Claude取得結果。",
+        "evidence_locator": "Original article L58 Tasks asynchronous handoff",
+        "support_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement of client features; plan rollouts differ. Skills beta and upcoming File Uploads must not be described as universally available or as measured productivity gains."
+      },
+      {
+        "claim_zh": "Tasks與Elicitation於Pro/Max/Ultra正式提供，Team及Enterprise逐步推出；File Uploads仍待推出。",
+        "evidence_locator": "Original article L61–69 GA, rollout and upcoming files",
+        "support_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement of client features; plan rollouts differ. Skills beta and upcoming File Uploads must not be described as universally available or as measured productivity gains."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-11-30T07:11:01+08:00",
+    "independent_review": {
+      "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+      "second_pass_accessed_at_hkt": "2026-11-30T07:11:01+08:00",
+      "source_reopen_reference": [
+        "turn685345410view3",
+        "turn227952543view0"
+      ],
+      "finding": "Second pass separated Skills beta Pro/Max/Ultra default and Team admin enablement from Tasks/Elicitation GA and Team/Enterprise rollout; File Uploads remains upcoming. Older protocol proposals not counted as separate news."
+    },
+    "review_notes": "Second pass separated Skills beta Pro/Max/Ultra default and Team admin enablement from Tasks/Elicitation GA and Team/Enterprise rollout; File Uploads remains upcoming. Older protocol proposals not counted as separate news.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 27,
+      "business_impact": 23,
+      "actionability": 18,
+      "market_relevance": 14,
+      "novelty": 9,
+      "total": 91
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "MCP connections carry workflow instructions, background tasks and interactive approvals for AI agents.",
+      "source_locator": "Original article L27 publication; L39–69 Skills beta, Tasks/Elicitation GA, File Uploads soon",
+      "source_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+      "event_change": "Claude client supports server-delivered skills beta and GA long-running/interactively approved calls.",
+      "affected_workflow": "CRM research, store updates and multi-step marketing work through connectors.",
+      "specific_decision": "檢查現有MCP連接是否支援新能力，先在測試帳戶確認長任務完成通知與高影響操作批准。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "Server guidance versioning, task handoff and pause-for-confirmation are concrete MCP integration choices.",
+      "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+      "reviewed_at_hkt": "2026-11-30T07:11:01+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Test"
+  },
+  "localization_review": {
+    "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+    "title_zh_hant": "Claude的MCP連接加入技能beta與背景任務，確認流程可中途停下",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "source_dates",
+      "risk_qualifiers",
+      "ai_relevance",
+      "substitution_test"
+    ],
+    "simplified_editorial_note": "简体用“技能、后台任务、交互式确认、文件上传”。beta、正式提供与即将推出分开，Team管理员启用及Enterprise后续范围保留，不把示例说成已验证的节省工时。",
+    "decision": "approved_for_ai_assisted_localization",
+    "simplified_copy": {
+      "title": "Claude的MCP连接加入技能beta与背景任务，确认流程可中途停下",
+      "summary": "Anthropic于11月24日把Skills over MCP带入公开beta，让服务器连工具一并提供工作指引；Tasks及Elicitation正式提供，文件传送仍列即将推出。",
+      "highlights": [
+        "技能按需载入，随服务器更新，不需另行安装。",
+        "Tasks可背景处理；Elicitation可在付费或删除等操作前要求输入。"
+      ],
+      "why": "编辑推论：连接器开始同时传递操作指引及确认流程，CRM研究与商店更新不再只靠一次工具呼叫；团队应把背景任务的完成通知及批准责任写入工作流程。",
+      "next_step": "检查现有MCP连接是否支持新能力，先在测试账户确认长任务完成通知与高影响操作批准。",
+      "detail": "各项能力的开放阶段不同。Skills beta在Pro、Max及Ultra默认开启，Team须管理员启用，Enterprise仍待加入。Tasks及Elicitation在上述个人方案正式提供，Team及Enterprise逐步推出。官方以CRM研究及商店设计说明用途，这些是功能例子，不能当作本刊实测。File Uploads仍未列为已正式提供，不能先承诺客户可以在所有方案传送电子表格或图片。"
+    },
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "MCP connections carry workflow instructions, background tasks and interactive approvals for AI agents.",
+    "source_locator": "Original article L27 publication; L39–69 Skills beta, Tasks/Elicitation GA, File Uploads soon",
+    "source_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+    "event_change": "Claude client supports server-delivered skills beta and GA long-running/interactively approved calls.",
+    "affected_workflow": "CRM research, store updates and multi-step marketing work through connectors.",
+    "specific_decision": "檢查現有MCP連接是否支援新能力，先在測試帳戶確認長任務完成通知與高影響操作批准。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "Server guidance versioning, task handoff and pause-for-confirmation are concrete MCP integration choices.",
+    "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+    "reviewed_at_hkt": "2026-11-30T07:11:01+08:00"
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "scope": "Chinese/English clarity and factual parity; exact generated Simplified copy read and reviewed. Dates, company attribution, availability stages and inference labels retained. Original factual-review timestamps unchanged."
+  }
+}
