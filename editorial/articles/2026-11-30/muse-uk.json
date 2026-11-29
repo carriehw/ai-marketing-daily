@@ -18,7 +18,7 @@
     "why_en": "Editorial inference: agent-mediated shopping changes product-data, sign-in and checkout handoffs. Brands serving the UK should test whether agents correctly interpret stock and key conditions.",
     "next_step": "選一條英國顧客旅程，分開測試網站操作與帳戶連接，記錄確認提示及錯誤交接。",
     "next_step_en": "Test one UK customer journey, separating website interaction from account linking and recording confirmations and failed handoffs.",
-    "detail": "原文11月23日刊出、11月24日更新，列出的伙伴包括Marks & Spencer、ASOS、Currys及旅遊公司。合作名單不代表每間品牌都具備同一種接入深度：部分可取用已連帳戶，部分只讓代理瀏覽及操作網站。Meta描述的私隱與安全設計仍須歸因公司，不能當成本刊驗證。公告亦沒有交代香港開放安排或商戶轉化數據，因此本篇只分析英國旅程的新變化。",
+    "detail": "原文於11月23日刊出，列出的伙伴包括Marks & Spencer、ASOS、Currys及旅遊公司。合作名單不代表每間品牌都具備同一種接入深度：部分可取用已連帳戶，部分只讓代理瀏覽及操作網站。Meta描述的私隱與安全設計仍須歸因公司，不能當成本刊驗證。公告亦沒有交代香港開放安排或商戶轉化數據，因此本篇只分析英國旅程的新變化。",
     "detail_en": "The post was published November 23 and updated November 24. Partner names do not imply uniform integration: account connections and website navigation differ. Meta’s privacy and security descriptions are company statements, not this publication’s certification. The announcement establishes neither Hong Kong availability nor merchant conversion gains.",
     "section": "AI 大模型 & 市場動態",
     "region": "國際",
@@ -48,7 +48,8 @@
         "access_state": "accessible",
         "accessed_at_hkt": "2026-11-30T07:11:50+08:00",
         "access_method": "Original page read, then separately reopened using web retrieval",
-        "limitations": "Meta announcement, published Nov23 and updated Nov24. UK adult launch only; brand website navigation differs from an account connector. No independent security, checkout success or conversion uplift verified."
+        "limitations": "Meta announcement, published Nov23 and updated Nov24. UK adult launch only; brand website navigation differs from an account connector. No independent security, checkout success or conversion uplift verified.",
+        "source_updated_date": "2026-11-24"
       }
     ],
     "claims": [
@@ -157,7 +158,20 @@
       "substitution_test"
     ],
     "simplified_editorial_note": "简体用“连接器、账户连接、结账、用户批准”。仅英国18岁以上，部分品牌只是网站交互而非账户连接；PayPal及眼镜仍待加入，不推定香港已开放或转化提升。",
-    "decision": "approved_for_ai_assisted_localization"
+    "decision": "approved_for_ai_assisted_localization",
+    "simplified_copy": {
+      "title": "Muse进入英国，零售与旅游品牌面对代理代办的新入口",
+      "summary": "Meta于11月23日宣布Muse向英国18岁以上用户开放，支持手机、网页及WhatsApp，并与英国零售及旅游品牌合作；重要动作须先获用户确认。",
+      "highlights": [
+        "部分品牌可连接个人账户，其他品牌由Muse操作网站。",
+        "免费使用并有可选订阅；PayPal及AI眼镜接入仍属后续安排。"
+      ],
+      "why": "编辑推论：购物路径可能由人手浏览转为代理读取及代办，影响商品资料、登录与结账交接；服务英国市场的品牌应测试代理能否正确理解库存及重要条款。",
+      "next_step": "选一条英国顾客旅程，分开测试网站操作与账户连接，记录确认提示及错误交接。",
+      "detail": "原文于11月23日刊出，列出的伙伴包括Marks & Spencer、ASOS、Currys及旅游公司。合作名单不代表每间品牌都具备同一种接入深度：部分可取用已连账户，部分只让代理浏览及操作网站。Meta描述的隐私与安全设计仍须归因公司，不能当成本刊验证。公告亦没有交代香港开放安排或商户转化数据，因此本篇只分析英国旅程的新变化。"
+    },
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
   },
   "relevance_review": {
     "decision": "PASS",
@@ -171,5 +185,9 @@
     "substitution_test_reason": "Named UK availability and connector-versus-browser distinction determine a merchant's specific customer journey test.",
     "inference_label": "why and next_step are editorial implications, not measured outcomes.",
     "reviewed_at_hkt": "2026-11-30T07:11:50+08:00"
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "scope": "Chinese/English clarity and factual parity; exact generated Simplified copy read and reviewed. Dates, company attribution, availability stages and inference labels retained. Original factual-review timestamps unchanged."
   }
 }

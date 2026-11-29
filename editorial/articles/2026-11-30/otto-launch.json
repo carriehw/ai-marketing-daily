@@ -18,7 +18,7 @@
     "why_en": "Editorial inference: combining site edits and ad proposals changes multi-client agency handoffs. Check account isolation and final publishing authority before expanding access.",
     "next_step": "以一個測試客戶驗證草稿、批准、發布三步紀錄，確認不同客戶帳戶不會混用。",
     "next_step_en": "Verify draft, approval and publication records with one test client and confirm accounts remain isolated.",
-    "detail": "這次可計數的新進展是退出公開測試及擴展渠道範圍，不是聲稱Otto本週首次存在。公司把網站、SEO、自然社交帖文與廣告建議整合，並保留人員逐次批准。新聞稿同時引述早期客戶成長數字，但沒有控制其他因素，本篇不以此推斷代理造成銷售增量。其美國小企業定位及連接器選項也不能代替團隊對實際帳戶、地區與資料權限的檢查。",
+    "detail": "這次可計數的新進展是退出公開測試及擴展渠道範圍，不是聲稱Otto11月27日才首次存在。公司把網站、SEO、自然社交帖文與廣告建議整合，並保留人員逐次批准。新聞稿同時引述早期客戶成長數字，但沒有控制其他因素，本篇不以此推斷代理造成銷售增量。其美國小企業定位及連接器選項也不能代替團隊對實際帳戶、地區與資料權限的檢查。",
     "detail_en": "The new event is beta exit and expanded channel scope. The issuer combines website, SEO, organic posts and ad proposals with approval before publication. Early-client growth figures do not control for other factors and are not used here as causal evidence. Confirm actual regional availability and account permissions for the intended deployment.",
     "section": "廣告平台 & 行銷科技",
     "region": "國際",
@@ -157,7 +157,20 @@
       "substitution_test"
     ],
     "simplified_editorial_note": "简体用“公开测试、正式发布、网站管理、逐项批准”。保留美国小企业定位及五个月beta背景，不拿客户同比数字证明因果，不推定香港服务或自动发布获授权。",
-    "decision": "approved_for_ai_assisted_localization"
+    "decision": "approved_for_ai_assisted_localization",
+    "simplified_copy": {
+      "title": "Otto结束公开beta，网站、搜索、社交与广告变更先由人批准",
+      "summary": "IslaIntel于11月27日公司新闻稿宣布Otto正式推出，结束五个月公开beta，由AI网站管理扩至多渠道营销；公司说所有变更须先获人员批准。",
+      "highlights": [
+        "连接网站、分析与搜索工具，并检视Meta及Google Ads表现。",
+        "可通过自家app、电邮、WhatsApp或MCP连接器提出需求。"
+      ],
+      "why": "编辑推论：小企业可把网站修订与广告建议放进同一批准流程，影响代理商服务多客户的交接；应先确认每个账户的权限隔离及谁有最后发布权。",
+      "next_step": "以一个测试客户验证草稿、批准、发布三步记录，确认不同客户账户不会混用。",
+      "detail": "这次可计数的新进展是退出公开测试及扩展渠道范围，不是声称Otto11月27日才首次存在。公司把网站、SEO、自然社交帖文与广告建议整合，并保留人员逐次批准。新闻稿同时引述早期客户成长数字，但没有控制其他因素，本篇不以此推断代理造成销售增量。其美国小企业定位及连接器选项也不能代替团队对实际账户、地区与资料权限的检查。"
+    },
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
   },
   "relevance_review": {
     "decision": "PASS",
@@ -171,5 +184,9 @@
     "substitution_test_reason": "One agent covering site changes and ad recommendations makes per-client approval and account access a specific control decision.",
     "inference_label": "why and next_step are editorial implications, not measured outcomes.",
     "reviewed_at_hkt": "2026-11-30T07:16:21+08:00"
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "scope": "Chinese/English clarity and factual parity; exact generated Simplified copy read and reviewed. Dates, company attribution, availability stages and inference labels retained. Original factual-review timestamps unchanged."
   }
 }

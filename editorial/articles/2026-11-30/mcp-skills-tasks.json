@@ -157,7 +157,20 @@
       "substitution_test"
     ],
     "simplified_editorial_note": "简体用“技能、后台任务、交互式确认、文件上传”。beta、正式提供与即将推出分开，Team管理员启用及Enterprise后续范围保留，不把示例说成已验证的节省工时。",
-    "decision": "approved_for_ai_assisted_localization"
+    "decision": "approved_for_ai_assisted_localization",
+    "simplified_copy": {
+      "title": "Claude的MCP连接加入技能beta与背景任务，确认流程可中途停下",
+      "summary": "Anthropic于11月24日把Skills over MCP带入公开beta，让服务器连工具一并提供工作指引；Tasks及Elicitation正式提供，文件传送仍列即将推出。",
+      "highlights": [
+        "技能按需载入，随服务器更新，不需另行安装。",
+        "Tasks可背景处理；Elicitation可在付费或删除等操作前要求输入。"
+      ],
+      "why": "编辑推论：连接器开始同时传递操作指引及确认流程，CRM研究与商店更新不再只靠一次工具呼叫；团队应把背景任务的完成通知及批准责任写入工作流程。",
+      "next_step": "检查现有MCP连接是否支持新能力，先在测试账户确认长任务完成通知与高影响操作批准。",
+      "detail": "各项能力的开放阶段不同。Skills beta在Pro、Max及Ultra默认开启，Team须管理员启用，Enterprise仍待加入。Tasks及Elicitation在上述个人方案正式提供，Team及Enterprise逐步推出。官方以CRM研究及商店设计说明用途，这些是功能例子，不能当作本刊实测。File Uploads仍未列为已正式提供，不能先承诺客户可以在所有方案传送电子表格或图片。"
+    },
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
   },
   "relevance_review": {
     "decision": "PASS",
@@ -171,5 +184,9 @@
     "substitution_test_reason": "Server guidance versioning, task handoff and pause-for-confirmation are concrete MCP integration choices.",
     "inference_label": "why and next_step are editorial implications, not measured outcomes.",
     "reviewed_at_hkt": "2026-11-30T07:11:01+08:00"
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "scope": "Chinese/English clarity and factual parity; exact generated Simplified copy read and reviewed. Dates, company attribution, availability stages and inference labels retained. Original factual-review timestamps unchanged."
   }
 }

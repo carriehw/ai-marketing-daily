@@ -157,7 +157,20 @@
       "substitution_test"
     ],
     "simplified_editorial_note": "简体用“历史执行数据、模型评估、端侧、私有基础设施”。明确预计很快提供，不写已全面上线；Apple能力限合资格及可用环境，不承诺自动降本或离线能力。",
-    "decision": "approved_for_ai_assisted_localization"
+    "decision": "approved_for_ai_assisted_localization",
+    "simplified_copy": {
+      "title": "Railtown拟用代理执行记录评估模型，开发者访问仍待推出",
+      "summary": "Railtown于11月27日公布按实际代理执行资料比较替代模型的新能力，支持评估较小模型与不同部署环境；公司仍说预计很快向开发者提供。",
+      "highlights": [
+        "比较依据是历史工作负载，并非单一通用排行榜。",
+        "可评估端侧、私有或主权基建；Apple相关能力仍受可用环境限制。"
+      ],
+      "why": "编辑推论：模型选型可由通用分数转向真实代理任务，影响营销内容及研究流程的路由；团队应先保存合规的任务样本及失败标准，才判断较小模型是否值得替换。",
+      "next_step": "先整理一组可合法重播的代理任务及品质门槛，待工具可用时测试替代模型。",
+      "detail": "官方说明评估能力延伸自本机或Conductr云端的代理观察工具，目的是检查不同模型能否满足同一应用的可靠性需求。装置端或私有部署可作为比较选项，不代表任何任务都能搬走，也不代表资料处理已自动符合所在地要求。成本下降属可能结果，必须同时衡量错误、延迟与重试。这篇报道批准的是已公布的技术方向及推出阶段，并没有声称完成产品测试。"
+    },
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
   },
   "relevance_review": {
     "decision": "PASS",
@@ -171,5 +184,9 @@
     "substitution_test_reason": "Real run traces and private/on-device alternatives determine a specific evaluation dataset and acceptance threshold.",
     "inference_label": "why and next_step are editorial implications, not measured outcomes.",
     "reviewed_at_hkt": "2026-11-30T07:15:07+08:00"
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "scope": "Chinese/English clarity and factual parity; exact generated Simplified copy read and reviewed. Dates, company attribution, availability stages and inference labels retained. Original factual-review timestamps unchanged."
   }
 }

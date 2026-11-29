@@ -158,7 +158,20 @@
       "substitution_test"
     ],
     "simplified_editorial_note": "简体用“重试、指数退避、备用短信、富卡片”。只针对策略检查过载情形，不扩大到所有503；保留messageId与409逻辑，不能把技术改动说成送达率或ROI提升。",
-    "decision": "approved_for_ai_assisted_localization"
+    "decision": "approved_for_ai_assisted_localization",
+    "simplified_copy": {
+      "title": "RCS过载回应改为503，CRM须重查重试、备用短信与防重复",
+      "summary": "Google的RCS for Business在11月26日更新指定API过载回应，改用503；指引要求先退避重试并保留messageId。同周亦新增富卡片完整显示媒体的设定。",
+      "highlights": [
+        "策略检查过载的503代表请求未接收或排队，先重试再考虑备用渠道。",
+        "409 ALREADY_EXISTS代表先前成功，不再重试或改发短信。"
+      ],
+      "why": "编辑推论：错误语义改变会影响CRM发送器的重试与短信备援，错误分流可能造成重复消息或额外费用；运营与开发应共同检查实作，而非只更新文案。",
+      "next_step": "在测试环境模拟503与409，核对退避、同一messageId及停止备用发送的条件。",
+      "detail": "这是实质MarTech工作流程改变，并不涉及新增AI模型。官方列明受影响的方法包括消息建立、删除、事件、能力查询及文件建立；不可把特定过载状况推广成所有错误都同样处理。11月24日新增的SCALE_TO_FIT则影响素材检查，可避免富卡片默认置中裁切遮掉重要内容。两项更新整合为同一则RCS周报新闻，技术机制本身没有证明送达率或转化提升。"
+    },
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
   },
   "relevance_review": {
     "decision": "PASS",
@@ -172,5 +185,9 @@
     "substitution_test_reason": "Exact503/409 behavior and messageId reuse require a particular retry/fallback implementation change.",
     "inference_label": "why and next_step are editorial implications, not measured outcomes.",
     "reviewed_at_hkt": "2026-11-30T07:17:33+08:00"
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "scope": "Chinese/English clarity and factual parity; exact generated Simplified copy read and reviewed. Dates, company attribution, availability stages and inference labels retained. Original factual-review timestamps unchanged."
   }
 }

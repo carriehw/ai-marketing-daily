@@ -89,7 +89,7 @@ jobs:
       - name: Self-test editorial gate (positive and negative controls)
         run: python verify_editorial.py --self-test
 
-      - name: Enforce editorial evidence and 10-news floor
+      - name: Enforce editorial evidence and weekly fifteen-story floor
         run: python verify_editorial.py --today "${{ steps.edition.outputs.date }}"
 
       - name: Enforce claim-level source packet and independently reviewed release evidence
@@ -212,7 +212,7 @@ jobs:
           manifest=json.loads(Path("archive/manifest.json").read_text(encoding="utf-8"))
           assert date in home and date in arch
           assert any(entry.get("date")==date for entry in manifest)
-          assert len(data["items"])>=10
+          assert len(data["items"]) >= (15 if data.get("edition_type")=="weekly" else 10)
           print(f"PASS built and archived {len(data['items'])} stories on {date}")
           PY
 

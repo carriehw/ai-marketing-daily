@@ -157,7 +157,20 @@
       "substitution_test"
     ],
     "simplified_editorial_note": "简体保留“剪映、多轨草稿、口播剪辑、剪映Hub”。香港稿也不把剪映替换成CapCut；不声称字幕准确率、商用授权或跨区开放已经验证。",
-    "decision": "approved_for_ai_assisted_localization"
+    "decision": "approved_for_ai_assisted_localization",
+    "simplified_copy": {
+      "title": "豆包工作接入剪映，对话剪片后可交回多轨草稿细调",
+      "summary": "新浪科技11月27日报道，豆包工作接入剪映官方插件，可按自然语言要求处理视频、加字幕与修改，再开启剪映多轨草稿细调。",
+      "highlights": [
+        "口播片可去除冗余表达，使用者可边看边提出修改。",
+        "剪映Hub可把文稿、脚本或商品图接入AI生成与剪辑。"
+      ],
+      "why": "编辑推论：AI初剪后仍能交回时间轴细修，会改变中国短片制作的交接；制作团队可比较对话修改与手动剪辑所需回合，保留品牌字词及字幕的人手检查。",
+      "next_step": "以一段已授权口播素材测试初剪、对话修改及多轨交接，记录字幕与节奏错误。",
+      "detail": "这项接入的价值在于把自然语言需求与可继续编辑的草稿连起来，并非只输出一条无法修改的成片。报道亦提到剪映Hub的生成能力，但没有提供本刊可核对的准确率、制作成本或商用素材授权数据。剪映与海外CapCut不能直接当成同一服务的开放范围；服务中国市场的团队仍须按实际账户、客户端及素材权利完成交付检查。"
+    },
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
   },
   "relevance_review": {
     "decision": "PASS",
@@ -171,5 +184,9 @@
     "substitution_test_reason": "Editable Jianying multi-track handoff is a concrete difference from a flattened AI-generated video.",
     "inference_label": "why and next_step are editorial implications, not measured outcomes.",
     "reviewed_at_hkt": "2026-11-30T07:14:18+08:00"
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "scope": "Chinese/English clarity and factual parity; exact generated Simplified copy read and reviewed. Dates, company attribution, availability stages and inference labels retained. Original factual-review timestamps unchanged."
   }
 }

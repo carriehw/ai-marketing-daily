@@ -158,7 +158,20 @@
       "substitution_test"
     ],
     "simplified_editorial_note": "简体用“桌面应用、权限、系统托盘、完整计算机访问”。保留beta、在线登录及组织限制；安装不代表经Anthropic审查，完整权限可能读改删文件。",
-    "decision": "approved_for_ai_assisted_localization"
+    "decision": "approved_for_ai_assisted_localization",
+    "simplified_copy": {
+      "title": "Claude Artifacts可安装成桌面app，beta须逐项处理电脑权限",
+      "summary": "Anthropic于11月24日推出Install as app beta，让Artifacts在Mac及Windows以独立窗口开启，可使用Claude与连接器；电脑操作依权限层级控制。",
+      "highlights": [
+        "请求仍计入Claude方案用量，开启app须在线并登录。",
+        "Team默认开启但完整访问关闭；Enterprise须拥有人启用。"
+      ],
+      "why": "编辑推论：活动追踪器可由一次性交付变成持续使用工具，影响维护及文件权限管理；团队应先选只需通知或读取资料的工具，避免未审查app取得不必要的完整访问。",
+      "next_step": "用测试资料把一个既有追踪器安装成app，逐项检查权限、更新及用量，再决定是否开放团队使用。",
+      "detail": "已安装app会随底层Artifact编辑而更新，权限对应当前版本；外部网站嵌入内容仍可能自行改变。官方说明完整电脑访问可执行程序并读改删档，且不会预先审查app。部分组织部署及Claude Docs、Slides、Sheets等Artifact不可安装。这些限制会影响创意工具的交付方式，不能把beta描述成所有内部工具都可直接取代既有软件。"
+    },
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
   },
   "relevance_review": {
     "decision": "PASS",
@@ -172,5 +185,9 @@
     "substitution_test_reason": "Desktop installation, connector usage and file permissions determine whether a particular campaign utility can safely leave the browser.",
     "inference_label": "why and next_step are editorial implications, not measured outcomes.",
     "reviewed_at_hkt": "2026-11-30T07:14:14+08:00"
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "scope": "Chinese/English clarity and factual parity; exact generated Simplified copy read and reviewed. Dates, company attribution, availability stages and inference labels retained. Original factual-review timestamps unchanged."
   }
 }

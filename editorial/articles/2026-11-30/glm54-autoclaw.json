@@ -157,7 +157,20 @@
       "substitution_test"
     ],
     "simplified_editorial_note": "简体用“用量额度、旗舰模型、编码计划”。1.5倍只指AutoClaw内V2/V3/团队版的额度，不写速度提升或所有渠道优惠；未读到的架构与开源声称不加入。",
-    "decision": "approved_for_ai_assisted_localization"
+    "decision": "approved_for_ai_assisted_localization",
+    "simplified_copy": {
+      "title": "GLM-5.4接入AutoClaw，指定Coding Plan用户获1.5倍用量额度",
+      "summary": "Z.ai旗下AutoClaw于11月23日公布接入GLM-5.4，可通过GLM Coding Plan使用；V2、V3及Team版在AutoClaw内使用该模型时有1.5倍额度。",
+      "highlights": [
+        "官方把GLM-5.4列为最新旗舰模型。",
+        "额度安排限于文中列明的计划及AutoClaw场景。"
+      ],
+      "why": "编辑推论：模型已进入既有代理工具，营销开发团队可用相同活动小工具任务比较输出及修订成本；额度增加本身不能证明品质或速度提升。",
+      "next_step": "合资格用户以不含客户机密的活动工具任务做对照测试，记录完成率及人工修订。",
+      "detail": "本篇采用同一事件的官方AutoClaw公告，因主模型博客未能取得可读正文，报道范围收窄至已确认的产品接入及方案条件。1.5倍是用量额度，不是运算速度，也不是所有API或其他工具通用的折扣。公告没有在此交代权重下载、模型架构或跨区服务资格，因此不能据此下结论。测试时仍须保留既有程序审查及资料处理要求。"
+    },
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
   },
   "relevance_review": {
     "decision": "PASS",
@@ -171,5 +184,9 @@
     "substitution_test_reason": "Specific model, host product and plan-limited quota determine a reproducible choice of test environment.",
     "inference_label": "why and next_step are editorial implications, not measured outcomes.",
     "reviewed_at_hkt": "2026-11-30T07:10:58+08:00"
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "scope": "Chinese/English clarity and factual parity; exact generated Simplified copy read and reviewed. Dates, company attribution, availability stages and inference labels retained. Original factual-review timestamps unchanged."
   }
 }

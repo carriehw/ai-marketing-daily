@@ -7,7 +7,7 @@
     "summary": "Amazon於11月23日宣布簽約購買Decart Optimization Stack的專有技術，並計劃招聘其創辦人及研究工程團隊；交易仍待交割條件與監管批准。",
     "summary_en": "Amazon announced a November 23 agreement to purchase Decart Optimization Stack technology and bring its founders and research team to Amazon. Closing conditions, including regulatory clearance, remain.",
     "highlights": [
-      "技術定位是連結軟件、模型與硬件的效能優化。",
+      "技術定位是連結軟體、模型與硬體的效能優化。",
       "雙方自2025年合作；未公布本篇可核實的交易價格。"
     ],
     "highlights_en": [
@@ -157,7 +157,20 @@
       "substitution_test"
     ],
     "simplified_editorial_note": "简体用“优化技术、推理、自研芯片、交割条件”。保留拟购买技术及拟招聘团队，不写已完成收购；未获原文支持的交易价格、降本比例及客户收益全部删去。",
-    "decision": "approved_for_ai_assisted_localization"
+    "decision": "approved_for_ai_assisted_localization",
+    "simplified_copy": {
+      "title": "Amazon签约购买Decart优化技术，交易仍待监管批准",
+      "summary": "Amazon于11月23日宣布签约购买Decart Optimization Stack的专有技术，并计划招聘其创办人及研究工程团队；交易仍待交割条件与监管批准。",
+      "highlights": [
+        "技术定位是链接软件、模型与硬件的性能优化。",
+        "双方自2025年合作；未公布本篇可核实的交易价格。"
+      ],
+      "why": "编辑推论：云端竞争正延伸至芯片与推理优化整合，可能影响未来营销代理的供应商选择；采购应追踪实际上线与账单变化，不能先把预期降本写进预算。",
+      "next_step": "向AI服务商查明采用的推理平台及价格更新机制，待技术整合落地后再比较总成本。",
+      "detail": "Amazon把这项协议放在自研芯片与模型效率策略之中，并提到双方此前已在Trainium合作。这是技术与人才安排，原文仍以未来式描述效益，不能改写成整间Decart已完成被收购，亦不能保证现有AWS客户立即获得更低价格或更快模型。对营销团队而言，现阶段较有用的是更新供应商观察清单，而非因公告即时迁移生产工作负载。"
+    },
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
   },
   "relevance_review": {
     "decision": "PASS",
@@ -171,5 +184,9 @@
     "substitution_test_reason": "The pending DOS/Trainium integration changes what vendor roadmap evidence to request, not today's service prices.",
     "inference_label": "why and next_step are editorial implications, not measured outcomes.",
     "reviewed_at_hkt": "2026-11-30T07:11:47+08:00"
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "scope": "Chinese/English clarity and factual parity; exact generated Simplified copy read and reviewed. Dates, company attribution, availability stages and inference labels retained. Original factual-review timestamps unchanged."
   }
 }

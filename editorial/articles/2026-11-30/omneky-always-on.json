@@ -157,7 +157,20 @@
       "substitution_test"
     ],
     "simplified_editorial_note": "简体用“持续状态、创意刷新、预算、批准”。保留公司宣传稿归因及人控预算，不把always-on改成无人审批自动花钱；内部评测与广告支出不当作客户ROI。",
-    "decision": "approved_for_ai_assisted_localization"
+    "decision": "approved_for_ai_assisted_localization",
+    "simplified_copy": {
+      "title": "Omneky推出常驻广告代理，保存品牌历史并提出投放后更新",
+      "summary": "Omneky在11月25日公司新闻稿宣布Always-On AI Growth Agent已可用，涵盖brief、创意与投放后监察，为品牌保留持续状态并按表现提出更新。",
+      "highlights": [
+        "产品、素材及活动历史可跨Slack与网页延续。",
+        "表现监察可提出创意更新；预算、素材与批准仍由人员控制。"
+      ],
+      "why": "编辑推论：代理由单次生成延伸至投放后监察，会改变素材轮替与批准责任；媒体团队须先定义哪些变更可建议、哪些必须人工批准，避免常驻流程累积错误。",
+      "next_step": "以一个受限预算活动检查建议、批准及变更记录，对照原有素材轮替流程。",
+      "detail": "这次新增重点是持续的品牌状态及投放后监察，不是把此前Slack连接器重新当成新产品。公司说明使用者先提供brief与品牌素材，代理再处理策略、创意及活动，并保留审阅与批准。新闻稿带有供应商推广性质，内部广告品质评测与平台经手支出不能证明客户增量成效。本篇只报道可核实的工作流程及开放声明，没有声称本刊已代客户启动投放。"
+    },
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
   },
   "relevance_review": {
     "decision": "PASS",
@@ -171,5 +184,9 @@
     "substitution_test_reason": "Persistent brand history and result-triggered proposals require explicit boundaries for post-launch edits, distinct from one-off generation.",
     "inference_label": "why and next_step are editorial implications, not measured outcomes.",
     "reviewed_at_hkt": "2026-11-30T07:15:11+08:00"
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "scope": "Chinese/English clarity and factual parity; exact generated Simplified copy read and reviewed. Dates, company attribution, availability stages and inference labels retained. Original factual-review timestamps unchanged."
   }
 }

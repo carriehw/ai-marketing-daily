@@ -71,7 +71,8 @@ def observe(paths, fetcher=fetch):
             if path == "edm/payload.json":
                 payload = json.loads(body)
                 result["payload"] = {k: payload.get(k) for k in
-                    ("edition_date", "headline_count", "verification_status", "data_sha256", "evidence_sha256", "edition_id")}
+                    ("edition_date", "headline_count", "verification_status", "data_sha256", "evidence_sha256", "edition_id", "full_story_count", "coverage_start", "coverage_end")}
+                result["newsletter_story_ids"] = re.findall(r'data-news-story="([^"]+)"', payload.get("html", ""))
             return path, result
         except Exception as error:
             return path, {"error": str(error)}
@@ -100,8 +101,11 @@ def receipt_errors(receipt, data, evidence_bytes, workflow_conclusion="success")
     errors = []
     if receipt.get("status") != "PUBLISHED & VERIFIED" or receipt.get("edition_date_hkt") != data.get("date"):
         errors.append("matching dated PUBLISHED & VERIFIED receipt absent")
-    if receipt.get("published_story_count") != len(data.get("items", [])) or len(data.get("items", [])) < 10:
-        errors.append("published count mismatch or below 10")
+    floor = 15 if data.get("date", "") >= "2026-11-30" else 10
+    if receipt.get("published_story_count") != len(data.get("items", [])) or len(data.get("items", [])) < floor:
+        errors.append(f"published count mismatch or below {floor}")
+    if floor == 15 and (any(receipt.get("language_article_counts", {}).get(lang, 0)<15 for lang in ("en", "zh-hant", "zh-hans")) or receipt.get("newsletter_full_story_count", 0)<15):
+        errors.append("weekly receipt lacks fifteen actual stories in each locale and newsletter")
     # Serialize the data in the renderer's canonical format; packet compilation
     # uses the same exact representation, without changing evidence after release.
     encoded = (json.dumps(data, ensure_ascii=False, indent=2) + "\n").encode()
@@ -154,6 +158,15 @@ def make_receipt(root, release_plan, observed, source_commit, artifact_commit, w
             payload.get("verification_status") != "editorial_approved" or
             payload.get("data_sha256") != data_hash or payload.get("evidence_sha256") != proof_hash):
         raise ValueError("live newsletter is not the same approved data/evidence snapshot")
+    newsletter_count = 0
+    if packet["data"].get("edition_type") == "weekly":
+        ids = observed["edm/payload.json"].get("newsletter_story_ids", [])
+        selected = {story["editorial_slug"] for story in packet["data"]["items"]}
+        if len(ids)!=count or set(ids)!=selected or len(set(ids))<15 or payload.get("full_story_count")!=count:
+            raise ValueError("live newsletter lacks fifteen complete different approved stories")
+        if any(payload.get(key)!=packet["data"][key] for key in ("coverage_start", "coverage_end")):
+            raise ValueError("live newsletter weekly coverage differs")
+        newsletter_count = len(ids)
     if not re.fullmatch(r"[0-9a-f]{40}", source_commit) or not re.fullmatch(r"[0-9a-f]{40}", artifact_commit):
         raise ValueError("invalid source/artifact commit provenance")
     if not re.fullmatch(r"https://github.com/carriehw/ai-marketing-daily/actions/runs/\d+", workflow_run):
@@ -164,6 +177,10 @@ def make_receipt(root, release_plan, observed, source_commit, artifact_commit, w
     return {"release_schema_version": "2.0", "edition_date_hkt": date,
             "status": "PUBLISHED & VERIFIED", "published_story_count": count,
             "language_article_counts": counts, "verified_at_hkt": now,
+            "newsletter_full_story_count": newsletter_count,
+            "edition_type": packet["data"].get("edition_type", "daily"),
+            "coverage_start": packet["data"].get("coverage_start"),
+            "coverage_end": packet["data"].get("coverage_end"),
             "published_at_hkt": previous.get("published_at_hkt") or previous.get("verified_at_hkt") or now,
             "acceptance_action": release_plan["action"], "source_commit": source_commit,
             "deployed_artifact_commit": artifact_commit if release_plan["deployment_required"] else previous.get("deployed_artifact_commit", artifact_commit),

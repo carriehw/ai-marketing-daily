@@ -54,7 +54,6 @@
         "url": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
         "publisher": "OpenAI",
         "source_class": "A",
-        "source_publication_date": "2026-11-24",
         "evidence_locator": "Configuration help L15–31: dedicated index, Responses API availability and PHI limits",
         "limitations": "Undated supporting help content linked by dated release notes; not evidence of legal or clinical approval.",
         "accessed_at_hkt": "2026-11-30T07:12:45+08:00",
@@ -168,7 +167,20 @@
       "substitution_test"
     ],
     "simplified_editorial_note": "简体用“医疗配置、专用检索索引、受保护健康信息”。配置可用不代表可以上传患者资料；保留BAA与工具设置条件、专业判断要求，不写医疗诊断或合规认证。",
-    "decision": "approved_for_ai_assisted_localization"
+    "decision": "approved_for_ai_assisted_localization",
+    "simplified_copy": {
+      "title": "OpenAI医疗模型配置开放API，专用检索与患者资料要求分开",
+      "summary": "OpenAI于11月24日宣布医疗模型配置可供API组织使用，经Responses API调用，无须另设ChatGPT for Healthcare工作区；使用患者资料仍有独立要求。",
+      "highlights": [
+        "启用web search后可搜索专用医疗索引并产生附引用的答案。",
+        "配置访问不代表获准处理PHI；仍须适用BAA及账户、工具设定。"
+      ],
+      "why": "编辑推论：垂直模型配置降低建立医疗证据研究工具的接入障碍，影响医疗营销团队的资料搜集；应把公开文献研究与患者资料流程分开评估，并逐项复核引用。",
+      "next_step": "先以公开文献测试引用核对流程；任何患者资料接入另行检查协议、账户及工具资格。",
+      "detail": "官方把配置定位为医疗研究与证据整理，并列出Astra及Sol等模型。专用索引只在启用网页搜索时生效，并不表示每次请求都自动搜索。开发者仍须复核答案与引用，配置亦不取代专业医疗判断。对医疗内容团队而言，可评估的是研究工具的接入方式，而非把模型输出直接转成疗效或诊断声称；本篇没有实测医疗准确率或给予临床建议。"
+    },
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
   },
   "relevance_review": {
     "decision": "PASS",
@@ -182,5 +194,9 @@
     "substitution_test_reason": "Dedicated index activation and PHI-specific access conditions define this sector's implementation decision.",
     "inference_label": "why and next_step are editorial implications, not measured outcomes.",
     "reviewed_at_hkt": "2026-11-30T07:12:45+08:00"
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "scope": "Chinese/English clarity and factual parity; exact generated Simplified copy read and reviewed. Dates, company attribution, availability stages and inference labels retained. Original factual-review timestamps unchanged."
   }
 }

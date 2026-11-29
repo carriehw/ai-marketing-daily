@@ -157,7 +157,20 @@
       "substitution_test"
     ],
     "simplified_editorial_note": "简体用“代理、权限范围、数据防泄漏、技术强制执行”。保留2027年2月1日与4月1日，不将即将推出的用户控制写成现有功能，也不扩大到所有普通应用。",
-    "decision": "approved_for_ai_assisted_localization"
+    "decision": "approved_for_ai_assisted_localization",
+    "simplified_copy": {
+      "title": "Workspace正式提供MCP与CLI，AI代理接入须准备2027年新规",
+      "summary": "Google于11月25日公布Workspace代理接入更新：MCP servers与CLI正式提供，新条款要求AI代理使用这两个入口，技术强制执行由2027年2月1日开始。",
+      "highlights": [
+        "涵盖Gmail、Drive、Docs等服务；Keep仍待加入。",
+        "外部代理须有专用OAuth识别；用量计费2027年4月1日开始。"
+      ],
+      "why": "编辑推论：代理接入改为受管入口，会影响客户电邮与文件自动化的授权及维护；代理商应先列出仍走REST的AI流程，排定迁移与成本预算。",
+      "next_step": "盘点读写Workspace的AI代理，按专用OAuth、确认规则及两个生效日期建立迁移清单。",
+      "detail": "这次改变同时涉及接入工具及代理治理，不能只当成多一个连接器。Google说明MCP与CLI已有使用者确认、权限及稽核机制；限时批准、使用者活动检视及部分敏感文件限制仍列后续推出。团队须按实际管理员设定检查可用权限，并把传统应用与AI代理的要求分开。公告没有证明任何客户流程已通过安全验证，也没有给出可直接套用的省时或回报数字。"
+    },
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
   },
   "relevance_review": {
     "decision": "PASS",
@@ -171,5 +184,9 @@
     "substitution_test_reason": "Dates, dedicated OAuth identity and Workspace-specific MCP migration define an actual integration decision.",
     "inference_label": "why and next_step are editorial implications, not measured outcomes.",
     "reviewed_at_hkt": "2026-11-30T07:10:12+08:00"
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+    "scope": "Chinese/English clarity and factual parity; exact generated Simplified copy read and reviewed. Dates, company attribution, availability stages and inference labels retained. Original factual-review timestamps unchanged."
   }
 }
