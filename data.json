@@ -1,17 +1,17 @@
 {
   "site_title": "AI・行銷情報",
   "site_title_en": "AI Marketing Daily",
-  "site_tagline": "AI Marketing Intelligence · HK / CN",
+  "site_tagline": "WEEKLY AI MARKETING INTELLIGENCE",
   "site_url": "https://carriehw.github.io/ai-marketing-daily/",
-  "date": "2026-11-26",
-  "date_display": "2026年11月26日 · 星期四",
-  "date_display_en": "November 26, 2026 · Thursday",
-  "sources_note": "來源與日期逐篇列明。公司公告按原文歸因，開放範圍以可核對的資料為準。",
-  "sources_note_en": "Each story lists its source and date. Company announcements are attributed and availability follows the documented scope.",
-  "thesis": "AI走進商戶投放、電郵檢查及導購，測試階段與成效仍要分清",
-  "thesis_en": "AI enters merchant campaigns, email checks and shopping while preview stages stay explicit",
-  "thesis_note": "印度商戶代理與Duet預覽擴大接入途徑，MAGI-2更新聲畫製作；日本服務、品牌背景及黑五導購提供具體流程案例。",
-  "thesis_note_en": "Indian merchant agents and Duet previews meet MAGI-2 audio-video production, Japanese services, brand context and a Black Friday shopping case.",
+  "date": "2026-11-30",
+  "date_display": "2026年11月30日",
+  "date_display_en": "30 November 2026",
+  "sources_note": "逐篇原始公告或直接報道及第二輪覆核；公司聲稱保留歸因，未宣稱獨立人手批准或產品實測。",
+  "sources_note_en": "Original announcements or direct reporting, separately reopened for a factual challenge. Company claims remain attributed; no independent human approval or product trial is claimed.",
+  "thesis": "AI代理由回答問題走向執行工作，接入規則、批准責任及推理成本成為共同決策點。",
+  "thesis_en": "AI agents are moving from answers into execution, making access rules, approval ownership and inference cost shared decision points.",
+  "thesis_note": "以下三項跨新聞判讀屬編輯推論，不計入15則已核實新聞。",
+  "thesis_note_en": "The three cross-story takeaways below are editorial inferences and do not count toward the 15 verified stories.",
   "sections": [
     "AI 大模型 & 市場動態",
     "廣告平台 & 行銷科技",
@@ -28,295 +28,483 @@
   ],
   "items": [
     {
-      "title": "Pine Labs在印度推出商戶AI代理，Google廣告支出前須先批准",
-      "title_en": "Pine Labs rolls out merchant AI agents in India with approval before Google ad spend",
-      "summary": "Pine Labs宣布在Pine Labs One加入Guide及Marketer Agent，讓印度商戶查詢營業資料並設定Google廣告。",
-      "summary_en": "Pine Labs announced Guide and Marketer Agent in Pine Labs One for Indian merchants to query business data and set up Google campaigns.",
+      "title": "Workspace正式提供MCP與CLI，AI代理接入須準備2027年新規",
+      "title_en": "Workspace makes MCP and CLI generally available with 2027 agent access deadlines",
+      "summary": "Google於11月25日公布Workspace代理接入更新：MCP servers與CLI正式提供，新條款要求AI代理使用這兩個入口，技術強制執行由2027年2月1日開始。",
+      "summary_en": "Google’s November 25 update makes Workspace MCP servers and CLI generally available and sets February 1, 2027 for technical enforcement of the new agent access route.",
       "highlights": [
-        "Guide涵蓋門店銷售、交易、結算及退款的自然語言問答。",
-        "廣告須商戶先批准才承諾支出；其他LLM渠道仍屬規劃。"
+        "涵蓋Gmail、Drive、Docs等服務；Keep仍待加入。",
+        "外部代理須有專用OAuth識別；用量計費2027年4月1日開始。"
       ],
       "highlights_en": [
-        "Guide supports natural-language questions on sales, transactions, settlements and refunds.",
-        "Merchants approve campaigns before spend; other LLM discovery channels remain planned."
+        "Gmail, Drive, Docs and other services are covered; Keep is still coming.",
+        "External agents need dedicated OAuth identities; usage billing starts April 1, 2027."
       ],
-      "why": "營業資料與廣告設定放進商戶應用程式後，小型零售團隊可先把具體門店目標轉成活動，再決定是否批准支出。",
-      "why_en": "Connected business data and campaign setup let small retailers turn store objectives into proposals before deciding whether to authorize spend.",
-      "next_step": "已獲接入的印度商戶可選一間門店，核對Guide銷售回覆，再檢查Google活動的關鍵字、素材及預算，逐項批准。",
-      "next_step_en": "Eligible Indian merchants can choose one store, reconcile Guide's sales answers and inspect keywords, creative and budget before approving a Google campaign.",
-      "detail": "消息按Pine Labs公司公告轉載整理。Marketer Agent由Gemini支援，處理關鍵字研究、素材與活動設定；公司稱正在印度逐步推出。編輯建議把營業資料核對與投放批准分開記錄，避免問答看似合理便直接接受預算。公司對交易歸因及成效的描述未經本刊驗證，本篇沒有把後續渠道或代理商店的計劃寫成已全面提供。",
-      "detail_en": "This is a reproduced issuer announcement. Gemini supports keyword research, creative and campaign setup during the India rollout. Record data reconciliation separately from spend approval rather than accepting a budget because an answer appears plausible. Attribution and performance are not independently validated; future channels and marketplace plans are not current access.",
-      "url": "https://www.passionateinmarketing.com/pine-labs-extends-agentic-org-platform-with-guide-and-marketer-agent-for-indias-smbs/",
-      "time": "11月25日",
-      "source": "Pine Labs (reproduced announcement)",
-      "section": "廣告平台 & 行銷科技",
-      "region": "國際",
-      "action": "要留意",
-      "action_en": "Watch",
-      "source_kind": "official",
-      "editorial_slug": "pine"
-    },
-    {
-      "title": "MAGI-2旗艦版公布30秒聲畫生成，開源仍列後續計劃",
-      "title_en": "MAGI-2 flagship announces 30-second audio-video generation; open source remains planned",
-      "summary": "Sand.ai公布480B參數MAGI-2旗艦版，公司稱可生成最長30秒的1080p同步聲畫，並支援多媒體參照。",
-      "summary_en": "Sand.ai announced the 480B-parameter MAGI-2 flagship, describing up to 30 seconds of 1080p audio-video generation with multimedia references.",
-      "highlights": [
-        "每秒25格，原生請求最多20項參照，並有時間線及局部編輯控制。",
-        "這次是旗艦版，與114B預覽版不同；開源權重及完整報告尚在計劃。"
-      ],
-      "highlights_en": [
-        "The stated limit is 25 fps and 20 references per native request, with timeline and targeted-edit controls.",
-        "This is the flagship rather than the 114B preview; open weights and a full report remain planned."
-      ],
-      "why": "聲畫與時間線控制接在同一生成流程後，創意團隊可先檢查短片的品牌參照及剪接節奏，再決定哪些鏡頭適合生成。",
-      "why_en": "Combined audio-video and timeline controls let creative teams assess brand references and pacing before selecting shots for generation.",
-      "next_step": "取得接入後，用一份30秒分鏡指定參照素材、對白及剪接點，逐項記錄人物、產品與聲畫是否一致。",
-      "next_step_en": "After obtaining access, specify references, dialogue and cuts for a 30-second storyboard and inspect character, product and audio continuity.",
-      "detail": "本篇依Sand.ai研究公告報道功能，沒有進行產品實測。參數數量是模型規模，不能代替對品牌文字、產品細節及鏡頭連續性的檢查。公司亦承認高速動作可能出現軌跡或連續性瑕疵。編輯建議把易出錯的動作與品牌元素列為驗收項目，並分清已公布能力、實際帳戶接入與尚待開源的權重，避免沿用預覽版資訊推定全部可用。",
-      "detail_en": "Capabilities follow Sand.ai's research announcement, not our product trial. Parameter count does not establish accurate logos, product details or shot continuity. The company acknowledges possible artifacts in extreme high-speed motion. Define acceptance checks around motion and brand elements, distinguishing described capabilities, account access and future open weights.",
-      "url": "https://sand.ai/blog/magi-2",
-      "time": "11月24日",
-      "source": "Sand.ai",
-      "section": "創意生產工具",
-      "region": "中國",
-      "action": "要留意",
-      "action_en": "Watch",
-      "source_kind": "official",
-      "editorial_slug": "magi"
-    },
-    {
-      "title": "Marcora上架Google Chat，把品牌參考庫帶進行銷與銷售對話",
-      "title_en": "Marcora brings brand-reference answers and drafts into Google Chat",
-      "summary": "Marcora宣布Google Chat行銷代理上架，團隊可在工作對話中查詢品牌定位與競爭資料，並草擬內容。",
-      "summary_en": "Marcora announced its Google Chat marketing agent for brand-positioning and competitor questions and content drafts within work conversations.",
-      "highlights": [
-        "代理使用團隊整理的品牌基礎及參考庫，可組合不同角色與行業的訊息。",
-        "每人須連接帳戶；Google Workspace可能需管理員允許，Teams群組聊天不支援。"
-      ],
-      "highlights_en": [
-        "The agent draws on curated brand and reference material, combining persona and industry context.",
-        "Each person connects an account; Workspace approval may be needed, and Teams group chats are unsupported."
-      ],
-      "why": "已批准品牌背景進入工作對話後，產品行銷可決定哪些角色與行業說法可組合成銷售話術，並核對生成稿是否沿用正確依據。",
-      "why_en": "Bringing approved context into chat lets product marketers decide how persona and industry messages combine in sales drafts and inspect their basis.",
-      "next_step": "選一個買家角色及行業，要求代理組合話術，逐句對照定位、產品與競爭參考，再把已確認版本存回團隊文件。",
-      "next_step_en": "Choose a persona and industry, generate a talk track, compare it with positioning, product and competitor references, then save the reviewed version.",
-      "detail": "消息來自Marcora公司公告。Google Chat是這次上架重點，Slack、Teams及Buzz亦列為可用介面，各自支援的對話範圍不同。代理可把草稿保存成Marcora文件，讓參考背景與成稿分開管理。編輯建議核對每項說法的適用客群與來源，不把「採用已批准資料」理解為「AI生成稿已獲批准」；本篇亦沒有驗證公司對資料處理的保證。",
-      "detail_en": "Google Chat is the new listing; the issuer also describes Slack, Teams and Buzz with different conversation scopes. Drafts can be saved as Marcora documents. Keep approved reference material separate from approved finished copy, checking audience fit and source support. This report does not independently certify the company's data-handling claims.",
-      "url": "https://marcora.ai/blog/marcora-marketing-agent-in-google-chat-slack-teams",
-      "time": "11月24日",
-      "source": "Marcora",
-      "section": "廣告平台 & 行銷科技",
-      "region": "國際",
-      "action": "可即用",
-      "action_en": "Use Now",
-      "source_kind": "official",
-      "editorial_slug": "marcora"
-    },
-    {
-      "title": "SureSignal以beta整合廣告訊號，供AI買量與既有競價平台接入",
-      "title_en": "SureSignal opens beta for aggregated signals feeding AI buying and existing bidding platforms",
-      "summary": "SureSignal公布訊號聚合平台，以單一API、儀表板及合約連接獨立定向與衡量資料，現處beta階段。",
-      "summary_en": "SureSignal announced a beta signal platform combining independent targeting and measurement inputs behind one API, dashboard and contract.",
-      "highlights": [
-        "可把組合訊號送入既有競價系統、精選交易與AI代理。",
-        "正與小型啟動夥伴群合作；訊號驗證與回饋機制按公司說法歸因。"
-      ],
-      "highlights_en": [
-        "Signal blends can feed existing bidding systems, curated deals and AI agents.",
-        "A small launch-partner group is involved; verification and feedback mechanisms are company descriptions."
-      ],
-      "why": "資料採購與媒體購買可分開管理後，買手可選擇要測試的訊號組合，決定哪些資料值得接入現有投放系統。",
-      "why_en": "Separating signal procurement from media buying lets buyers choose blends to test within their existing delivery systems.",
-      "next_step": "申請beta時指定一項活動目標，要求列清訊號來源、驗證方法與混合權重，再與原有訊號設定做可比較的測試。",
-      "next_step_en": "For a beta application, specify one objective and request signal sources, verification methods and blend weights before comparing with existing settings.",
-      "detail": "這是ExchangeWire PressBox刊載的公司公告，並非本刊獨立驗證訊號品質。SSA可理解為把多種廣告訊號集中處理的聚合層，並非另一個媒體購買平台。公司描述用品牌及銷售衡量回饋下一輪權重，尚未提供本篇可驗證的成效結果。編輯建議先釐清每種訊號的覆蓋與評估方法，再決定是否以單一接入取代現有安排。",
-      "detail_en": "This is an issuer announcement carried by ExchangeWire PressBox, not our audit of signal quality. SSA describes a signal-aggregation layer rather than a replacement buying platform. The company describes using brand and sales measurement to adjust future weights, without independently verified results here. Clarify coverage and evaluation methods before changing existing integrations.",
-      "url": "https://www.exchangewire.com/blog/2026/11/24/suresignal-launches-to-power-ai-agentic-buying-with-verified-independent-signal-2/",
-      "time": "11月24日",
-      "source": "SureSignal (ExchangeWire PressBox)",
-      "section": "廣告平台 & 行銷科技",
-      "region": "國際",
-      "action": "要留意",
-      "action_en": "Watch",
-      "source_kind": "official",
-      "editorial_slug": "suresignal"
-    },
-    {
-      "title": "transcosmos宣布採用Profound，支援日本及多語AI搜尋優化",
-      "title_en": "transcosmos adopts Profound to support AI search optimization in Japan and across languages",
-      "summary": "transcosmos宣布將Profound用作trans-GEO的分析與衡量基礎，把AI搜尋觀察連到網站及內容優化。",
-      "summary_en": "transcosmos announced plans to use Profound as trans-GEO's analytics and measurement foundation, linking AI-search observations with website and content work.",
-      "highlights": [
-        "追蹤品牌在AI答案中的出現、引用及推薦，支援診斷。",
-        "服務包括內容、資訊架構及網站優化，亦涵蓋多語言。"
-      ],
-      "highlights_en": [
-        "Brand appearances, citations and recommendations support diagnostics.",
-        "Services cover content, information architecture and website optimization across languages."
-      ],
-      "why": "AI答案觀察加入網站診斷後，服務團隊可按語言及問題找出資訊缺口，決定先修訂哪些頁面與內容結構。",
-      "why_en": "AI-answer observations can help service teams identify language- and query-specific gaps and prioritize pages and information architecture.",
-      "next_step": "選一個日文產品頁及對應英文頁，列出相同購買問題，核對品牌引用與頁面資料差異，再排定內容修訂次序。",
-      "next_step_en": "Compare one Japanese product page with its English counterpart against matching purchase questions, then prioritize revisions from citation and information gaps.",
-      "detail": "生成式引擎優化是讓公司資料更容易被AI搜尋理解及引用的內容與網站工作。這次屬transcosmos服務採用公告，與Profound早前的Teams介面及亞太辦公室消息不同。編輯建議把觀察時點、語言與實際頁面一併保存，讓改版前後可以比較；公司對準確度及品牌可見度的描述，不能直接當成已證明的新增客戶或保證推薦。",
-      "detail_en": "Generative engine optimization concerns how AI search understands and cites company information. This service-adoption announcement differs from earlier Profound interface and office news. Retain observation dates, languages and page versions for comparisons. Supplier claims about accuracy or visibility do not establish new customers or guaranteed recommendations.",
-      "url": "https://www.prnewswire.com/news-releases/transcosmos-introduces-profound-a-leading-ai-marketing-platform-at-the-forefront-of-the-global-ai-search-market-to-japan-ahead-of-others-302950010.html",
-      "time": "11月24日",
-      "source": "transcosmos",
-      "section": "廣告平台 & 行銷科技",
-      "region": "國際",
-      "action": "要留意",
-      "action_en": "Watch",
-      "source_kind": "official",
-      "editorial_slug": "profound-japan"
-    },
-    {
-      "title": "transcosmos推出trans-AI Voice，把門店對話接到顧客資料與行銷跟進",
-      "title_en": "transcosmos launches trans-AI Voice to connect offline conversations with customer data and follow-up",
-      "summary": "transcosmos公布trans-AI Voice，結合對話記錄、AI洞察及顧客資料平台，把線下互動帶進銷售與行銷流程。",
-      "summary_en": "transcosmos announced trans-AI Voice, combining conversation capture, AI insights and customer-data connections for sales and marketing workflows.",
-      "highlights": [
-        "涵蓋門店、商務會議及聯絡中心，透過Treasure AI Voice記錄及摘要。",
-        "對話可結合購買與行為資料，再接入CRM及行銷自動化；成效未經本刊驗證。"
-      ],
-      "highlights_en": [
-        "Treasure AI Voice captures and summarizes store, meeting and contact-center conversations.",
-        "Conversation data can join purchase and behavioral records and feed CRM and marketing automation; outcomes are not independently verified."
-      ],
-      "why": "線下顧慮可與交易資料對照後，零售及B2B團隊可決定哪些產品說明或跟進訊息需要修訂，而非只依賴前線印象。",
-      "why_en": "Comparing offline concerns with transaction data can help retail and B2B teams prioritize product explanations and follow-up messages.",
-      "next_step": "選一類獲准記錄的門店諮詢，人工核對AI摘要中的購買顧慮，再與CRM記錄配對，測試一項針對性的跟進訊息。",
-      "next_step_en": "Choose an authorized store-consultation category, check AI summaries of purchase concerns, match CRM records and test one targeted follow-up.",
-      "detail": "VoC即顧客之聲，CDP則是整合顧客資料的平台。這次新服務把原本分散的線下對話與後續系統相連，屬公司公布的處理機制。AI摘要仍須與原對話核對，記錄範圍及用途亦應按實際場景確認。編輯建議先找出一項可追溯的顧慮與跟進決定，再評估訊息是否改善；本篇沒有把供應商對贏單率或收入的描述當成已證明結果。",
-      "detail_en": "VoC means voice of the customer; a CDP unifies customer data. The announcement describes connecting fragmented offline dialogue to downstream systems. Check summaries against the conversation and confirm recording scope and purpose. Start with one traceable concern and follow-up decision; supplier statements do not establish higher win rates or revenue.",
-      "url": "https://www.prnewswire.com/news-releases/transcosmos-launches-trans-ai-voice-to-drive-sales-growth-and-cx-transformation-by-leveraging-customer-voices-from-offline-touchpoints-including-in-store-interactions-and-business-meetings-302949237.html",
-      "time": "11月24日",
-      "source": "transcosmos",
-      "section": "廣告平台 & 行銷科技",
-      "region": "國際",
-      "action": "可即用",
-      "action_en": "Use Now",
-      "source_kind": "official",
-      "editorial_slug": "trans-voice",
-      "verification_url": "https://www.streetinsider.com/PRNewswire/transcosmos%2Blaunches%2Btrans-AI%2BVoice%2Bto%2Bdrive%2Bsales%2Bgrowth%2Band%2BCX%2Btransformation%2Bby%2Bleveraging%2Bcustomer%2Bvoices%2Bfrom%2Boffline%2Btouchpoints%2C%2Bincluding%2Bin-store%2Binteractions%2Band%2Bbusiness%2Bmeetings/27390218.html"
-    },
-    {
-      "title": "Stensul檢查電郵優惠是否易被AI讀取，摘要預覽仍待推出",
-      "title_en": "Stensul checks whether email offers are AI-readable; summary preview remains planned",
-      "summary": "Stensul新增寄送前AI優惠可讀性檢查及Gmail促銷註記，摘要預覽則計劃於2027年初推出。",
-      "summary_en": "Stensul added pre-send AI offer-readability checks and Gmail Promotions annotations; summary preview is planned for early 2027.",
-      "highlights": [
-        "檢查優惠藏在圖片、欠缺預覽文字及主旨與正文不一致等問題。",
-        "促銷註記按電郵設定並由管理員授權；現有功能並非Gmail摘要模擬器。"
-      ],
-      "highlights_en": [
-        "Checks flag image-only offers, missing preheaders and subject-body mismatches.",
-        "Annotations are set per email under admin controls; the current feature is not a Gmail summary simulator."
-      ],
-      "why": "優惠可讀性加入寄送前檢查後，電郵團隊可決定哪些圖片優惠須補成文字，以及哪些促銷資料需要逐封更新。",
-      "why_en": "Pre-send readability checks help email teams identify offers needing live text and promotion details requiring per-message updates.",
-      "next_step": "取同一優惠的圖片版與文字版，檢查兩者是否被指出缺漏，再核對主旨、預覽文字、促銷碼及到期日是否一致。",
-      "next_step_en": "Compare image-only and live-text versions of one offer, then reconcile subject, preheader, promo code and expiry date before approval.",
-      "detail": "QA即寄送前的品質檢查。消息按Business Wire公司新聞稿整理，原公告日期是11月23日，而非其他網站轉載日期。這次檢查重點是讓優惠資料可讀，不能保證Gmail一定採用某段摘要或促銷呈現。編輯建議把修訂原因記在電郵版本旁，保留正式批准環節；2027年初的預覽計劃與已提供的檢查功能應分開評估。",
-      "detail_en": "QA means quality assurance before sending. This report follows the November 23 issuer release, not later republication dates. Readable offers do not guarantee a particular Gmail summary or display. Record revisions alongside email versions and retain approval; evaluate the planned 2027 preview separately from current checks.",
-      "url": "https://week.marketminute.com/article/bizwire-2026-11-23-stensul-launches-new-features-to-help-marketers-win-the-ai-inbox-this-holiday-season",
-      "time": "11月23日",
-      "source": "Stensul (Business Wire release)",
-      "section": "廣告平台 & 行銷科技",
-      "region": "國際",
-      "action": "可即用",
-      "action_en": "Use Now",
-      "source_kind": "official",
-      "editorial_slug": "stensul"
-    },
-    {
-      "title": "OpenAI披露Clay案例：客戶研究進入ChatGPT與Codex，模型按任務分工",
-      "title_en": "OpenAI details Clay's customer-research workflows in ChatGPT and Codex",
-      "summary": "OpenAI在11月24日客戶案例中描述Clay如何把潛客研究、資料補全及市場拓展流程帶入ChatGPT與Codex。",
-      "summary_en": "OpenAI's November 24 customer story describes Clay bringing prospect research, enrichment and go-to-market workflows into ChatGPT and Codex.",
-      "highlights": [
-        "Claygent使用模型做研究、資格判斷、資料補全與訊號偵測。",
-        "Sol作主要模型，Astra處理較難任務，Luna用於成本敏感工作；未披露獨立銷售成效。"
-      ],
-      "highlights_en": [
-        "Claygent uses models for research, qualification, enrichment and signal detection.",
-        "Sol is primary, Astra handles harder tasks and Luna cost-sensitive work; no independent sales results are supplied."
-      ],
-      "why": "同一客戶背景可跨研究與銷售工作使用後，B2B團隊可決定哪些資料需先補全，以及哪些任務值得配置較高推理成本。",
-      "why_en": "Shared account context helps B2B teams prioritize enrichment and decide which tasks merit more expensive reasoning.",
-      "next_step": "選一組潛客，把公開研究、資格判斷及銷售簡報分開列成任務，比較各步資料依據與成本，再決定模型分工。",
-      "next_step_en": "Separate public research, qualification and briefing for a lead sample, then compare evidence and cost at each step before choosing model roles.",
-      "detail": "這是模型供應商發布的客戶案例，日期代表新案例披露，並非整合首次上線。GTM即市場拓展，指把客戶資料轉成接觸及銷售安排的流程。案例說明不同模型與介面的用途，沒有本刊驗證的勝單或收入提升。編輯建議保留每項客戶判斷的來源，並把未來語音演示及其他構想與現有研究功能分開，避免由願景推定已可使用。",
-      "detail_en": "This is a vendor-published customer story, not a dated integration launch. Go-to-market workflows turn account data into outreach and sales activity. Model and interface roles are described without independently verified wins or revenue. Retain evidence behind account judgments and distinguish existing research from prospective voice demonstrations and other future ideas.",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai/",
-      "time": "11月24日",
-      "source": "OpenAI (Clay customer story)",
-      "section": "行業影響 & 品牌案例",
+      "why": "編輯推論：代理接入改為受管入口，會影響客戶電郵與文件自動化的授權及維護；代理商應先列出仍走REST的AI流程，排定遷移與成本預算。",
+      "why_en": "Editorial inference: governed agent entry points change authorization and maintenance for client email and document automation. Agencies should inventory AI workflows using REST and budget their migration.",
+      "next_step": "盤點讀寫Workspace的AI代理，按專用OAuth、確認規則及兩個生效日期建立遷移清單。",
+      "next_step_en": "Inventory Workspace agents and build a migration list covering dedicated OAuth, confirmation rules and both effective dates.",
+      "detail": "這次改變同時涉及接入工具及代理治理，不能只當成多一個連接器。Google說明MCP與CLI已有使用者確認、權限及稽核機制；限時批准、使用者活動檢視及部分敏感檔案限制仍列後續推出。團隊須按實際管理員設定檢查可用權限，並把傳統應用與AI代理的要求分開。公告沒有證明任何客戶流程已通過安全驗證，也沒有給出可直接套用的省時或回報數字。",
+      "detail_en": "The announcement combines access tools with agent governance. Some controls, including time-limited approvals and user activity views, remain forthcoming. Check actual administrator settings and distinguish AI agents from conventional applications. The announcement does not certify a client workflow or establish savings.",
+      "section": "AI 大模型 & 市場動態",
       "region": "國際",
       "action": "影響生意",
       "action_en": "Business Impact",
+      "source": "Google Workspace",
+      "url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+      "time": "11月25日",
       "source_kind": "official",
-      "editorial_slug": "clay"
+      "editorial_slug": "workspace-agent-access"
     },
     {
-      "title": "MYAVANA黑五活動先做AI髮質分析，再導向個人化產品選購",
-      "title_en": "MYAVANA's Black Friday campaign puts AI hair profiling before personalized shopping",
-      "summary": "UrbanGeekz報道，Meet MYAVANA活動以HairAI髮質分析引導產品推薦，再連接零售夥伴的選購流程。",
-      "summary_en": "UrbanGeekz reports that Meet MYAVANA uses HairAI profiling to guide personalized product discovery and shopping through retail partners.",
+      "title": "Claude的MCP連接加入技能beta與背景任務，確認流程可中途停下",
+      "title_en": "Claude adds MCP skills beta, background tasks and mid-call confirmations",
+      "summary": "Anthropic於11月24日把Skills over MCP帶入公開beta，讓伺服器連工具一併提供工作指引；Tasks及Elicitation正式提供，檔案傳送仍列即將推出。",
+      "summary_en": "Anthropic’s November 24 update introduces Skills over MCP in public beta, makes Tasks and Elicitation generally available, and keeps File Uploads forthcoming.",
       "highlights": [
-        "用戶先建立Hair ID，再按髮質需求及天氣等背景取得推薦。",
-        "活動將於11月27至30日推動黑五至網購星期一選購；未公布銷售成效。"
+        "技能按需載入，隨伺服器更新，不需另行安裝。",
+        "Tasks可背景處理；Elicitation可在付費或刪除等操作前要求輸入。"
       ],
       "highlights_en": [
-        "Users establish a Hair ID before recommendations based on hair needs and context such as weather.",
-        "The campaign promotes shopping for November 27–30, from Black Friday to Cyber Monday; no sales results are reported."
+        "Skills load when needed and update with the server.",
+        "Tasks run in the background; Elicitation can pause consequential operations for input."
       ],
-      "why": "AI分析放在優惠之前，美容行銷團隊可決定導購入口先問哪些髮質需要，再把適合的商品與零售連結呈現給用戶。",
-      "why_en": "Putting profiling before discounts helps beauty marketers specify which hair needs to capture before presenting products and retail links.",
-      "next_step": "檢視一次Hair ID到產品推薦再到零售頁的流程，列清每步使用的需求訊號，核對推薦理由與商品資料能否對應。",
-      "next_step_en": "Review the Hair ID-to-recommendation-to-retailer journey, identify each need signal and check whether recommendation reasons match product information.",
-      "detail": "本篇報道的是假日活動機制，並不把11月25日當成AI助理首次推出日期。Hair ID可理解為用於產品配對的個人髮質檔案；品牌說法仍須與實際產品資料分開。編輯建議檢查推薦理由、零售連結及用戶看到的優惠是否一致，避免由個人化流程推定已改善髮質或提升轉換。這是一個AI導購案例，並非一般代言活動或已驗證成效報告。",
-      "detail_en": "The news is the holiday activation, not a November 25 debut for the assistant. Hair ID is a profile used for product matching. Check recommendation reasons, retail links and visible offers against product information. A personalized journey does not establish improved hair condition or conversion; this is an AI shopping mechanism, not an outcomes study.",
-      "url": "https://urbangeekz.com/2026/11/myavana-ai-hair-care-shopping-assistant/",
-      "time": "11月25日",
-      "source": "UrbanGeekz",
-      "section": "行業影響 & 品牌案例",
+      "why": "編輯推論：連接器開始同時傳遞操作指引及確認流程，CRM研究與商店更新不再只靠一次工具呼叫；團隊應把背景任務的完成通知及批准責任寫入工作流程。",
+      "why_en": "Editorial inference: connectors now carry guidance and confirmation steps as well as tool calls. CRM research and store updates need explicit completion handling and approval ownership for background work.",
+      "next_step": "檢查現有MCP連接是否支援新能力，先在測試帳戶確認長任務完成通知與高影響操作批准。",
+      "next_step_en": "Check connector support, then test task completion handling and consequential-action approval in a test account.",
+      "detail": "各項能力的開放階段不同。Skills beta在Pro、Max及Ultra預設開啟，Team須管理員啟用，Enterprise仍待加入。Tasks及Elicitation在上述個人方案正式提供，Team及Enterprise逐步推出。官方以CRM研究及商店設計說明用途，這些是功能例子，不能當作本刊實測。File Uploads仍未列為已正式提供，不能先承諾客戶可以在所有方案傳送試算表或圖片。",
+      "detail_en": "Availability differs by feature. Skills beta is on by default for Pro, Max and Ultra, requires Team admin enablement and is still forthcoming for Enterprise. Tasks and Elicitation are rolling out to Team and Enterprise. Vendor examples illustrate workflows rather than independently tested gains. File Uploads should not yet be promised across all plans.",
+      "section": "AI 大模型 & 市場動態",
       "region": "國際",
       "action": "可即用",
       "action_en": "Use Now",
-      "source_kind": "media",
-      "editorial_slug": "myavana"
+      "source": "Anthropic",
+      "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+      "time": "11月24日",
+      "source_kind": "official",
+      "editorial_slug": "mcp-skills-tasks"
     },
     {
-      "title": "Claude Duet研究預覽擴至印度，個人候補與企業測試分開",
-      "title_en": "Claude Duet research preview reaches India with waitlists and separate business betas",
-      "summary": "Analytics India Magazine報道，Claude Duet研究預覽擴至印度，個人方案候補、Team公開beta及Enterprise私人beta分開處理。",
-      "summary_en": "Analytics India Magazine reports an India expansion of the Duet research preview, separating personal-plan waitlists, Team public beta and Enterprise private beta.",
+      "title": "GLM-5.4接入AutoClaw，指定Coding Plan用戶獲1.5倍用量額度",
+      "title_en": "GLM-5.4 reaches AutoClaw with 1.5x quota for specified Coding Plans",
+      "summary": "Z.ai旗下AutoClaw於11月23日公布接入GLM-5.4，可透過GLM Coding Plan使用；V2、V3及Team版在AutoClaw內使用該模型時有1.5倍額度。",
+      "summary_en": "AutoClaw announced GLM-5.4 integration on November 23. Coding Plan V2, V3 and Team users receive 1.5x usage quota for the model inside AutoClaw.",
       "highlights": [
-        "Pro、Max及Ultra須加入候補，候補不代表帳戶已獲接入。",
-        "公司稱背景代理在發訊息、付款、簽署及刪除資料前須用戶批准。"
+        "官方把GLM-5.4列為最新旗艦模型。",
+        "額度安排限於文中列明的計劃及AutoClaw場景。"
       ],
       "highlights_en": [
-        "Pro, Max and Ultra use a waitlist, which does not establish active access.",
-        "The company says messages, payments, signatures and deletions require user approval."
+        "Z.ai describes GLM-5.4 as its latest flagship model.",
+        "The quota arrangement applies to the listed plans inside AutoClaw."
       ],
-      "why": "印度團隊增加按方案申請背景代理的途徑，可先決定哪些客戶資料整理適合交予預覽，哪些對外動作仍需逐次審閱。",
-      "why_en": "Indian teams gain plan-specific routes to background agents and can select data-preparation tasks while retaining review of outward actions.",
-      "next_step": "印度團隊先確認帳戶實際候補或beta狀態，再用一項客戶會議整理任務檢查背景輸出與發送前批准，通過後才擴大範圍。",
-      "next_step_en": "Indian teams should confirm actual waitlist or beta status, then inspect one client-meeting preparation task and its send-approval step before widening use.",
-      "detail": "這次按直接報道中的Anthropic說法整理，並非本刊產品實測。研究預覽及beta表示仍處測試階段，個人方案排隊與已啟用的商業帳戶不能混為一談。編輯建議用同一項會議任務記錄代理提出甚麼、做了甚麼及在哪一步要求批准；這能幫助團隊判斷分工，不代表已證明省時、安全保證或香港亦可接入。",
-      "detail_en": "This follows Anthropic statements in direct reporting, not our product trial. Research preview and beta remain testing stages; a personal waitlist is distinct from enabled business access. Log proposals, completed work and approval requests for one meeting task to assess delegation. No time-saving, security certification or Hong Kong availability is established.",
-      "url": "https://analyticsindiamag.com/ai-news/anthropic-brings-claude-duet-ai-agent-to-india",
-      "time": "11月25日",
-      "source": "Analytics India Magazine",
+      "why": "編輯推論：模型已進入既有代理工具，行銷開發團隊可用相同活動小工具任務比較輸出及修訂成本；額度增加本身不能證明品質或速度提升。",
+      "why_en": "Editorial inference: availability inside an existing agent tool lets marketing developers compare the same campaign utility task and revision cost. Extra quota does not establish better quality or speed.",
+      "next_step": "合資格用戶以不含客戶機密的活動工具任務做對照測試，記錄完成率及人工修訂。",
+      "next_step_en": "Eligible users can compare a non-confidential campaign utility task and record completion and manual revisions.",
+      "detail": "本篇採用同一事件的官方AutoClaw公告，因主模型網誌未能取得可讀正文，報道範圍收窄至已確認的產品接入及方案條件。1.5倍是用量額度，不是運算速度，也不是所有API或其他工具通用的折扣。公告沒有在此交代權重下載、模型架構或跨區服務資格，因此不能據此下結論。測試時仍須保留既有程式審查及資料處理要求。",
+      "detail_en": "The main model blog was unreadable, so this report relies on the same-event official AutoClaw announcement and stays within its access terms. The multiplier concerns quota, not speed or an API-wide discount. No claims about downloadable weights, architecture or regional eligibility are inferred. Existing code review and data handling checks remain relevant.",
+      "section": "AI 大模型 & 市場動態",
+      "region": "中國",
+      "action": "可即用",
+      "action_en": "Use Now",
+      "source": "Z.ai AutoClaw",
+      "url": "https://autoclaw.z.ai/en/blog/model/GLM-5.4/",
+      "time": "11月23日",
+      "source_kind": "official",
+      "editorial_slug": "glm54-autoclaw"
+    },
+    {
+      "title": "Muse進入英國，零售與旅遊品牌面對代理代辦的新入口",
+      "title_en": "Muse launches in the UK, adding an agent-mediated route to retail and travel",
+      "summary": "Meta於11月23日宣布Muse向英國18歲以上用戶開放，支援手機、網頁及WhatsApp，並與英國零售及旅遊品牌合作；重要動作須先獲用戶確認。",
+      "summary_en": "Meta announced Muse for UK adults on November 23 across mobile, web and WhatsApp, with retail and travel partners and user confirmation before consequential actions.",
+      "highlights": [
+        "部分品牌可連接個人帳戶，其他品牌由Muse操作網站。",
+        "免費使用並有可選訂閱；PayPal及AI眼鏡接入仍屬後續安排。"
+      ],
+      "highlights_en": [
+        "Some brands support account connections; others use website interaction.",
+        "Free use has optional subscriptions; PayPal and AI-glasses access remain forthcoming."
+      ],
+      "why": "編輯推論：購物路徑可能由人手瀏覽轉為代理讀取及代辦，影響商品資料、登入與結帳交接；服務英國市場的品牌應測試代理能否正確理解庫存及重要條款。",
+      "why_en": "Editorial inference: agent-mediated shopping changes product-data, sign-in and checkout handoffs. Brands serving the UK should test whether agents correctly interpret stock and key conditions.",
+      "next_step": "選一條英國顧客旅程，分開測試網站操作與帳戶連接，記錄確認提示及錯誤交接。",
+      "next_step_en": "Test one UK customer journey, separating website interaction from account linking and recording confirmations and failed handoffs.",
+      "detail": "原文於11月23日刊出，列出的伙伴包括Marks & Spencer、ASOS、Currys及旅遊公司。合作名單不代表每間品牌都具備同一種接入深度：部分可取用已連帳戶，部分只讓代理瀏覽及操作網站。Meta描述的私隱與安全設計仍須歸因公司，不能當成本刊驗證。公告亦沒有交代香港開放安排或商戶轉化數據，因此本篇只分析英國旅程的新變化。",
+      "detail_en": "The post was published November 23 and updated November 24. Partner names do not imply uniform integration: account connections and website navigation differ. Meta’s privacy and security descriptions are company statements, not this publication’s certification. The announcement establishes neither Hong Kong availability nor merchant conversion gains.",
+      "section": "AI 大模型 & 市場動態",
+      "region": "國際",
+      "action": "影響生意",
+      "action_en": "Business Impact",
+      "source": "Meta",
+      "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+      "time": "11月23日",
+      "source_kind": "official",
+      "editorial_slug": "muse-uk"
+    },
+    {
+      "title": "Amazon簽約購買Decart優化技術，交易仍待監管批准",
+      "title_en": "Amazon signs agreement for Decart optimization technology, subject to clearance",
+      "summary": "Amazon於11月23日宣布簽約購買Decart Optimization Stack的專有技術，並計劃招聘其創辦人及研究工程團隊；交易仍待交割條件與監管批准。",
+      "summary_en": "Amazon announced a November 23 agreement to purchase Decart Optimization Stack technology and bring its founders and research team to Amazon. Closing conditions, including regulatory clearance, remain.",
+      "highlights": [
+        "技術定位是連結軟體、模型與硬體的效能優化。",
+        "雙方自2025年合作；未公布本篇可核實的交易價格。"
+      ],
+      "highlights_en": [
+        "The technology targets performance across software, models and hardware.",
+        "The collaboration began in 2025; no transaction price is established here."
+      ],
+      "why": "編輯推論：雲端競爭正延伸至晶片與推理優化整合，可能影響未來行銷代理的供應商選擇；採購應追蹤實際上線與帳單變化，不能先把預期降本寫進預算。",
+      "why_en": "Editorial inference: cloud competition is extending into chip and inference optimization. Marketing AI buyers should track actual deployment and billing changes before budgeting expected savings.",
+      "next_step": "向AI服務商查明採用的推理平台及價格更新機制，待技術整合落地後再比較總成本。",
+      "next_step_en": "Ask vendors about their inference platform and price revision process; compare total cost after integration reaches production.",
+      "detail": "Amazon把這項協議放在自研晶片與模型效率策略之中，並提到雙方此前已在Trainium合作。這是技術與人才安排，原文仍以未來式描述效益，不能改寫成整間Decart已完成被收購，亦不能保證現有AWS客戶立即獲得更低價格或更快模型。對行銷團隊而言，現階段較有用的是更新供應商觀察清單，而非因公告即時遷移生產工作負載。",
+      "detail_en": "Amazon places the agreement within its custom-chip and model-efficiency strategy, following earlier Trainium collaboration. The announcement concerns technology and anticipated hiring; expected benefits remain forward-looking. It does not establish immediate AWS price cuts or justify moving production marketing workloads solely on this news.",
+      "section": "AI 大模型 & 市場動態",
+      "region": "國際",
+      "action": "影響生意",
+      "action_en": "Business Impact",
+      "source": "Amazon",
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+      "time": "11月23日",
+      "source_kind": "official",
+      "editorial_slug": "amazon-decart"
+    },
+    {
+      "title": "Sierra公布17.5億美元融資，按結果收費的AI客服平台擴張",
+      "title_en": "Sierra announces $1.75B funding as outcome-priced customer agents expand",
+      "verification_url": "https://www.fenwick.com/insights/experience/fenwick-represents-sierra-175b-series-f-funding",
+      "summary": "Sierra於11月23日公布17.5億美元Series F，估值300億美元，由Greenoaks及Lightspeed領投；交易律師亦發布融資公告。",
+      "summary_en": "Sierra announced a $1.75 billion Series F at a $30 billion valuation on November 23, co-led by Greenoaks and Lightspeed. Its transaction counsel also published the financing.",
+      "highlights": [
+        "資金用於AI代理平台成長及客戶擴展。",
+        "既有模式按已完成結果計費，融資本身不證明客戶回報。"
+      ],
+      "highlights_en": [
+        "The stated use is platform growth and customer expansion.",
+        "Its existing model charges for outcomes; financing does not prove customer returns."
+      ],
+      "why": "編輯推論：大型融資可能加快客服代理的市場競爭，影響企業採購與續約選擇；按結果計費尤其需要先定義「解決」及爭議處理，避免把代理完成動作當成顧客問題已解決。",
+      "why_en": "Editorial inference: financing can intensify competition in customer agents and affect procurement. Outcome-priced contracts particularly need a clear definition of resolution and a dispute process.",
+      "next_step": "比較客服代理報價時，把可計費結果、人工轉接及重開個案規則逐項列入合約評估。",
+      "next_step_en": "Compare billable outcomes, human handoffs and reopened-case rules when evaluating customer-agent contracts.",
+      "detail": "本篇把11月23日公布的融資當作產業事件，沒有把既有產品功能重新包裝成新推出。Sierra創辦人在公告中說明按問題解決等結果計費，並由團隊設定目標與防護規則。這是理解商業模式的背景，不是第三方量度的成效；公司對收入及部署速度的描述亦未用作客戶ROI證據。交易律師公告可核對金額、估值及領投方，不能代替使用者對準確率或服務品質的評估。",
+      "detail_en": "This is a financing story, not a relaunch of existing features. Sierra’s outcome-pricing description provides commercial context. Neither financing nor company revenue claims establish customer ROI. Counsel’s announcement corroborates transaction terms, while service quality, escalation behavior and resolution accuracy still require buyer evaluation.",
+      "section": "AI 大模型 & 市場動態",
+      "region": "國際",
+      "action": "影響生意",
+      "action_en": "Business Impact",
+      "source": "Sierra",
+      "url": "https://sierra.ai/blog/series-f-30b",
+      "time": "11月23日",
+      "source_kind": "official",
+      "editorial_slug": "sierra-series-f"
+    },
+    {
+      "title": "OpenAI醫療模型配置開放API，專用檢索與患者資料要求分開",
+      "title_en": "OpenAI opens healthcare model configurations in the API with separate PHI requirements",
+      "summary": "OpenAI於11月24日宣布醫療模型配置可供API組織使用，經Responses API調用，無須另設ChatGPT for Healthcare工作區；使用患者資料仍有獨立要求。",
+      "summary_en": "OpenAI’s November 24 release makes healthcare model configurations available through the Responses API without a Healthcare workspace. Protected health information remains subject to separate requirements.",
+      "highlights": [
+        "啟用web search後可搜尋專用醫療索引並產生附引用的答案。",
+        "配置存取不代表獲准處理PHI；仍須適用BAA及帳戶、工具設定。"
+      ],
+      "highlights_en": [
+        "Enabled web search can use a dedicated healthcare index for cited answers.",
+        "Configuration access alone does not authorize PHI; BAA and account/tool requirements apply."
+      ],
+      "why": "編輯推論：垂直模型配置降低建立醫療證據研究工具的接入障礙，影響醫療行銷團隊的資料蒐集；應把公開文獻研究與患者資料流程分開評估，並逐項覆核引用。",
+      "why_en": "Editorial inference: specialized configurations change access to medical-evidence research tools. Healthcare marketers should separate public-literature research from patient-data workflows and verify citations.",
+      "next_step": "先以公開文獻測試引用核對流程；任何患者資料接入另行檢查協議、帳戶及工具資格。",
+      "next_step_en": "Test citation review with public literature first; assess agreements and account/tool eligibility separately before patient-data use.",
+      "detail": "官方把配置定位為醫療研究與證據整理，並列出Astra及Sol等模型。專用索引只在啟用網頁搜尋時生效，並不表示每次請求都自動搜尋。開發者仍須覆核答案與引用，配置亦不取代專業醫療判斷。對醫療內容團隊而言，可評估的是研究工具的接入方式，而非把模型輸出直接轉成療效或診斷聲稱；本篇沒有實測醫療準確率或給予臨床建議。",
+      "detail_en": "The configurations support healthcare research and evidence synthesis, with the dedicated index used when web search is enabled. Answers and citations still need review and do not replace professional medical judgment. This is a platform-access report, not a clinical accuracy test or permission to turn model output into treatment claims.",
       "section": "AI 大模型 & 市場動態",
       "region": "國際",
       "action": "要留意",
       "action_en": "Watch",
+      "source": "OpenAI",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "time": "11月24日",
+      "source_kind": "official",
+      "editorial_slug": "healthcare-api-config"
+    },
+    {
+      "title": "Omneky推出常駐廣告代理，保存品牌歷史並提出投放後更新",
+      "title_en": "Omneky launches an always-on ad agent with brand memory and post-launch proposals",
+      "summary": "Omneky在11月25日公司新聞稿宣布Always-On AI Growth Agent已可用，涵蓋brief、創意與投放後監察，為品牌保留持續狀態並按表現提出更新。",
+      "summary_en": "Omneky’s November 25 issuer release announces an available Always-On AI Growth Agent covering briefs, creative and post-launch monitoring with persistent brand state.",
+      "highlights": [
+        "產品、素材及活動歷史可跨Slack與網頁延續。",
+        "表現監察可提出創意更新；預算、素材與批准仍由人員控制。"
+      ],
+      "highlights_en": [
+        "Products, assets and campaign history persist across Slack and web.",
+        "Monitoring proposes creative updates while marketers retain budgets, assets and approvals."
+      ],
+      "why": "編輯推論：代理由單次生成延伸至投放後監察，會改變素材輪替與批准責任；媒體團隊須先定義哪些變更可建議、哪些必須人工批准，避免常駐流程累積錯誤。",
+      "why_en": "Editorial inference: extending agents into post-launch monitoring changes creative rotation and approval ownership. Media teams need boundaries for proposed changes and mandatory approvals.",
+      "next_step": "以一個受限預算活動檢查建議、批准及變更紀錄，對照原有素材輪替流程。",
+      "next_step_en": "Use one budget-limited campaign to inspect proposals, approvals and change logs against the existing creative-rotation process.",
+      "detail": "這次新增重點是持續的品牌狀態及投放後監察，不是把此前Slack連接器重新當成新產品。公司說明使用者先提供brief與品牌素材，代理再處理策略、創意及活動，並保留審閱與批准。新聞稿帶有供應商推廣性質，內部廣告品質評測與平台經手支出不能證明客戶增量成效。本篇只報道可核實的工作流程及開放聲明，沒有聲稱本刊已代客戶啟動投放。",
+      "detail_en": "The new scope is persistent brand state and post-launch monitoring, rather than the older Slack integration. The issuer describes review and approval throughout the workflow. Its promotional release and internal ad-quality evaluation do not establish incremental customer returns. This report covers the stated workflow and availability without claiming a live campaign trial.",
+      "section": "廣告平台 & 行銷科技",
+      "region": "國際",
+      "action": "可即用",
+      "action_en": "Use Now",
+      "source": "Omneky via PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/omneky-launches-the-always-on-omneky-agent-an-autonomous-agent-that-creates-launches-and-continuously-improves-ad-campaigns-302949953.html",
+      "time": "11月25日",
+      "source_kind": "official",
+      "editorial_slug": "omneky-always-on"
+    },
+    {
+      "title": "RCS過載回應改為503，CRM須重查重試、備用短信與防重複",
+      "title_en": "RCS changes overload responses to 503, requiring retry and fallback review",
+      "summary": "Google的RCS for Business在11月26日更新指定API過載回應，改用503；指引要求先退避重試並保留messageId。同週亦新增富卡片完整顯示媒體的設定。",
+      "summary_en": "Google’s November 26 RCS update changes specified overload responses to 503, with backoff retries and messageId reuse. The same week also adds uncropped rich-card media scaling.",
+      "highlights": [
+        "策略檢查過載的503代表請求未接收或排隊，先重試再考慮備用渠道。",
+        "409 ALREADY_EXISTS代表先前成功，不再重試或改發短信。"
+      ],
+      "highlights_en": [
+        "A policy-check overload 503 means the request was not accepted or queued; retry before fallback.",
+        "409 ALREADY_EXISTS means an earlier attempt succeeded; stop retries and fallback."
+      ],
+      "why": "編輯推論：錯誤語義改變會影響CRM發送器的重試與短信備援，錯誤分流可能造成重複訊息或額外費用；營運與開發應共同檢查實作，而非只更新文案。",
+      "why_en": "Editorial inference: changed error semantics affect CRM retries and SMS fallback. Incorrect handling risks duplicate messages or extra costs, requiring an implementation review alongside campaign operations.",
+      "next_step": "在測試環境模擬503與409，核對退避、同一messageId及停止備用發送的條件。",
+      "next_step_en": "Simulate 503 and 409 in a test environment and verify backoff, messageId reuse and fallback-stop conditions.",
+      "detail": "這是實質MarTech工作流程改變，並不涉及新增AI模型。官方列明受影響的方法包括訊息建立、刪除、事件、能力查詢及檔案建立；不可把特定過載狀況推廣成所有錯誤都同樣處理。11月24日新增的SCALE_TO_FIT則影響素材檢查，可避免富卡片預設置中裁切遮掉重要內容。兩項更新整合為同一則RCS週報新聞，技術機制本身沒有證明送達率或轉化提升。",
+      "detail_en": "This is a substantive messaging-workflow change, not a new AI model. The specified overload condition affects message creation/deletion, events, capability checks and file creation; it should not be generalized to every error. November 24’s SCALE_TO_FIT setting also changes creative QA by preserving whole media assets. These channel updates are consolidated without claiming delivery or conversion gains.",
+      "section": "廣告平台 & 行銷科技",
+      "region": "國際",
+      "action": "可即用",
+      "action_en": "Use Now",
+      "source": "Google Developers",
+      "url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+      "time": "11月26日",
+      "source_kind": "official",
+      "editorial_slug": "rcs-retry-media"
+    },
+    {
+      "title": "Otto結束公開beta，網站、搜尋、社交與廣告變更先由人批准",
+      "title_en": "Otto exits public beta with approved changes across websites, search, social and ads",
+      "summary": "IslaIntel於11月27日公司新聞稿宣布Otto正式推出，結束五個月公開beta，由AI網站管理擴至多渠道行銷；公司說所有變更須先獲人員批准。",
+      "summary_en": "IslaIntel’s November 27 issuer release announces Otto’s general launch after five months in public beta, expanding AI webmaster functions into multi-channel marketing with human approval before changes go live.",
+      "highlights": [
+        "連接網站、分析與搜尋工具，並檢視Meta及Google Ads表現。",
+        "可透過自家app、電郵、WhatsApp或MCP連接器提出需求。"
+      ],
+      "highlights_en": [
+        "It connects website, analytics and search tools and reviews Meta and Google Ads results.",
+        "Requests can come through its app, email, WhatsApp or MCP connectors."
+      ],
+      "why": "編輯推論：小企業可把網站修訂與廣告建議放進同一批准流程，影響代理商服務多客戶的交接；應先確認每個帳戶的權限隔離及誰有最後發布權。",
+      "why_en": "Editorial inference: combining site edits and ad proposals changes multi-client agency handoffs. Check account isolation and final publishing authority before expanding access.",
+      "next_step": "以一個測試客戶驗證草稿、批准、發布三步紀錄，確認不同客戶帳戶不會混用。",
+      "next_step_en": "Verify draft, approval and publication records with one test client and confirm accounts remain isolated.",
+      "detail": "這次可計數的新進展是退出公開測試及擴展渠道範圍，不是聲稱Otto11月27日才首次存在。公司把網站、SEO、自然社交帖文與廣告建議整合，並保留人員逐次批准。新聞稿同時引述早期客戶成長數字，但沒有控制其他因素，本篇不以此推斷代理造成銷售增量。其美國小企業定位及連接器選項也不能代替團隊對實際帳戶、地區與資料權限的檢查。",
+      "detail_en": "The new event is beta exit and expanded channel scope. The issuer combines website, SEO, organic posts and ad proposals with approval before publication. Early-client growth figures do not control for other factors and are not used here as causal evidence. Confirm actual regional availability and account permissions for the intended deployment.",
+      "section": "廣告平台 & 行銷科技",
+      "region": "國際",
+      "action": "可即用",
+      "action_en": "Use Now",
+      "source": "IslaIntel via EIN Presswire",
+      "url": "https://www.einpresswire.com/article/959251267/islaintel-launches-otto-an-ai-omni-channel-marketing-agent-for-u-s-small-businesses",
+      "time": "11月27日",
+      "source_kind": "official",
+      "editorial_slug": "otto-launch"
+    },
+    {
+      "title": "豆包工作接入剪映，對話剪片後可交回多軌草稿細調",
+      "title_en": "Doubao Work connects Jianying for conversational editing and multi-track finishing",
+      "summary": "新浪科技11月27日報道，豆包工作接入剪映官方插件，可按自然語言要求處理影片、加字幕與修改，再開啟剪映多軌草稿細調。",
+      "summary_en": "Sina Tech reported on November 27 that Doubao Work connects Jianying’s official plugin for natural-language video editing, subtitles, revisions and editable multi-track drafts.",
+      "highlights": [
+        "口播片可去除冗餘表達，使用者可邊看邊提出修改。",
+        "剪映Hub可把文稿、腳本或商品圖接入AI生成與剪輯。"
+      ],
+      "highlights_en": [
+        "Talking-head edits can remove redundant speech and accept conversational revisions.",
+        "Jianying Hub links scripts or product images to AI generation and editing."
+      ],
+      "why": "編輯推論：AI初剪後仍能交回時間軸細修，會改變中國短片製作的交接；製作團隊可比較對話修改與手動剪輯所需回合，保留品牌字詞及字幕的人手檢查。",
+      "why_en": "Editorial inference: an editable timeline after AI editing changes the handoff in Chinese short-video production. Compare revision rounds while retaining human checks of brand terms and subtitles.",
+      "next_step": "以一段已授權口播素材測試初剪、對話修改及多軌交接，記錄字幕與節奏錯誤。",
+      "next_step_en": "Test an authorized talking-head clip through initial edits, conversational revisions and multi-track handoff; log subtitle and pacing errors.",
+      "detail": "這項接入的價值在於把自然語言需求與可繼續編輯的草稿連起來，並非只輸出一條無法修改的成片。報道亦提到剪映Hub的生成能力，但沒有提供本刊可核對的準確率、製作成本或商用素材授權數據。剪映與海外CapCut不能直接當成同一服務的開放範圍；服務中國市場的團隊仍須按實際帳戶、客戶端及素材權利完成交付檢查。",
+      "detail_en": "The relevant change is the link from natural-language instructions to an editable draft. The report does not establish accuracy, production savings or commercial asset rights. Jianying should not be treated as interchangeable with overseas CapCut availability. Confirm account access, client setup and source-material rights for the intended production workflow.",
+      "section": "創意生產工具",
+      "region": "中國",
+      "action": "可即用",
+      "action_en": "Use Now",
+      "source": "Sina Tech",
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-11-27/doc-inkacvhk7908900.shtml",
+      "time": "11月27日",
       "source_kind": "media",
-      "editorial_slug": "duet-india"
+      "editorial_slug": "doubao-jianying"
+    },
+    {
+      "title": "Claude Artifacts可安裝成桌面app，beta須逐項處理電腦權限",
+      "title_en": "Claude artifacts become desktop apps in beta with explicit computer permissions",
+      "summary": "Anthropic於11月24日推出Install as app beta，讓Artifacts在Mac及Windows以獨立視窗開啟，可使用Claude與連接器；電腦操作依權限層級控制。",
+      "summary_en": "Anthropic’s November 24 Install as app beta lets artifacts run as Mac and Windows desktop windows using Claude and connectors, subject to permission levels.",
+      "highlights": [
+        "請求仍計入Claude方案用量，開啟app須在線並登入。",
+        "Team預設開啟但完整存取關閉；Enterprise須擁有人啟用。"
+      ],
+      "highlights_en": [
+        "Requests count toward Claude usage; apps require an online, signed-in account.",
+        "Team starts enabled with full access off; Enterprise requires owner enablement."
+      ],
+      "why": "編輯推論：活動追蹤器可由一次性交付變成持續使用工具，影響維護及檔案權限管理；團隊應先選只需通知或讀取資料的工具，避免未審查app取得不必要的完整存取。",
+      "why_en": "Editorial inference: campaign trackers can become maintained desktop tools, changing ownership and file-permission needs. Start with limited-permission utilities rather than granting unreviewed apps unnecessary full access.",
+      "next_step": "用測試資料把一個既有追蹤器安裝成app，逐項檢查權限、更新及用量，再決定是否開放團隊使用。",
+      "next_step_en": "Install one existing tracker with test data and review permissions, updates and usage before team rollout.",
+      "detail": "已安裝app會隨底層Artifact編輯而更新，權限對應當前版本；外部網站嵌入內容仍可能自行改變。官方說明完整電腦存取可執行程式並讀改刪檔，且不會預先審查app。部分組織部署及Claude Docs、Slides、Sheets等Artifact不可安裝。這些限制會影響創意工具的交付方式，不能把beta描述成所有內部工具都可直接取代既有軟件。",
+      "detail_en": "Installed apps update with their underlying artifact; permissions cover the current version, while embedded external content may change independently. Full access can run programs and modify files, and apps are not pre-reviewed by Anthropic. Some deployments and artifact formats are excluded. Treat the beta as a controlled delivery option, not a universal software replacement.",
+      "section": "創意生產工具",
+      "region": "國際",
+      "action": "可即用",
+      "action_en": "Use Now",
+      "source": "Anthropic",
+      "url": "https://claude.com/resources/articles/install-as-app",
+      "time": "11月24日",
+      "source_kind": "official",
+      "editorial_slug": "artifact-desktop"
+    },
+    {
+      "title": "Light Anchor披露AI品牌營運機制：創意、投放與庫存共用決策紀錄",
+      "title_en": "Light Anchor discloses AI brand operations linking creative, ads and inventory records",
+      "summary": "Light Anchor在11月24日公開推出的報道及創辦人原文中，描述以共享營運紀錄、AI創意引擎與電腦操作代理管理消費品牌；本篇不採用其未經審計的成效數字。",
+      "summary_en": "November 24 launch reporting and founder material describe Light Anchor’s shared operating records, AI creative engine and computer-use agents for consumer brands. Unaudited performance figures are excluded here.",
+      "highlights": [
+        "創辦人稱先與10個韓國美妝與健康品牌合作測試。",
+        "創意、廣告支出及庫存決策共用紀錄；沒有API時用電腦操作代理。"
+      ],
+      "highlights_en": [
+        "The founders describe an initial test with 10 Korean beauty and wellness brands.",
+        "Creative, ad-spend and inventory decisions share records; computer-use agents cover software without APIs."
+      ],
+      "why": "編輯推論：AI若跨創意與營運共用決策紀錄，品牌交接會由單一素材擴至投放及庫存協調；代理商可評估資料與批准責任如何分隔，不能只複製創辦人的成長故事。",
+      "why_en": "Editorial inference: shared AI decision records extend brand handoffs beyond assets into media and inventory coordination. Agencies should assess data boundaries and approval ownership, not copy founder growth claims.",
+      "next_step": "挑一個品牌流程，把創意版本、廣告變更與庫存狀態串成可稽核紀錄，保留各步批准人。",
+      "next_step_en": "Map one brand workflow into auditable creative, ad-change and inventory records with named approval owners.",
+      "detail": "原始創辦人材料具體說明工具、程序、記憶與防護規則，以及AI檢查創意和操作商務軟件的機制，因此具備實質AI關聯。這些仍是公司自述，不代表本刊確認全自動營運或成效。年化銷售、跨時段廣告對比及成長率沒有在本篇用作因果證據；實體產品品質、履約及品牌批准仍需另行處理。RuntimeWire亦披露文章連結可能帶來佣金，讀者應保留此來源背景。",
+      "detail_en": "Founder material describes tools, procedures, memory, guardrails, AI creative checks and computer-use agents, establishing a substantive AI mechanism. It remains self-reported rather than proof of autonomous operation or causal gains. Annualized sales and cross-period advertising comparisons are not adopted as evidence. RuntimeWire also discloses that article links may earn commissions.",
+      "section": "行業影響 & 品牌案例",
+      "region": "國際",
+      "action": "影響生意",
+      "action_en": "Business Impact",
+      "source": "RuntimeWire / Light Anchor",
+      "url": "https://runtimewire.com/article/light-anchor-launches-as-an-ai-native-p-g-and-says-it-hit-10m-in-annualized",
+      "time": "11月24日",
+      "source_kind": "media",
+      "editorial_slug": "light-anchor"
+    },
+    {
+      "title": "Fireworks分開即時與背景推理：DeepSeek加速檔正式提供，Spot不保可用",
+      "title_en": "Fireworks expands inference tiers: DeepSeek Ultra-fast GA and best-effort Spot",
+      "summary": "Fireworks在11月24至25日更新推理檔位：DeepSeek Ultra-fast正式提供，Kimi版本仍為preview；GLM5.3新增較便宜的Spot，但沒有可用性保證。",
+      "summary_en": "Fireworks’ November 24–25 updates make DeepSeek Ultra-fast generally available, keep the Kimi variant in preview, and add cheaper but best-effort GLM 5.3 Spot access.",
+      "highlights": [
+        "DeepSeek加速檔仍有價格溢價，不是另一個更強模型。",
+        "Spot價格為Standard一半，限Tier3+及Enterprise，亦不自動回退。"
+      ],
+      "highlights_en": [
+        "DeepSeek’s speed tier retains premium pricing and is not a different model.",
+        "Spot costs half Standard, is limited to Tier 3+ and Enterprise, and has no automatic fallback."
+      ],
+      "why": "編輯推論：同一供應商可把背景內容批次與即時客服分流，影響重試、交付時間及成本預算；能容忍等待的任務才適合評估Spot，不能只看每token價格。",
+      "why_en": "Editorial inference: separate tiers change retry, delivery-time and budget decisions for content batches versus live support. Evaluate Spot only for work that tolerates delay, not solely by token price.",
+      "next_step": "把批次與即時任務分開，為Spot設超時及重試政策，再比較完成成本與等待時間。",
+      "next_step_en": "Separate batch and live tasks, define Spot timeout/retry policies, and compare completed-task cost and waiting time.",
+      "detail": "本篇把11月23至29日內的檔位調整整合處理，避免按每個模型拆成多條新聞。官方指Spot在繁忙時排於其他流量之後，吞吐量可降至零，亦不會自動切回Standard；較低單價因此不代表每個流程都能節省一半總成本。Ultra-fast的正式提供及preview狀態也須按模型分辨。行銷團隊應以完成任務所需重試、品質檢查與延遲作比較，不能把供應商速度目標當成本刊實測。",
+      "detail_en": "The same-week tier updates are consolidated into one story. Spot can drop to zero throughput under load and does not fall back automatically, so half-price tokens do not guarantee half the completed-workflow cost. Ultra-fast maturity differs by model. Compare retries, quality checks and latency rather than treating vendor speed targets as independently measured results.",
+      "section": "即學技巧 & 玩法",
+      "region": "國際",
+      "action": "可即用",
+      "action_en": "Use Now",
+      "source": "Fireworks AI",
+      "url": "https://docs.fireworks.ai/updates/changelog",
+      "time": "11月25日",
+      "source_kind": "official",
+      "editorial_slug": "fireworks-tiers"
+    },
+    {
+      "title": "Railtown擬用代理執行紀錄評估模型，開發者存取仍待推出",
+      "title_en": "Railtown plans model evaluation from agent runs, with developer access still forthcoming",
+      "summary": "Railtown於11月27日公布按實際代理執行資料比較替代模型的新能力，支援評估較小模型與不同部署環境；公司仍說預計很快向開發者提供。",
+      "summary_en": "Railtown announced evaluation of alternative models using actual agent-run data on November 27. Developer access is still expected soon, rather than established as generally available.",
+      "highlights": [
+        "比較依據是歷史工作負載，並非單一通用排行榜。",
+        "可評估端側、私有或主權基建；Apple相關能力仍受可用環境限制。"
+      ],
+      "highlights_en": [
+        "Comparisons use historical application workloads rather than a generic leaderboard.",
+        "On-device, private and sovereign deployments can be assessed, subject to platform availability."
+      ],
+      "why": "編輯推論：模型選型可由通用分數轉向真實代理任務，影響行銷內容及研究流程的路由；團隊應先保存合規的任務樣本及失敗標準，才判斷較小模型是否值得替換。",
+      "why_en": "Editorial inference: workload-based evaluation can shift routing decisions for marketing agents away from generic scores. Preserve permitted task samples and failure thresholds before considering smaller models.",
+      "next_step": "先整理一組可合法重播的代理任務及品質門檻，待工具可用時測試替代模型。",
+      "next_step_en": "Prepare permitted replayable agent tasks and quality thresholds, then evaluate alternative models when access becomes available.",
+      "detail": "官方說明評估能力延伸自本機或Conductr雲端的代理觀察工具，目的是檢查不同模型能否滿足同一應用的可靠性需求。裝置端或私有部署可作為比較選項，不代表任何任務都能搬走，也不代表資料處理已自動符合所在地要求。成本下降屬可能結果，必須同時衡量錯誤、延遲與重試。這篇報道批准的是已公布的技術方向及推出階段，並沒有聲稱完成產品測試。",
+      "detail_en": "The capability builds on local or Conductr cloud observability to compare models against application requirements. On-device and private deployment are options, not guaranteed substitutes for every task or automatic data-compliance approval. Savings would need to be assessed alongside errors, latency and retries. This report covers the announcement and its forthcoming stage, without claiming a product trial.",
+      "section": "即學技巧 & 玩法",
+      "region": "國際",
+      "action": "要留意",
+      "action_en": "Watch",
+      "source": "Railtown AI",
+      "url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+      "time": "11月27日",
+      "source_kind": "official",
+      "editorial_slug": "railtown-evaluation"
+    }
+  ],
+  "edition_type": "weekly",
+  "coverage_start": "2026-11-23",
+  "coverage_end": "2026-11-29",
+  "headline": "AI代理接管更多流程。\n批准、成本與資料邊界更重要。",
+  "headline_en": "Agents take on more work.\nApproval, cost and data boundaries matter.",
+  "standfirst": "星期一週報 · 覆蓋2026年11月23日至29日。保留原始來源日期，聚焦AI產業變化與具體行銷流程。",
+  "standfirst_en": "Monday weekly briefing · Covering November 23–29, 2026. Original source dates are preserved, with a focus on AI industry changes and concrete marketing workflows.",
+  "weekly_takeaways": [
+    {
+      "title": "推論一：批准成為代理工作流程的一部分",
+      "title_en": "Inference 1: approval becomes part of the agent workflow",
+      "body": "Workspace的受管接入、MCP的中途確認，以及Omneky和Otto保留人員批准，指向同一變化：代理可做更多，客戶流程卻更需要明確發布及付費責任。決策是先定義批准節點，再擴展代理權限。",
+      "body_en": "Workspace governance, MCP confirmations and Omneky/Otto approvals point to the same shift: more agent execution requires clearer publishing and spending ownership. Define approval points before extending access.",
+      "story_slugs": [
+        "workspace-agent-access",
+        "mcp-skills-tasks",
+        "omneky-always-on",
+        "otto-launch"
+      ]
+    },
+    {
+      "title": "推論二：模型成本須按任務完成來比較",
+      "title_en": "Inference 2: compare model cost per completed task",
+      "body": "Fireworks的分檔、Railtown的工作負載評估方向及Amazon的待完成技術交易，都顯示基建選擇更細。即時回應與可等待批次須分開，成本比較要包括延遲、重試及品質覆核，不能直接套用宣傳省幅。",
+      "body_en": "Fireworks tiers, Railtown’s announced workload evaluation and Amazon’s pending technology deal point to finer infrastructure choices. Separate live responses from delay-tolerant batches and include latency, retries and quality review in cost comparisons.",
+      "story_slugs": [
+        "fireworks-tiers",
+        "railtown-evaluation",
+        "amazon-decart"
+      ]
+    },
+    {
+      "title": "推論三：可編輯交接比一次性生成更值得檢查",
+      "title_en": "Inference 3: editable handoffs deserve closer scrutiny",
+      "body": "豆包與剪映的多軌交接、Artifacts桌面工具及Light Anchor的共享決策紀錄，讓生成內容進入持續營運。團隊應把素材版本、權限、批准及回復方式一起交付；這是機制判讀，並非這些工具已證明成效。",
+      "body_en": "Doubao’s editable timeline handoff, desktop artifacts and Light Anchor’s shared decision records move generation into ongoing operations. Deliver version history, permissions, approvals and recovery together. This is a mechanism-based inference, not proven performance.",
+      "story_slugs": [
+        "doubao-jianying",
+        "artifact-desktop",
+        "light-anchor"
+      ]
     }
   ]
 }

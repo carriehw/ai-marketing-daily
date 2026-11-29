@@ -1,0 +1,1719 @@
+{
+  "schema_version": "1.0",
+  "edition_date_hkt": "2026-11-30",
+  "coverage_floor": 15,
+  "coverage_target": 20,
+  "verified_at_hkt": "2026-11-30T07:18:39+08:00",
+  "status": "approved",
+  "editorial_owner": "Carrie Hui",
+  "release_status": "pending_live_validation",
+  "audit_status": "same_assistant_original_source_and_reopen_review_completed",
+  "review_provenance": "Codex same-assistant original-source review, separate source reopening and factual challenge, then bilingual copy and Simplified localization risk review. No independent human approval or product trial claimed.",
+  "corrections": [],
+  "stories": [
+    {
+      "story_id": "2026-11-30-workspace-agent-access",
+      "title_zh": "Workspace正式提供MCP與CLI，AI代理接入須準備2027年新規",
+      "source_story_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+      "published_article_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+      "source_date_display": "11月25日",
+      "event_date": "2026-11-25",
+      "first_published_date": "2026-11-25",
+      "source_documents": [
+        {
+          "url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+          "publisher": "Google Workspace",
+          "evidence_locator": "Original blog L42 date; L52–68 GA, access terms, future enforcement and billing",
+          "source_publication_date": "2026-11-25",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-11-30T07:10:12+08:00",
+          "access_method": "Original page read, then separately reopened using web retrieval",
+          "limitations": "Google's product and contractual announcement; not independent security certification. Several user controls remain coming soon; implementation details require current documentation."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Workspace MCP servers及CLI已正式提供。",
+          "evidence_locator": "Original blog L52–57 GA and governed access",
+          "support_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Google's product and contractual announcement; not independent security certification. Several user controls remain coming soon; implementation details require current documentation."
+        },
+        {
+          "claim_zh": "新附加條款要求AI代理改用MCP或CLI，技術強制執行2027年2月1日開始。",
+          "evidence_locator": "Original blog L61–62 access terms and enforcement",
+          "support_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Google's product and contractual announcement; not independent security certification. Several user controls remain coming soon; implementation details require current documentation."
+        },
+        {
+          "claim_zh": "外部代理須用專用OAuth client IDs；用量計費2027年4月1日開始。",
+          "evidence_locator": "Original blog L63 identities, quotas and billing",
+          "support_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Google's product and contractual announcement; not independent security certification. Several user controls remain coming soon; implementation details require current documentation."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Workspace MCP servers及CLI已正式提供。",
+          "evidence_locator": "Original blog L52–57 GA and governed access",
+          "support_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Google's product and contractual announcement; not independent security certification. Several user controls remain coming soon; implementation details require current documentation."
+        },
+        {
+          "claim_zh": "新附加條款要求AI代理改用MCP或CLI，技術強制執行2027年2月1日開始。",
+          "evidence_locator": "Original blog L61–62 access terms and enforcement",
+          "support_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Google's product and contractual announcement; not independent security certification. Several user controls remain coming soon; implementation details require current documentation."
+        },
+        {
+          "claim_zh": "外部代理須用專用OAuth client IDs；用量計費2027年4月1日開始。",
+          "evidence_locator": "Original blog L63 identities, quotas and billing",
+          "support_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Google's product and contractual announcement; not independent security certification. Several user controls remain coming soon; implementation details require current documentation."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-11-30T07:10:12+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+        "second_pass_accessed_at_hkt": "2026-11-30T07:10:12+08:00",
+        "source_reopen_reference": [
+          "turn685345410view1",
+          "turn951034392view0"
+        ],
+        "finding": "Second opening confirmed blog is Nov25, not Nov24. Keep GA MCP/CLI separate from future controls, Feb1 technical enforcement and Apr1 billing. No general REST ban on conventional apps asserted."
+      },
+      "review_notes": "Second opening confirmed blog is Nov25, not Nov24. Keep GA MCP/CLI separate from future controls, Feb1 technical enforcement and Apr1 billing. No general REST ban on conventional apps asserted.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 28,
+        "business_impact": 24,
+        "actionability": 19,
+        "market_relevance": 14,
+        "novelty": 9,
+        "total": 94
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "AI agents get a governed Workspace access route and specific access obligations.",
+        "source_locator": "Original blog L42 date; L52–68 GA, access terms, future enforcement and billing",
+        "source_url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+        "event_change": "Google-managed MCP/CLI GA and announced agent access deadlines.",
+        "affected_workflow": "Agency agents reading client Gmail/Drive and editing campaign documents.",
+        "specific_decision": "盤點讀寫Workspace的AI代理，按專用OAuth、確認規則及兩個生效日期建立遷移清單。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Dates, dedicated OAuth identity and Workspace-specific MCP migration define an actual integration decision.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-11-30T07:10:12+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Monitor"
+    },
+    {
+      "story_id": "2026-11-30-mcp-skills-tasks",
+      "title_zh": "Claude的MCP連接加入技能beta與背景任務，確認流程可中途停下",
+      "source_story_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+      "published_article_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+      "source_date_display": "11月24日",
+      "event_date": "2026-11-24",
+      "first_published_date": "2026-11-24",
+      "source_documents": [
+        {
+          "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+          "publisher": "Anthropic",
+          "evidence_locator": "Original article L27 publication; L39–69 Skills beta, Tasks/Elicitation GA, File Uploads soon",
+          "source_publication_date": "2026-11-24",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-11-30T07:11:01+08:00",
+          "access_method": "Original page read, then separately reopened using web retrieval",
+          "limitations": "Vendor announcement of client features; plan rollouts differ. Skills beta and upcoming File Uploads must not be described as universally available or as measured productivity gains."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Skills over MCP在Claude及Claude Code進入公開beta。",
+          "evidence_locator": "Original article L39, L45, L52 Skills beta and plan scope",
+          "support_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement of client features; plan rollouts differ. Skills beta and upcoming File Uploads must not be described as universally available or as measured productivity gains."
+        },
+        {
+          "claim_zh": "Tasks讓伺服器在背景處理長任務，再讓Claude取得結果。",
+          "evidence_locator": "Original article L58 Tasks asynchronous handoff",
+          "support_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement of client features; plan rollouts differ. Skills beta and upcoming File Uploads must not be described as universally available or as measured productivity gains."
+        },
+        {
+          "claim_zh": "Tasks與Elicitation於Pro/Max/Ultra正式提供，Team及Enterprise逐步推出；File Uploads仍待推出。",
+          "evidence_locator": "Original article L61–69 GA, rollout and upcoming files",
+          "support_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement of client features; plan rollouts differ. Skills beta and upcoming File Uploads must not be described as universally available or as measured productivity gains."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Skills over MCP在Claude及Claude Code進入公開beta。",
+          "evidence_locator": "Original article L39, L45, L52 Skills beta and plan scope",
+          "support_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement of client features; plan rollouts differ. Skills beta and upcoming File Uploads must not be described as universally available or as measured productivity gains."
+        },
+        {
+          "claim_zh": "Tasks讓伺服器在背景處理長任務，再讓Claude取得結果。",
+          "evidence_locator": "Original article L58 Tasks asynchronous handoff",
+          "support_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement of client features; plan rollouts differ. Skills beta and upcoming File Uploads must not be described as universally available or as measured productivity gains."
+        },
+        {
+          "claim_zh": "Tasks與Elicitation於Pro/Max/Ultra正式提供，Team及Enterprise逐步推出；File Uploads仍待推出。",
+          "evidence_locator": "Original article L61–69 GA, rollout and upcoming files",
+          "support_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement of client features; plan rollouts differ. Skills beta and upcoming File Uploads must not be described as universally available or as measured productivity gains."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-11-30T07:11:01+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+        "second_pass_accessed_at_hkt": "2026-11-30T07:11:01+08:00",
+        "source_reopen_reference": [
+          "turn685345410view3",
+          "turn227952543view0"
+        ],
+        "finding": "Second pass separated Skills beta Pro/Max/Ultra default and Team admin enablement from Tasks/Elicitation GA and Team/Enterprise rollout; File Uploads remains upcoming. Older protocol proposals not counted as separate news."
+      },
+      "review_notes": "Second pass separated Skills beta Pro/Max/Ultra default and Team admin enablement from Tasks/Elicitation GA and Team/Enterprise rollout; File Uploads remains upcoming. Older protocol proposals not counted as separate news.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 27,
+        "business_impact": 23,
+        "actionability": 18,
+        "market_relevance": 14,
+        "novelty": 9,
+        "total": 91
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "MCP connections carry workflow instructions, background tasks and interactive approvals for AI agents.",
+        "source_locator": "Original article L27 publication; L39–69 Skills beta, Tasks/Elicitation GA, File Uploads soon",
+        "source_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+        "event_change": "Claude client supports server-delivered skills beta and GA long-running/interactively approved calls.",
+        "affected_workflow": "CRM research, store updates and multi-step marketing work through connectors.",
+        "specific_decision": "檢查現有MCP連接是否支援新能力，先在測試帳戶確認長任務完成通知與高影響操作批准。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Server guidance versioning, task handoff and pause-for-confirmation are concrete MCP integration choices.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-11-30T07:11:01+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-11-30-glm54-autoclaw",
+      "title_zh": "GLM-5.4接入AutoClaw，指定Coding Plan用戶獲1.5倍用量額度",
+      "source_story_url": "https://autoclaw.z.ai/en/blog/model/GLM-5.4/",
+      "published_article_url": "https://autoclaw.z.ai/en/blog/model/GLM-5.4/",
+      "source_date_display": "11月23日",
+      "event_date": "2026-11-23",
+      "first_published_date": "2026-11-23",
+      "source_documents": [
+        {
+          "url": "https://autoclaw.z.ai/en/blog/model/GLM-5.4/",
+          "publisher": "Z.ai AutoClaw",
+          "evidence_locator": "AutoClaw original post L5–15: GLM-5.4 integration, Coding Plan access and eligible quota",
+          "source_publication_date": "2026-11-23",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-11-30T07:10:58+08:00",
+          "access_method": "Original page read, then separately reopened using web retrieval",
+          "limitations": "Main model blog returned no readable lines. This report uses the same-event official AutoClaw post and limits claims to product access; no model benchmarks, weights release or Hong Kong eligibility inferred."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "官方稱GLM-5.4已整合進AutoClaw。",
+          "evidence_locator": "AutoClaw post L7–9 dated product integration",
+          "support_url": "https://autoclaw.z.ai/en/blog/model/GLM-5.4/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Main model blog returned no readable lines. This report uses the same-event official AutoClaw post and limits claims to product access; no model benchmarks, weights release or Hong Kong eligibility inferred."
+        },
+        {
+          "claim_zh": "GLM-5.4可經GLM Coding Plan使用。",
+          "evidence_locator": "AutoClaw post L13 Coding Plan availability",
+          "support_url": "https://autoclaw.z.ai/en/blog/model/GLM-5.4/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Main model blog returned no readable lines. This report uses the same-event official AutoClaw post and limits claims to product access; no model benchmarks, weights release or Hong Kong eligibility inferred."
+        },
+        {
+          "claim_zh": "在AutoClaw使用時，Coding Plan V2、V3及Team版用戶可享1.5倍用量額度。",
+          "evidence_locator": "AutoClaw post L15 eligible plans and usage quota",
+          "support_url": "https://autoclaw.z.ai/en/blog/model/GLM-5.4/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Main model blog returned no readable lines. This report uses the same-event official AutoClaw post and limits claims to product access; no model benchmarks, weights release or Hong Kong eligibility inferred."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "官方稱GLM-5.4已整合進AutoClaw。",
+          "evidence_locator": "AutoClaw post L7–9 dated product integration",
+          "support_url": "https://autoclaw.z.ai/en/blog/model/GLM-5.4/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Main model blog returned no readable lines. This report uses the same-event official AutoClaw post and limits claims to product access; no model benchmarks, weights release or Hong Kong eligibility inferred."
+        },
+        {
+          "claim_zh": "GLM-5.4可經GLM Coding Plan使用。",
+          "evidence_locator": "AutoClaw post L13 Coding Plan availability",
+          "support_url": "https://autoclaw.z.ai/en/blog/model/GLM-5.4/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Main model blog returned no readable lines. This report uses the same-event official AutoClaw post and limits claims to product access; no model benchmarks, weights release or Hong Kong eligibility inferred."
+        },
+        {
+          "claim_zh": "在AutoClaw使用時，Coding Plan V2、V3及Team版用戶可享1.5倍用量額度。",
+          "evidence_locator": "AutoClaw post L15 eligible plans and usage quota",
+          "support_url": "https://autoclaw.z.ai/en/blog/model/GLM-5.4/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Main model blog returned no readable lines. This report uses the same-event official AutoClaw post and limits claims to product access; no model benchmarks, weights release or Hong Kong eligibility inferred."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-11-30T07:10:58+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+        "second_pass_accessed_at_hkt": "2026-11-30T07:10:58+08:00",
+        "source_reopen_reference": [
+          "turn842331555view2",
+          "turn227952543view1"
+        ],
+        "finding": "Official reopening confirms 1.5x is a usage quota for Coding Plan V2/V3/Team in AutoClaw, not faster generation or a general price reduction. No architecture claims retained."
+      },
+      "review_notes": "Official reopening confirms 1.5x is a usage quota for Coding Plan V2/V3/Team in AutoClaw, not faster generation or a general price reduction. No architecture claims retained.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 26,
+        "business_impact": 22,
+        "actionability": 18,
+        "market_relevance": 13,
+        "novelty": 9,
+        "total": 88
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "A new flagship model becomes an option in an existing AI coding-agent workflow.",
+        "source_locator": "AutoClaw original post L5–15: GLM-5.4 integration, Coding Plan access and eligible quota",
+        "source_url": "https://autoclaw.z.ai/en/blog/model/GLM-5.4/",
+        "event_change": "GLM-5.4 integrated into AutoClaw with specified Coding Plan access.",
+        "affected_workflow": "Marketing developers generating or maintaining campaign utilities through AutoClaw.",
+        "specific_decision": "合資格用戶以不含客戶機密的活動工具任務做對照測試，記錄完成率及人工修訂。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Specific model, host product and plan-limited quota determine a reproducible choice of test environment.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-11-30T07:10:58+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-11-30-muse-uk",
+      "title_zh": "Muse進入英國，零售與旅遊品牌面對代理代辦的新入口",
+      "source_story_url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+      "published_article_url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+      "source_date_display": "11月23日",
+      "event_date": "2026-11-23",
+      "first_published_date": "2026-11-23",
+      "source_documents": [
+        {
+          "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+          "publisher": "Meta",
+          "evidence_locator": "Meta original post L241 dates; L249–252 UK18+ availability; L273–278 connectors and partners",
+          "source_publication_date": "2026-11-23",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-11-30T07:11:50+08:00",
+          "access_method": "Original page read, then separately reopened using web retrieval",
+          "limitations": "Meta announcement, published Nov23 and updated Nov24. UK adult launch only; brand website navigation differs from an account connector. No independent security, checkout success or conversion uplift verified.",
+          "source_updated_date": "2026-11-24"
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Muse向英國18歲以上人士在iOS、Android、網頁及WhatsApp提供。",
+          "evidence_locator": "Meta post L252 and L288 eligibility and platforms",
+          "support_url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Meta announcement, published Nov23 and updated Nov24. UK adult launch only; brand website navigation differs from an account connector. No independent security, checkout success or conversion uplift verified."
+        },
+        {
+          "claim_zh": "Meta列出英國零售及旅遊品牌；部分可連帳戶，部分由代理操作網站。",
+          "evidence_locator": "Meta post L273–276 connector versus website interaction",
+          "support_url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Meta announcement, published Nov23 and updated Nov24. UK adult launch only; brand website navigation differs from an account connector. No independent security, checkout success or conversion uplift verified."
+        },
+        {
+          "claim_zh": "Meta表示寄電郵或購買等重要動作前，Muse會要求用戶確認。",
+          "evidence_locator": "Meta post L250 and L281 consequential-action approval",
+          "support_url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Meta announcement, published Nov23 and updated Nov24. UK adult launch only; brand website navigation differs from an account connector. No independent security, checkout success or conversion uplift verified."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Muse向英國18歲以上人士在iOS、Android、網頁及WhatsApp提供。",
+          "evidence_locator": "Meta post L252 and L288 eligibility and platforms",
+          "support_url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Meta announcement, published Nov23 and updated Nov24. UK adult launch only; brand website navigation differs from an account connector. No independent security, checkout success or conversion uplift verified."
+        },
+        {
+          "claim_zh": "Meta列出英國零售及旅遊品牌；部分可連帳戶，部分由代理操作網站。",
+          "evidence_locator": "Meta post L273–276 connector versus website interaction",
+          "support_url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Meta announcement, published Nov23 and updated Nov24. UK adult launch only; brand website navigation differs from an account connector. No independent security, checkout success or conversion uplift verified."
+        },
+        {
+          "claim_zh": "Meta表示寄電郵或購買等重要動作前，Muse會要求用戶確認。",
+          "evidence_locator": "Meta post L250 and L281 consequential-action approval",
+          "support_url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Meta announcement, published Nov23 and updated Nov24. UK adult launch only; brand website navigation differs from an account connector. No independent security, checkout success or conversion uplift verified."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-11-30T07:11:50+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+        "second_pass_accessed_at_hkt": "2026-11-30T07:11:50+08:00",
+        "source_reopen_reference": [
+          "turn172166847view1",
+          "turn227952543view3"
+        ],
+        "finding": "Reopening checked UK18+, platforms and optional subscriptions, and distinguished connected accounts from website interaction. PayPal and AI-glasses availability remain future; no Hong Kong launch asserted."
+      },
+      "review_notes": "Reopening checked UK18+, platforms and optional subscriptions, and distinguished connected accounts from website interaction. PayPal and AI-glasses availability remain future; no Hong Kong launch asserted.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 26,
+        "business_impact": 22,
+        "actionability": 17,
+        "market_relevance": 12,
+        "novelty": 9,
+        "total": 86
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Consumer AI agents can mediate retail and travel discovery and approved purchases.",
+        "source_locator": "Meta original post L241 dates; L249–252 UK18+ availability; L273–278 connectors and partners",
+        "source_url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+        "event_change": "Muse launches for UK adults with retailer interactions and user-approved consequential actions.",
+        "affected_workflow": "UK retail product discovery, account linking and checkout handoff.",
+        "specific_decision": "選一條英國顧客旅程，分開測試網站操作與帳戶連接，記錄確認提示及錯誤交接。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Named UK availability and connector-versus-browser distinction determine a merchant's specific customer journey test.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-11-30T07:11:50+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Monitor"
+    },
+    {
+      "story_id": "2026-11-30-amazon-decart",
+      "title_zh": "Amazon簽約購買Decart優化技術，交易仍待監管批准",
+      "source_story_url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+      "published_article_url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+      "source_date_display": "11月23日",
+      "event_date": "2026-11-23",
+      "first_published_date": "2026-11-23",
+      "source_documents": [
+        {
+          "url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+          "publisher": "Amazon",
+          "evidence_locator": "Amazon original release L6 date; L17 agreement/team; L20 collaboration; L25 closing conditions",
+          "source_publication_date": "2026-11-23",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-11-30T07:11:47+08:00",
+          "access_method": "Original page read, then separately reopened using web retrieval",
+          "limitations": "Issuer's proposed transaction announcement, subject to closing conditions and regulatory clearance. No transaction price or independently verified customer cost improvement established."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Amazon宣布已簽約購買Decart Optimization Stack背後的專有技術。",
+          "evidence_locator": "Amazon release L17 signed technology purchase agreement",
+          "support_url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Issuer's proposed transaction announcement, subject to closing conditions and regulatory clearance. No transaction price or independently verified customer cost improvement established."
+        },
+        {
+          "claim_zh": "協議包括計劃讓Decart聯合創辦人及研究工程團隊加入Amazon。",
+          "evidence_locator": "Amazon release L17 anticipated founders and team hiring",
+          "support_url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Issuer's proposed transaction announcement, subject to closing conditions and regulatory clearance. No transaction price or independently verified customer cost improvement established."
+        },
+        {
+          "claim_zh": "交易仍須符合交割條件，包括監管批准。",
+          "evidence_locator": "Amazon release L25 and L27–29 pending completion and forward-looking risks",
+          "support_url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Issuer's proposed transaction announcement, subject to closing conditions and regulatory clearance. No transaction price or independently verified customer cost improvement established."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Amazon宣布已簽約購買Decart Optimization Stack背後的專有技術。",
+          "evidence_locator": "Amazon release L17 signed technology purchase agreement",
+          "support_url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Issuer's proposed transaction announcement, subject to closing conditions and regulatory clearance. No transaction price or independently verified customer cost improvement established."
+        },
+        {
+          "claim_zh": "協議包括計劃讓Decart聯合創辦人及研究工程團隊加入Amazon。",
+          "evidence_locator": "Amazon release L17 anticipated founders and team hiring",
+          "support_url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Issuer's proposed transaction announcement, subject to closing conditions and regulatory clearance. No transaction price or independently verified customer cost improvement established."
+        },
+        {
+          "claim_zh": "交易仍須符合交割條件，包括監管批准。",
+          "evidence_locator": "Amazon release L25 and L27–29 pending completion and forward-looking risks",
+          "support_url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Issuer's proposed transaction announcement, subject to closing conditions and regulatory clearance. No transaction price or independently verified customer cost improvement established."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-11-30T07:11:47+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+        "second_pass_accessed_at_hkt": "2026-11-30T07:11:47+08:00",
+        "source_reopen_reference": [
+          "turn172166847view0",
+          "turn951034392view1"
+        ],
+        "finding": "Reopened release explicitly says agreement to purchase DOS technology and anticipated hiring, not a completed whole-company acquisition. Removed rumored price and guaranteed inference savings."
+      },
+      "review_notes": "Reopened release explicitly says agreement to purchase DOS technology and anticipated hiring, not a completed whole-company acquisition. Removed rumored price and guaranteed inference savings.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 25,
+        "business_impact": 21,
+        "actionability": 17,
+        "market_relevance": 12,
+        "novelty": 8,
+        "total": 83
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "AI infrastructure competition links proprietary optimization software with custom chip development.",
+        "source_locator": "Amazon original release L6 date; L17 agreement/team; L20 collaboration; L25 closing conditions",
+        "source_url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+        "event_change": "Amazon signed an agreement for Decart optimization technology and planned team hiring.",
+        "affected_workflow": "Long-term inference vendor selection and budgeting for marketing AI services.",
+        "specific_decision": "向AI服務商查明採用的推理平台及價格更新機制，待技術整合落地後再比較總成本。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "The pending DOS/Trainium integration changes what vendor roadmap evidence to request, not today's service prices.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-11-30T07:11:47+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Monitor"
+    },
+    {
+      "story_id": "2026-11-30-sierra-series-f",
+      "title_zh": "Sierra公布17.5億美元融資，按結果收費的AI客服平台擴張",
+      "source_story_url": "https://sierra.ai/blog/series-f-30b",
+      "published_article_url": "https://sierra.ai/blog/series-f-30b",
+      "source_date_display": "11月23日",
+      "event_date": "2026-11-23",
+      "first_published_date": "2026-11-23",
+      "source_documents": [
+        {
+          "url": "https://sierra.ai/blog/series-f-30b",
+          "publisher": "Sierra",
+          "evidence_locator": "Sierra original post L15 date; L22 financing; L35 outcome pricing; Fenwick release L7–8",
+          "source_publication_date": "2026-11-23",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-11-30T07:12:42+08:00",
+          "access_method": "Original page read, then separately reopened using web retrieval",
+          "limitations": "Sierra founders and transaction counsel describe financing. No independent audited revenue, customer ROI or investment recommendation; existing outcome-pricing model is context, not a new feature."
+        },
+        {
+          "url": "https://www.fenwick.com/insights/experience/fenwick-represents-sierra-175b-series-f-funding",
+          "publisher": "Fenwick",
+          "source_class": "A",
+          "source_publication_date": "2026-11-23",
+          "evidence_locator": "Transaction counsel release L2–8 financing amount, valuation, investors and planned use",
+          "limitations": "First-hand transaction counsel announcement, not an independent customer-performance audit.",
+          "accessed_at_hkt": "2026-11-30T07:12:42+08:00",
+          "access_state": "accessible"
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Sierra公布17.5億美元融資，估值300億美元。",
+          "evidence_locator": "Sierra post L22 financing and valuation",
+          "support_url": "https://sierra.ai/blog/series-f-30b",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Sierra founders and transaction counsel describe financing. No independent audited revenue, customer ROI or investment recommendation; existing outcome-pricing model is context, not a new feature."
+        },
+        {
+          "claim_zh": "領投方為Greenoaks及Lightspeed Venture Partners。",
+          "evidence_locator": "Sierra post L22 co-leads",
+          "support_url": "https://sierra.ai/blog/series-f-30b",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Sierra founders and transaction counsel describe financing. No independent audited revenue, customer ROI or investment recommendation; existing outcome-pricing model is context, not a new feature."
+        },
+        {
+          "claim_zh": "公司說其AI代理按已完成的結果收費，而非按用量或tokens。",
+          "evidence_locator": "Sierra post L35 existing commercial model",
+          "support_url": "https://sierra.ai/blog/series-f-30b",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Sierra founders and transaction counsel describe financing. No independent audited revenue, customer ROI or investment recommendation; existing outcome-pricing model is context, not a new feature."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Sierra公布17.5億美元融資，估值300億美元。",
+          "evidence_locator": "Sierra post L22 financing and valuation",
+          "support_url": "https://sierra.ai/blog/series-f-30b",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Sierra founders and transaction counsel describe financing. No independent audited revenue, customer ROI or investment recommendation; existing outcome-pricing model is context, not a new feature."
+        },
+        {
+          "claim_zh": "領投方為Greenoaks及Lightspeed Venture Partners。",
+          "evidence_locator": "Sierra post L22 co-leads",
+          "support_url": "https://sierra.ai/blog/series-f-30b",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Sierra founders and transaction counsel describe financing. No independent audited revenue, customer ROI or investment recommendation; existing outcome-pricing model is context, not a new feature."
+        },
+        {
+          "claim_zh": "公司說其AI代理按已完成的結果收費，而非按用量或tokens。",
+          "evidence_locator": "Sierra post L35 existing commercial model",
+          "support_url": "https://sierra.ai/blog/series-f-30b",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Sierra founders and transaction counsel describe financing. No independent audited revenue, customer ROI or investment recommendation; existing outcome-pricing model is context, not a new feature."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-11-30T07:12:42+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+        "second_pass_accessed_at_hkt": "2026-11-30T07:12:42+08:00",
+        "source_reopen_reference": [
+          "turn122204526view0",
+          "turn227952543view2",
+          "turn172166847view2"
+        ],
+        "finding": "Sierra says raising, while counsel describes represented funding. Use announced Series F wording rather than unverified closing mechanics. Keep valuation and round distinct and omit unaudited ARR claims."
+      },
+      "review_notes": "Sierra says raising, while counsel describes represented funding. Use announced Series F wording rather than unverified closing mechanics. Keep valuation and round distinct and omit unaudited ARR claims.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 25,
+        "business_impact": 21,
+        "actionability": 16,
+        "market_relevance": 12,
+        "novelty": 8,
+        "total": 82
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "New capital goes to a customer-experience AI-agent platform with outcome-based contracting.",
+        "source_locator": "Sierra original post L15 date; L22 financing; L35 outcome pricing; Fenwick release L7–8",
+        "source_url": "https://sierra.ai/blog/series-f-30b",
+        "event_change": "Sierra announces $1.75B Series F at $30B valuation.",
+        "affected_workflow": "Enterprise customer-service AI procurement and outcome definitions.",
+        "specific_decision": "比較客服代理報價時，把可計費結果、人工轉接及重開個案規則逐項列入合約評估。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Financing scale and Sierra's outcome-contract model inform supplier concentration and resolution-definition questions.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-11-30T07:12:42+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Monitor"
+    },
+    {
+      "story_id": "2026-11-30-healthcare-api-config",
+      "title_zh": "OpenAI醫療模型配置開放API，專用檢索與患者資料要求分開",
+      "source_story_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "published_article_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "source_date_display": "11月24日",
+      "event_date": "2026-11-24",
+      "first_published_date": "2026-11-24",
+      "source_documents": [
+        {
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "publisher": "OpenAI",
+          "evidence_locator": "Model Release Notes Nov24 L14–18; linked configuration help L15–31 availability, search and PHI limits",
+          "source_publication_date": "2026-11-24",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-11-30T07:12:45+08:00",
+          "access_method": "Original page read, then separately reopened using web retrieval",
+          "limitations": "Platform availability announcement, not clinical guidance or certification. PHI use requires applicable BAA and account/tool conditions; citations require source review. No diagnostic or marketing effectiveness claims."
+        },
+        {
+          "url": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+          "publisher": "OpenAI",
+          "source_class": "A",
+          "evidence_locator": "Configuration help L15–31: dedicated index, Responses API availability and PHI limits",
+          "limitations": "Undated supporting help content linked by dated release notes; not evidence of legal or clinical approval.",
+          "accessed_at_hkt": "2026-11-30T07:12:45+08:00",
+          "access_state": "accessible"
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "OpenAI於11月24日發布醫療模型配置API可用公告。",
+          "evidence_locator": "Model Release Notes L14–18 dated announcement",
+          "support_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Platform availability announcement, not clinical guidance or certification. PHI use requires applicable BAA and account/tool conditions; citations require source review. No diagnostic or marketing effectiveness claims."
+        },
+        {
+          "claim_zh": "配置可經Responses API使用，無須ChatGPT for Healthcare工作區。",
+          "evidence_locator": "Model Release Notes L18 access route; configuration help L21–24",
+          "support_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Platform availability announcement, not clinical guidance or certification. PHI use requires applicable BAA and account/tool conditions; citations require source review. No diagnostic or marketing effectiveness claims."
+        },
+        {
+          "claim_zh": "須啟用web search才可用專用醫療索引；配置存取本身不授權處理PHI。",
+          "evidence_locator": "Configuration help L17, L24 and L31 search and PHI conditions",
+          "support_url": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Platform availability announcement, not clinical guidance or certification. PHI use requires applicable BAA and account/tool conditions; citations require source review. No diagnostic or marketing effectiveness claims."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "OpenAI於11月24日發布醫療模型配置API可用公告。",
+          "evidence_locator": "Model Release Notes L14–18 dated announcement",
+          "support_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Platform availability announcement, not clinical guidance or certification. PHI use requires applicable BAA and account/tool conditions; citations require source review. No diagnostic or marketing effectiveness claims."
+        },
+        {
+          "claim_zh": "配置可經Responses API使用，無須ChatGPT for Healthcare工作區。",
+          "evidence_locator": "Model Release Notes L18 access route; configuration help L21–24",
+          "support_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Platform availability announcement, not clinical guidance or certification. PHI use requires applicable BAA and account/tool conditions; citations require source review. No diagnostic or marketing effectiveness claims."
+        },
+        {
+          "claim_zh": "須啟用web search才可用專用醫療索引；配置存取本身不授權處理PHI。",
+          "evidence_locator": "Configuration help L17, L24 and L31 search and PHI conditions",
+          "support_url": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Platform availability announcement, not clinical guidance or certification. PHI use requires applicable BAA and account/tool conditions; citations require source review. No diagnostic or marketing effectiveness claims."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-11-30T07:12:45+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+        "second_pass_accessed_at_hkt": "2026-11-30T07:12:45+08:00",
+        "source_reopen_reference": [
+          "turn842331555view1",
+          "turn227952543view4",
+          "turn263107925view0"
+        ],
+        "finding": "Checked separate configuration help page: no Healthcare workspace required, Responses API and enabled web search necessary for index, access alone does not authorize PHI. Retained professional review warning."
+      },
+      "review_notes": "Checked separate configuration help page: no Healthcare workspace required, Responses API and enabled web search necessary for index, access alone does not authorize PHI. Retained professional review warning.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 23,
+        "business_impact": 19,
+        "actionability": 15,
+        "market_relevance": 10,
+        "novelty": 8,
+        "total": 75
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Specialized AI configurations extend model platforms into medical evidence applications.",
+        "source_locator": "Model Release Notes Nov24 L14–18; linked configuration help L15–31 availability, search and PHI limits",
+        "source_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+        "event_change": "Healthcare model configurations become available to API organizations without a separate Healthcare workspace.",
+        "affected_workflow": "Healthcare agency research tools that retrieve and summarize cited medical evidence.",
+        "specific_decision": "先以公開文獻測試引用核對流程；任何患者資料接入另行檢查協議、帳戶及工具資格。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Dedicated index activation and PHI-specific access conditions define this sector's implementation decision.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-11-30T07:12:45+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Monitor"
+    },
+    {
+      "story_id": "2026-11-30-omneky-always-on",
+      "title_zh": "Omneky推出常駐廣告代理，保存品牌歷史並提出投放後更新",
+      "source_story_url": "https://www.prnewswire.com/news-releases/omneky-launches-the-always-on-omneky-agent-an-autonomous-agent-that-creates-launches-and-continuously-improves-ad-campaigns-302949953.html",
+      "published_article_url": "https://www.prnewswire.com/news-releases/omneky-launches-the-always-on-omneky-agent-an-autonomous-agent-that-creates-launches-and-continuously-improves-ad-campaigns-302949953.html",
+      "source_date_display": "11月25日",
+      "event_date": "2026-11-25",
+      "first_published_date": "2026-11-25",
+      "source_documents": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/omneky-launches-the-always-on-omneky-agent-an-autonomous-agent-that-creates-launches-and-continuously-improves-ad-campaigns-302949953.html",
+          "publisher": "Omneky via PR Newswire",
+          "evidence_locator": "Issuer release L457 date; L465–485 workflow, persistent state, supervised control and availability",
+          "source_publication_date": "2026-11-25",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-11-30T07:15:11+08:00",
+          "access_method": "Original page read, then separately reopened using web retrieval",
+          "limitations": "Issuer-distributed promotional release, not independent efficacy testing. Yahoo same-event copy returned429, replaced with issuer PR Newswire original. No benchmark, ROI or security certification adopted."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Omneky於11月25日宣布Always-On AI Growth Agent已可用。",
+          "evidence_locator": "Issuer release L457, L465 and L485 announcement and availability",
+          "support_url": "https://www.prnewswire.com/news-releases/omneky-launches-the-always-on-omneky-agent-an-autonomous-agent-that-creates-launches-and-continuously-improves-ad-campaigns-302949953.html",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Issuer-distributed promotional release, not independent efficacy testing. Yahoo same-event copy returned429, replaced with issuer PR Newswire original. No benchmark, ROI or security certification adopted."
+        },
+        {
+          "claim_zh": "代理為每個品牌保存產品、素材及活動歷史，監察表現並提出更新。",
+          "evidence_locator": "Issuer release L473 and L479–481 persistent state and watchers",
+          "support_url": "https://www.prnewswire.com/news-releases/omneky-launches-the-always-on-omneky-agent-an-autonomous-agent-that-creates-launches-and-continuously-improves-ad-campaigns-302949953.html",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Issuer-distributed promotional release, not independent efficacy testing. Yahoo same-event copy returned429, replaced with issuer PR Newswire original. No benchmark, ROI or security certification adopted."
+        },
+        {
+          "claim_zh": "預算、素材及批准仍由行銷人員控制。",
+          "evidence_locator": "Issuer release L472–474 and L483 supervised autonomy",
+          "support_url": "https://www.prnewswire.com/news-releases/omneky-launches-the-always-on-omneky-agent-an-autonomous-agent-that-creates-launches-and-continuously-improves-ad-campaigns-302949953.html",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Issuer-distributed promotional release, not independent efficacy testing. Yahoo same-event copy returned429, replaced with issuer PR Newswire original. No benchmark, ROI or security certification adopted."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Omneky於11月25日宣布Always-On AI Growth Agent已可用。",
+          "evidence_locator": "Issuer release L457, L465 and L485 announcement and availability",
+          "support_url": "https://www.prnewswire.com/news-releases/omneky-launches-the-always-on-omneky-agent-an-autonomous-agent-that-creates-launches-and-continuously-improves-ad-campaigns-302949953.html",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Issuer-distributed promotional release, not independent efficacy testing. Yahoo same-event copy returned429, replaced with issuer PR Newswire original. No benchmark, ROI or security certification adopted."
+        },
+        {
+          "claim_zh": "代理為每個品牌保存產品、素材及活動歷史，監察表現並提出更新。",
+          "evidence_locator": "Issuer release L473 and L479–481 persistent state and watchers",
+          "support_url": "https://www.prnewswire.com/news-releases/omneky-launches-the-always-on-omneky-agent-an-autonomous-agent-that-creates-launches-and-continuously-improves-ad-campaigns-302949953.html",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Issuer-distributed promotional release, not independent efficacy testing. Yahoo same-event copy returned429, replaced with issuer PR Newswire original. No benchmark, ROI or security certification adopted."
+        },
+        {
+          "claim_zh": "預算、素材及批准仍由行銷人員控制。",
+          "evidence_locator": "Issuer release L472–474 and L483 supervised autonomy",
+          "support_url": "https://www.prnewswire.com/news-releases/omneky-launches-the-always-on-omneky-agent-an-autonomous-agent-that-creates-launches-and-continuously-improves-ad-campaigns-302949953.html",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Issuer-distributed promotional release, not independent efficacy testing. Yahoo same-event copy returned429, replaced with issuer PR Newswire original. No benchmark, ROI or security certification adopted."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-11-30T07:15:11+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+        "second_pass_accessed_at_hkt": "2026-11-30T07:15:11+08:00",
+        "source_reopen_reference": [
+          "turn111339349view1",
+          "turn460934806view0"
+        ],
+        "finding": "Second opening confirms persistent per-brand state and monitoring are the new scope, not the older Slack connector. Budgets, assets and approvals remain with marketer; removed internal benchmark and annualized spend claims."
+      },
+      "review_notes": "Second opening confirms persistent per-brand state and monitoring are the new scope, not the older Slack connector. Budgets, assets and approvals remain with marketer; removed internal benchmark and annualized spend claims.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 27,
+        "business_impact": 23,
+        "actionability": 18,
+        "market_relevance": 14,
+        "novelty": 9,
+        "total": 91
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "AI advertising agents keep brand state and propose ongoing campaign changes after launch.",
+        "source_locator": "Issuer release L457 date; L465–485 workflow, persistent state, supervised control and availability",
+        "source_url": "https://www.prnewswire.com/news-releases/omneky-launches-the-always-on-omneky-agent-an-autonomous-agent-that-creates-launches-and-continuously-improves-ad-campaigns-302949953.html",
+        "event_change": "Always-On AI Growth Agent adds persistent monitoring and creative refresh to brief-to-launch workflow.",
+        "affected_workflow": "Post-launch ad monitoring, creative refresh and budget approval.",
+        "specific_decision": "以一個受限預算活動檢查建議、批准及變更紀錄，對照原有素材輪替流程。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Persistent brand history and result-triggered proposals require explicit boundaries for post-launch edits, distinct from one-off generation.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-11-30T07:15:11+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-11-30-rcs-retry-media",
+      "title_zh": "RCS過載回應改為503，CRM須重查重試、備用短信與防重複",
+      "source_story_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+      "published_article_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+      "source_date_display": "11月26日",
+      "event_date": "2026-11-26",
+      "first_published_date": "2026-11-26",
+      "source_documents": [
+        {
+          "url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+          "publisher": "Google Developers",
+          "evidence_locator": "RCS official release notes L44–72: Nov26 overload responses and Nov24 media scaling",
+          "source_publication_date": "2026-11-26",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-11-30T07:17:33+08:00",
+          "access_method": "Original page read, then separately reopened using web retrieval",
+          "limitations": "Official API changes, not a claim of AI functionality or guaranteed delivery uplift. Changes concern the specified overload condition and supported RCS clients; no universal carrier availability asserted."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "11月26日起指定RCS API在策略檢查暫時過載時改回503 UNAVAILABLE。",
+          "evidence_locator": "RCS release notes L44–55 specified methods and condition",
+          "support_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Official API changes, not a claim of AI functionality or guaranteed delivery uplift. Changes concern the specified overload condition and supported RCS clients; no universal carrier availability asserted."
+        },
+        {
+          "claim_zh": "該503代表未接收或排隊，應先退避重試；重用messageId，409後停止重試及備用發送。",
+          "evidence_locator": "RCS release notes L57–59 retry and dedup semantics",
+          "support_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Official API changes, not a claim of AI functionality or guaranteed delivery uplift. Changes concern the specified overload condition and supported RCS clients; no universal carrier availability asserted."
+        },
+        {
+          "claim_zh": "11月24日新增SCALE_TO_FIT，讓富卡片圖片或影片保留完整比例而不裁切。",
+          "evidence_locator": "RCS release notes L61–72 media scaling",
+          "support_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Official API changes, not a claim of AI functionality or guaranteed delivery uplift. Changes concern the specified overload condition and supported RCS clients; no universal carrier availability asserted."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "11月26日起指定RCS API在策略檢查暫時過載時改回503 UNAVAILABLE。",
+          "evidence_locator": "RCS release notes L44–55 specified methods and condition",
+          "support_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Official API changes, not a claim of AI functionality or guaranteed delivery uplift. Changes concern the specified overload condition and supported RCS clients; no universal carrier availability asserted."
+        },
+        {
+          "claim_zh": "該503代表未接收或排隊，應先退避重試；重用messageId，409後停止重試及備用發送。",
+          "evidence_locator": "RCS release notes L57–59 retry and dedup semantics",
+          "support_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Official API changes, not a claim of AI functionality or guaranteed delivery uplift. Changes concern the specified overload condition and supported RCS clients; no universal carrier availability asserted."
+        },
+        {
+          "claim_zh": "11月24日新增SCALE_TO_FIT，讓富卡片圖片或影片保留完整比例而不裁切。",
+          "evidence_locator": "RCS release notes L61–72 media scaling",
+          "support_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Official API changes, not a claim of AI functionality or guaranteed delivery uplift. Changes concern the specified overload condition and supported RCS clients; no universal carrier availability asserted."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-11-30T07:17:33+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+        "second_pass_accessed_at_hkt": "2026-11-30T07:17:33+08:00",
+        "source_reopen_reference": [
+          "turn872474953view3",
+          "turn168423428view2",
+          "turn899984200view3"
+        ],
+        "finding": "Second pass verified503 means not accepted/queued under policy-check overload, same messageId on retry and409 stops retry/fallback. Integrated Nov24 scaling change; did not use search snippet's unsupported PDF feature."
+      },
+      "review_notes": "Second pass verified503 means not accepted/queued under policy-check overload, same messageId on retry and409 stops retry/fallback. Integrated Nov24 scaling change; did not use search snippet's unsupported PDF feature.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 29,
+        "business_impact": 20,
+        "actionability": 19,
+        "market_relevance": 13,
+        "novelty": 8,
+        "total": 89
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Substantive messaging technology and workflow change, eligible MarTech even without new AI model.",
+        "source_locator": "RCS official release notes L44–72: Nov26 overload responses and Nov24 media scaling",
+        "source_url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+        "event_change": "RCS overload response changes to503 and rich-card scaling gains SCALE_TO_FIT.",
+        "affected_workflow": "CRM message retries, SMS fallback, duplicate prevention and creative cropping QA.",
+        "specific_decision": "在測試環境模擬503與409，核對退避、同一messageId及停止備用發送的條件。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Exact503/409 behavior and messageId reuse require a particular retry/fallback implementation change.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-11-30T07:17:33+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-11-30-otto-launch",
+      "title_zh": "Otto結束公開beta，網站、搜尋、社交與廣告變更先由人批准",
+      "source_story_url": "https://www.einpresswire.com/article/959251267/islaintel-launches-otto-an-ai-omni-channel-marketing-agent-for-u-s-small-businesses",
+      "published_article_url": "https://www.einpresswire.com/article/959251267/islaintel-launches-otto-an-ai-omni-channel-marketing-agent-for-u-s-small-businesses",
+      "source_date_display": "11月27日",
+      "event_date": "2026-11-27",
+      "first_published_date": "2026-11-27",
+      "source_documents": [
+        {
+          "url": "https://www.einpresswire.com/article/959251267/islaintel-launches-otto-an-ai-omni-channel-marketing-agent-for-u-s-small-businesses",
+          "publisher": "IslaIntel via EIN Presswire",
+          "evidence_locator": "Issuer release L350–362 beta exit, expanded scope, integrations, approval and pricing",
+          "source_publication_date": "2026-11-27",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-11-30T07:16:21+08:00",
+          "access_method": "Original page read, then separately reopened using web retrieval",
+          "limitations": "Issuer promotional release, no independent customer results or product test. General launch follows five-month beta; reported client metrics not treated as caused by Otto. US positioning does not establish Hong Kong eligibility."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Otto於11月27日結束五個月公開beta並正式推出。",
+          "evidence_locator": "Issuer release L350–351 beta exit and general launch",
+          "support_url": "https://www.einpresswire.com/article/959251267/islaintel-launches-otto-an-ai-omni-channel-marketing-agent-for-u-s-small-businesses",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Issuer promotional release, no independent customer results or product test. General launch follows five-month beta; reported client metrics not treated as caused by Otto. US positioning does not establish Hong Kong eligibility."
+        },
+        {
+          "claim_zh": "範圍由網站管理擴至搜尋、社交及廣告，所有變更先由人批准。",
+          "evidence_locator": "Issuer release L351 and L357 expanded scope and approval",
+          "support_url": "https://www.einpresswire.com/article/959251267/islaintel-launches-otto-an-ai-omni-channel-marketing-agent-for-u-s-small-businesses",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Issuer promotional release, no independent customer results or product test. General launch follows five-month beta; reported client metrics not treated as caused by Otto. US positioning does not establish Hong Kong eligibility."
+        },
+        {
+          "claim_zh": "Otto亦有供Claude、ChatGPT及Cursor使用的MCP連接器。",
+          "evidence_locator": "Issuer release L359 connector versions",
+          "support_url": "https://www.einpresswire.com/article/959251267/islaintel-launches-otto-an-ai-omni-channel-marketing-agent-for-u-s-small-businesses",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Issuer promotional release, no independent customer results or product test. General launch follows five-month beta; reported client metrics not treated as caused by Otto. US positioning does not establish Hong Kong eligibility."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Otto於11月27日結束五個月公開beta並正式推出。",
+          "evidence_locator": "Issuer release L350–351 beta exit and general launch",
+          "support_url": "https://www.einpresswire.com/article/959251267/islaintel-launches-otto-an-ai-omni-channel-marketing-agent-for-u-s-small-businesses",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Issuer promotional release, no independent customer results or product test. General launch follows five-month beta; reported client metrics not treated as caused by Otto. US positioning does not establish Hong Kong eligibility."
+        },
+        {
+          "claim_zh": "範圍由網站管理擴至搜尋、社交及廣告，所有變更先由人批准。",
+          "evidence_locator": "Issuer release L351 and L357 expanded scope and approval",
+          "support_url": "https://www.einpresswire.com/article/959251267/islaintel-launches-otto-an-ai-omni-channel-marketing-agent-for-u-s-small-businesses",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Issuer promotional release, no independent customer results or product test. General launch follows five-month beta; reported client metrics not treated as caused by Otto. US positioning does not establish Hong Kong eligibility."
+        },
+        {
+          "claim_zh": "Otto亦有供Claude、ChatGPT及Cursor使用的MCP連接器。",
+          "evidence_locator": "Issuer release L359 connector versions",
+          "support_url": "https://www.einpresswire.com/article/959251267/islaintel-launches-otto-an-ai-omni-channel-marketing-agent-for-u-s-small-businesses",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Issuer promotional release, no independent customer results or product test. General launch follows five-month beta; reported client metrics not treated as caused by Otto. US positioning does not establish Hong Kong eligibility."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-11-30T07:16:21+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+        "second_pass_accessed_at_hkt": "2026-11-30T07:16:21+08:00",
+        "source_reopen_reference": [
+          "turn263107925view1",
+          "turn168423428view0"
+        ],
+        "finding": "Reopening confirmed substantive beta-to-general expansion from webmaster to website/search/social/ads and every-change approval. Omitted client uplift percentages, promotional discount and unsupported causal language."
+      },
+      "review_notes": "Reopening confirmed substantive beta-to-general expansion from webmaster to website/search/social/ads and every-change approval. Omitted client uplift percentages, promotional discount and unsupported causal language.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 25,
+        "business_impact": 21,
+        "actionability": 17,
+        "market_relevance": 12,
+        "novelty": 8,
+        "total": 83
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "AI agent coordinates website, search, social and paid-media tasks with human approval.",
+        "source_locator": "Issuer release L350–362 beta exit, expanded scope, integrations, approval and pricing",
+        "source_url": "https://www.einpresswire.com/article/959251267/islaintel-launches-otto-an-ai-omni-channel-marketing-agent-for-u-s-small-businesses",
+        "event_change": "Otto exits public beta with expanded omni-channel scope.",
+        "affected_workflow": "Small-business marketing operations and agency client approval.",
+        "specific_decision": "以一個測試客戶驗證草稿、批准、發布三步紀錄，確認不同客戶帳戶不會混用。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "One agent covering site changes and ad recommendations makes per-client approval and account access a specific control decision.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-11-30T07:16:21+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-11-30-doubao-jianying",
+      "title_zh": "豆包工作接入剪映，對話剪片後可交回多軌草稿細調",
+      "source_story_url": "https://finance.sina.com.cn/tech/shenji/2026-11-27/doc-inkacvhk7908900.shtml",
+      "published_article_url": "https://finance.sina.com.cn/tech/shenji/2026-11-27/doc-inkacvhk7908900.shtml",
+      "source_date_display": "11月27日",
+      "event_date": "2026-11-27",
+      "first_published_date": "2026-11-27",
+      "source_documents": [
+        {
+          "url": "https://finance.sina.com.cn/tech/shenji/2026-11-27/doc-inkacvhk7908900.shtml",
+          "publisher": "Sina Tech",
+          "evidence_locator": "Sina Tech original report L44 date; L48–52 official announcement and editing workflow",
+          "source_publication_date": "2026-11-27",
+          "source_class": "B",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-11-30T07:14:18+08:00",
+          "access_method": "Original page read, then separately reopened using web retrieval",
+          "limitations": "Direct Sina Tech report quoting Doubao official announcement; official WeChat source not directly retrieved. Feature reporting only, no hands-on editing accuracy or licensing claims."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "11月27日新浪科技報道豆包工作接入剪映官方插件。",
+          "evidence_locator": "Sina Tech L44 and L48 dated direct announcement report",
+          "support_url": "https://finance.sina.com.cn/tech/shenji/2026-11-27/doc-inkacvhk7908900.shtml",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Direct Sina Tech report quoting Doubao official announcement; official WeChat source not directly retrieved. Feature reporting only, no hands-on editing accuracy or licensing claims."
+        },
+        {
+          "claim_zh": "用戶可提出剪輯需求、去除冗餘口頭表達或加字幕，並以對話要求修改。",
+          "evidence_locator": "Sina Tech L50 editing and iterative changes",
+          "support_url": "https://finance.sina.com.cn/tech/shenji/2026-11-27/doc-inkacvhk7908900.shtml",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Direct Sina Tech report quoting Doubao official announcement; official WeChat source not directly retrieved. Feature reporting only, no hands-on editing accuracy or licensing claims."
+        },
+        {
+          "claim_zh": "可開啟多軌草稿細調，亦可調用剪映Hub把文稿或商品圖轉成影片。",
+          "evidence_locator": "Sina Tech L50–52 multitrack handoff and Hub",
+          "support_url": "https://finance.sina.com.cn/tech/shenji/2026-11-27/doc-inkacvhk7908900.shtml",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Direct Sina Tech report quoting Doubao official announcement; official WeChat source not directly retrieved. Feature reporting only, no hands-on editing accuracy or licensing claims."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "11月27日新浪科技報道豆包工作接入剪映官方插件。",
+          "evidence_locator": "Sina Tech L44 and L48 dated direct announcement report",
+          "support_url": "https://finance.sina.com.cn/tech/shenji/2026-11-27/doc-inkacvhk7908900.shtml",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Direct Sina Tech report quoting Doubao official announcement; official WeChat source not directly retrieved. Feature reporting only, no hands-on editing accuracy or licensing claims."
+        },
+        {
+          "claim_zh": "用戶可提出剪輯需求、去除冗餘口頭表達或加字幕，並以對話要求修改。",
+          "evidence_locator": "Sina Tech L50 editing and iterative changes",
+          "support_url": "https://finance.sina.com.cn/tech/shenji/2026-11-27/doc-inkacvhk7908900.shtml",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Direct Sina Tech report quoting Doubao official announcement; official WeChat source not directly retrieved. Feature reporting only, no hands-on editing accuracy or licensing claims."
+        },
+        {
+          "claim_zh": "可開啟多軌草稿細調，亦可調用剪映Hub把文稿或商品圖轉成影片。",
+          "evidence_locator": "Sina Tech L50–52 multitrack handoff and Hub",
+          "support_url": "https://finance.sina.com.cn/tech/shenji/2026-11-27/doc-inkacvhk7908900.shtml",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Direct Sina Tech report quoting Doubao official announcement; official WeChat source not directly retrieved. Feature reporting only, no hands-on editing accuracy or licensing claims."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-11-30T07:14:18+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+        "second_pass_accessed_at_hkt": "2026-11-30T07:14:18+08:00",
+        "source_reopen_reference": [
+          "turn647307194view3",
+          "turn460934806view2"
+        ],
+        "finding": "Second pass retained conversation-based editing, subtitles and editable multi-track drafts. Did not convert Jianying into the overseas CapCut service or assert Hong Kong/global access."
+      },
+      "review_notes": "Second pass retained conversation-based editing, subtitles and editable multi-track drafts. Did not convert Jianying into the overseas CapCut service or assert Hong Kong/global access.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 27,
+        "business_impact": 23,
+        "actionability": 18,
+        "market_relevance": 13,
+        "novelty": 9,
+        "total": 90
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "AI conversation routes editing tasks into Jianying and AI generation into a reusable video workflow.",
+        "source_locator": "Sina Tech original report L44 date; L48–52 official announcement and editing workflow",
+        "source_url": "https://finance.sina.com.cn/tech/shenji/2026-11-27/doc-inkacvhk7908900.shtml",
+        "event_change": "Doubao Work connects the official Jianying plugin for natural-language video editing.",
+        "affected_workflow": "Chinese-language talking-head and product-video draft creation, review and finishing.",
+        "specific_decision": "以一段已授權口播素材測試初剪、對話修改及多軌交接，記錄字幕與節奏錯誤。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Editable Jianying multi-track handoff is a concrete difference from a flattened AI-generated video.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-11-30T07:14:18+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-11-30-artifact-desktop",
+      "title_zh": "Claude Artifacts可安裝成桌面app，beta須逐項處理電腦權限",
+      "source_story_url": "https://claude.com/resources/articles/install-as-app",
+      "published_article_url": "https://claude.com/resources/articles/install-as-app",
+      "source_date_display": "11月24日",
+      "event_date": "2026-11-24",
+      "first_published_date": "2026-11-24",
+      "source_documents": [
+        {
+          "url": "https://claude.com/resources/articles/install-as-app",
+          "publisher": "Anthropic",
+          "evidence_locator": "Original article L29 date; L40–43 desktop beta; L64–75 permissions and rollout",
+          "source_publication_date": "2026-11-24",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-11-30T07:14:14+08:00",
+          "access_method": "Original page read, then separately reopened using web retrieval",
+          "limitations": "Beta rolling out; some organization types and artifact formats excluded. Full computer access may modify/delete files; Anthropic does not review installed apps. No product test performed."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Install as app在Mac及Windows的Claude進入逐步推出的beta。",
+          "evidence_locator": "Original article L29 and L40 beta launch",
+          "support_url": "https://claude.com/resources/articles/install-as-app",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Beta rolling out; some organization types and artifact formats excluded. Full computer access may modify/delete files; Anthropic does not review installed apps. No product test performed."
+        },
+        {
+          "claim_zh": "App可使用Claude及連接器，請求計入方案用量。",
+          "evidence_locator": "Original article L42–43 app behavior and usage",
+          "support_url": "https://claude.com/resources/articles/install-as-app",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Beta rolling out; some organization types and artifact formats excluded. Full computer access may modify/delete files; Anthropic does not review installed apps. No product test performed."
+        },
+        {
+          "claim_zh": "完整電腦存取可能讀改刪檔案，Anthropic不會預先審查安裝的app。",
+          "evidence_locator": "Original article L64–75 permissions, exclusions and admin defaults",
+          "support_url": "https://claude.com/resources/articles/install-as-app",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Beta rolling out; some organization types and artifact formats excluded. Full computer access may modify/delete files; Anthropic does not review installed apps. No product test performed."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Install as app在Mac及Windows的Claude進入逐步推出的beta。",
+          "evidence_locator": "Original article L29 and L40 beta launch",
+          "support_url": "https://claude.com/resources/articles/install-as-app",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Beta rolling out; some organization types and artifact formats excluded. Full computer access may modify/delete files; Anthropic does not review installed apps. No product test performed."
+        },
+        {
+          "claim_zh": "App可使用Claude及連接器，請求計入方案用量。",
+          "evidence_locator": "Original article L42–43 app behavior and usage",
+          "support_url": "https://claude.com/resources/articles/install-as-app",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Beta rolling out; some organization types and artifact formats excluded. Full computer access may modify/delete files; Anthropic does not review installed apps. No product test performed."
+        },
+        {
+          "claim_zh": "完整電腦存取可能讀改刪檔案，Anthropic不會預先審查安裝的app。",
+          "evidence_locator": "Original article L64–75 permissions, exclusions and admin defaults",
+          "support_url": "https://claude.com/resources/articles/install-as-app",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Beta rolling out; some organization types and artifact formats excluded. Full computer access may modify/delete files; Anthropic does not review installed apps. No product test performed."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-11-30T07:14:14+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+        "second_pass_accessed_at_hkt": "2026-11-30T07:14:14+08:00",
+        "source_reopen_reference": [
+          "turn122204526view1",
+          "turn842331555view0",
+          "turn460934806view3"
+        ],
+        "finding": "Second pass checked beta, online/sign-in requirement, Team/Enterprise defaults and excluded Docs/Slides/Sheets. Full access is opt-in and limited to own/org apps; no assumption of automatic safety."
+      },
+      "review_notes": "Second pass checked beta, online/sign-in requirement, Team/Enterprise defaults and excluded Docs/Slides/Sheets. Full access is opt-in and limited to own/org apps; no assumption of automatic safety.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 27,
+        "business_impact": 22,
+        "actionability": 18,
+        "market_relevance": 13,
+        "novelty": 9,
+        "total": 89
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "AI-generated artifacts become installable desktop tools using Claude and connectors.",
+        "source_locator": "Original article L29 date; L40–43 desktop beta; L64–75 permissions and rollout",
+        "source_url": "https://claude.com/resources/articles/install-as-app",
+        "event_change": "Install as app beta turns artifacts into Mac/Windows windows and icons with permission levels.",
+        "affected_workflow": "Internal campaign trackers and creative utilities maintained as artifacts.",
+        "specific_decision": "用測試資料把一個既有追蹤器安裝成app，逐項檢查權限、更新及用量，再決定是否開放團隊使用。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Desktop installation, connector usage and file permissions determine whether a particular campaign utility can safely leave the browser.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-11-30T07:14:14+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-11-30-light-anchor",
+      "title_zh": "Light Anchor披露AI品牌營運機制：創意、投放與庫存共用決策紀錄",
+      "source_story_url": "https://runtimewire.com/article/light-anchor-launches-as-an-ai-native-p-g-and-says-it-hit-10m-in-annualized",
+      "published_article_url": "https://runtimewire.com/article/light-anchor-launches-as-an-ai-native-p-g-and-says-it-hit-10m-in-annualized",
+      "source_date_display": "11月24日",
+      "event_date": "2026-11-24",
+      "first_published_date": "2026-11-24",
+      "source_documents": [
+        {
+          "url": "https://runtimewire.com/article/light-anchor-launches-as-an-ai-native-p-g-and-says-it-hit-10m-in-annualized",
+          "publisher": "RuntimeWire / Light Anchor",
+          "evidence_locator": "RuntimeWire L11 CT publication = Nov24 HKT; L19 launch; YC company launch text L88–99 AI mechanisms",
+          "source_publication_date": "2026-11-24",
+          "source_class": "B",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-11-30T07:17:37+08:00",
+          "access_method": "Original page read, then separately reopened using web retrieval",
+          "limitations": "Founder-supplied launch material and direct reporting. YC supporting profile is undated; RuntimeWire published Nov23 23:02 CT, Nov24 HKT. No audited revenue, causal performance or zero-human-operation claim adopted. RuntimeWire discloses possible affiliate commissions."
+        },
+        {
+          "url": "https://www.ycombinator.com/companies/light-anchor",
+          "publisher": "Light Anchor on Y Combinator",
+          "source_class": "A",
+          "evidence_locator": "Founder-supplied Company Launches L88–99: Korean partners, decision records, creative engine and computer-use agents",
+          "limitations": "Undated company profile reproducing founder launch material; mechanism claims are self-reported, not independently audited outcomes.",
+          "accessed_at_hkt": "2026-11-30T07:17:37+08:00",
+          "access_state": "accessible"
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Light Anchor的公開推出在11月24日報道；新聞頁刊時為11月23日23:02 CT，即24日HKT。",
+          "evidence_locator": "RuntimeWire L11 and L19 timestamp and launch date",
+          "support_url": "https://runtimewire.com/article/light-anchor-launches-as-an-ai-native-p-g-and-says-it-hit-10m-in-annualized",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Founder-supplied launch material and direct reporting. YC supporting profile is undated; RuntimeWire published Nov23 23:02 CT, Nov24 HKT. No audited revenue, causal performance or zero-human-operation claim adopted. RuntimeWire discloses possible affiliate commissions."
+        },
+        {
+          "claim_zh": "創辦人稱先與10個韓國美妝與健康品牌合作測試AI營運。",
+          "evidence_locator": "YC company launch text L88 initial partner mechanism",
+          "support_url": "https://www.ycombinator.com/companies/light-anchor",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Founder-supplied launch material and direct reporting. YC supporting profile is undated; RuntimeWire published Nov23 23:02 CT, Nov24 HKT. No audited revenue, causal performance or zero-human-operation claim adopted. RuntimeWire discloses possible affiliate commissions."
+        },
+        {
+          "claim_zh": "其平台記錄創意、廣告支出及庫存決策，並描述AI創意引擎及無API時的電腦操作代理。",
+          "evidence_locator": "YC company launch text L93–99 operating record and agent mechanisms",
+          "support_url": "https://www.ycombinator.com/companies/light-anchor",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Founder-supplied launch material and direct reporting. YC supporting profile is undated; RuntimeWire published Nov23 23:02 CT, Nov24 HKT. No audited revenue, causal performance or zero-human-operation claim adopted. RuntimeWire discloses possible affiliate commissions."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Light Anchor的公開推出在11月24日報道；新聞頁刊時為11月23日23:02 CT，即24日HKT。",
+          "evidence_locator": "RuntimeWire L11 and L19 timestamp and launch date",
+          "support_url": "https://runtimewire.com/article/light-anchor-launches-as-an-ai-native-p-g-and-says-it-hit-10m-in-annualized",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Founder-supplied launch material and direct reporting. YC supporting profile is undated; RuntimeWire published Nov23 23:02 CT, Nov24 HKT. No audited revenue, causal performance or zero-human-operation claim adopted. RuntimeWire discloses possible affiliate commissions."
+        },
+        {
+          "claim_zh": "創辦人稱先與10個韓國美妝與健康品牌合作測試AI營運。",
+          "evidence_locator": "YC company launch text L88 initial partner mechanism",
+          "support_url": "https://www.ycombinator.com/companies/light-anchor",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Founder-supplied launch material and direct reporting. YC supporting profile is undated; RuntimeWire published Nov23 23:02 CT, Nov24 HKT. No audited revenue, causal performance or zero-human-operation claim adopted. RuntimeWire discloses possible affiliate commissions."
+        },
+        {
+          "claim_zh": "其平台記錄創意、廣告支出及庫存決策，並描述AI創意引擎及無API時的電腦操作代理。",
+          "evidence_locator": "YC company launch text L93–99 operating record and agent mechanisms",
+          "support_url": "https://www.ycombinator.com/companies/light-anchor",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Founder-supplied launch material and direct reporting. YC supporting profile is undated; RuntimeWire published Nov23 23:02 CT, Nov24 HKT. No audited revenue, causal performance or zero-human-operation claim adopted. RuntimeWire discloses possible affiliate commissions."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-11-30T07:17:37+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+        "second_pass_accessed_at_hkt": "2026-11-30T07:17:37+08:00",
+        "source_reopen_reference": [
+          "turn168423428view3",
+          "turn899984200view0",
+          "turn853746685view0",
+          "turn111339349view3"
+        ],
+        "finding": "Second pass checked source timezone and launch date, mechanism versus performance, and Korean beauty/wellness context. Omitted$10M annualized sales, growth and cross-period case uplift; AI judges not independent brand approval."
+      },
+      "review_notes": "Second pass checked source timezone and launch date, mechanism versus performance, and Korean beauty/wellness context. Omitted$10M annualized sales, growth and cross-period case uplift; AI judges not independent brand approval.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 23,
+        "business_impact": 19,
+        "actionability": 15,
+        "market_relevance": 11,
+        "novelty": 8,
+        "total": 76
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Original founder material explicitly describes AI creative generation, AI judging, computer-use agents and shared operating records across consumer brands.",
+        "source_locator": "RuntimeWire L11 CT publication = Nov24 HKT; L19 launch; YC company launch text L88–99 AI mechanisms",
+        "source_url": "https://runtimewire.com/article/light-anchor-launches-as-an-ai-native-p-g-and-says-it-hit-10m-in-annualized",
+        "event_change": "Public launch discloses an AI-operated consumer brand platform and its operating mechanism.",
+        "affected_workflow": "Brand creative production, media decisions and commerce operations.",
+        "specific_decision": "挑一個品牌流程，把創意版本、廣告變更與庫存狀態串成可稽核紀錄，保留各步批准人。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Shared creative/ad/inventory records and computer-use handoff give a specific alternative to isolated brand automation; governance is the decision, not copying claimed revenue.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-11-30T07:17:37+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Monitor"
+    },
+    {
+      "story_id": "2026-11-30-fireworks-tiers",
+      "title_zh": "Fireworks分開即時與背景推理：DeepSeek加速檔正式提供，Spot不保可用",
+      "source_story_url": "https://docs.fireworks.ai/updates/changelog",
+      "published_article_url": "https://docs.fireworks.ai/updates/changelog",
+      "source_date_display": "11月25日",
+      "event_date": "2026-11-25",
+      "first_published_date": "2026-11-25",
+      "source_documents": [
+        {
+          "url": "https://docs.fireworks.ai/updates/changelog",
+          "publisher": "Fireworks AI",
+          "evidence_locator": "Official changelog Nov24–25 L22–62: preview, GA, rate limits and Spot conditions",
+          "source_publication_date": "2026-11-25",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-11-30T07:16:24+08:00",
+          "access_method": "Original page read, then separately reopened using web retrieval",
+          "limitations": "Vendor API release notes; speed and same-quality statements are vendor descriptions, not independent tests. Spot best-effort throughput can fall to zero with no automatic Standard fallback. Models and tiers have different eligibility."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "11月25日DeepSeek V4.1 Flash 1017的Ultra-fast由preview轉為正式提供，仍有溢價。",
+          "evidence_locator": "Official changelog L35–40 GA and premium",
+          "support_url": "https://docs.fireworks.ai/updates/changelog",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor API release notes; speed and same-quality statements are vendor descriptions, not independent tests. Spot best-effort throughput can fall to zero with no automatic Standard fallback. Models and tiers have different eligibility."
+        },
+        {
+          "claim_zh": "Kimi K3.1 Pro Ultra-fast於11月25日仍為preview。",
+          "evidence_locator": "Official changelog L22–27 Kimi preview",
+          "support_url": "https://docs.fireworks.ai/updates/changelog",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor API release notes; speed and same-quality statements are vendor descriptions, not independent tests. Spot best-effort throughput can fall to zero with no automatic Standard fallback. Models and tiers have different eligibility."
+        },
+        {
+          "claim_zh": "11月24日GLM5.3 Spot為Standard價格50%，限Tier3+及Enterprise，吞吐量可降至零且不自動回退。",
+          "evidence_locator": "Official changelog L57–62 Spot price, eligibility and no-fallback",
+          "support_url": "https://docs.fireworks.ai/updates/changelog",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor API release notes; speed and same-quality statements are vendor descriptions, not independent tests. Spot best-effort throughput can fall to zero with no automatic Standard fallback. Models and tiers have different eligibility."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "11月25日DeepSeek V4.1 Flash 1017的Ultra-fast由preview轉為正式提供，仍有溢價。",
+          "evidence_locator": "Official changelog L35–40 GA and premium",
+          "support_url": "https://docs.fireworks.ai/updates/changelog",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor API release notes; speed and same-quality statements are vendor descriptions, not independent tests. Spot best-effort throughput can fall to zero with no automatic Standard fallback. Models and tiers have different eligibility."
+        },
+        {
+          "claim_zh": "Kimi K3.1 Pro Ultra-fast於11月25日仍為preview。",
+          "evidence_locator": "Official changelog L22–27 Kimi preview",
+          "support_url": "https://docs.fireworks.ai/updates/changelog",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor API release notes; speed and same-quality statements are vendor descriptions, not independent tests. Spot best-effort throughput can fall to zero with no automatic Standard fallback. Models and tiers have different eligibility."
+        },
+        {
+          "claim_zh": "11月24日GLM5.3 Spot為Standard價格50%，限Tier3+及Enterprise，吞吐量可降至零且不自動回退。",
+          "evidence_locator": "Official changelog L57–62 Spot price, eligibility and no-fallback",
+          "support_url": "https://docs.fireworks.ai/updates/changelog",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor API release notes; speed and same-quality statements are vendor descriptions, not independent tests. Spot best-effort throughput can fall to zero with no automatic Standard fallback. Models and tiers have different eligibility."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-11-30T07:16:24+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+        "second_pass_accessed_at_hkt": "2026-11-30T07:16:24+08:00",
+        "source_reopen_reference": [
+          "turn419644140view1",
+          "turn168423428view1",
+          "turn899984200view2"
+        ],
+        "finding": "Second pass retained DeepSeek Ultra-fast GA versus Kimi Ultra-fast preview, GLM5.3 Spot limited accounts and 50% Standard price with availability caveats. Consolidated same-week tier changes into one story and omitted speed multiplier promises."
+      },
+      "review_notes": "Second pass retained DeepSeek Ultra-fast GA versus Kimi Ultra-fast preview, GLM5.3 Spot limited accounts and 50% Standard price with availability caveats. Consolidated same-week tier changes into one story and omitted speed multiplier promises.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 25,
+        "business_impact": 21,
+        "actionability": 17,
+        "market_relevance": 13,
+        "novelty": 8,
+        "total": 84
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Inference tiers let AI workflows trade latency, availability and token pricing.",
+        "source_locator": "Official changelog Nov24–25 L22–62: preview, GA, rate limits and Spot conditions",
+        "source_url": "https://docs.fireworks.ai/updates/changelog",
+        "event_change": "Nov24 Spot and Nov25 Ultra-fast maturity/tier changes extend serverless routing choices.",
+        "affected_workflow": "Asynchronous marketing content batches versus interactive customer-agent responses.",
+        "specific_decision": "把批次與即時任務分開，為Spot設超時及重試政策，再比較完成成本與等待時間。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Spot's zero-throughput risk and lack of fallback determine which batch tasks can move and which customer-facing tasks cannot.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-11-30T07:16:24+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-11-30-railtown-evaluation",
+      "title_zh": "Railtown擬用代理執行紀錄評估模型，開發者存取仍待推出",
+      "source_story_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+      "published_article_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+      "source_date_display": "11月27日",
+      "event_date": "2026-11-27",
+      "first_published_date": "2026-11-27",
+      "source_documents": [
+        {
+          "url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+          "publisher": "Railtown AI",
+          "evidence_locator": "Original release L21–42: announcement, historical runs, Apple/private deployment, availability soon",
+          "source_publication_date": "2026-11-27",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-11-30T07:15:07+08:00",
+          "access_method": "Original page read, then separately reopened using web retrieval",
+          "limitations": "Company announcement of capabilities expected available soon. Not a released benchmark, universal Apple eligibility or independently demonstrated reduction in costs."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Railtown於11月27日公布利用實際代理執行資料比較模型的新評估能力。",
+          "evidence_locator": "Original release L21–28 announcement and execution data",
+          "support_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Company announcement of capabilities expected available soon. Not a released benchmark, universal Apple eligibility or independently demonstrated reduction in costs."
+        },
+        {
+          "claim_zh": "可評估較小模型、裝置端或私有基建是否符合現有應用品質要求。",
+          "evidence_locator": "Original release L29–37 alternative deployment evaluation",
+          "support_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Company announcement of capabilities expected available soon. Not a released benchmark, universal Apple eligibility or independently demonstrated reduction in costs."
+        },
+        {
+          "claim_zh": "公司預計很快向開發者提供，並計劃發布技術示範。",
+          "evidence_locator": "Original release L42 future availability",
+          "support_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Company announcement of capabilities expected available soon. Not a released benchmark, universal Apple eligibility or independently demonstrated reduction in costs."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Railtown於11月27日公布利用實際代理執行資料比較模型的新評估能力。",
+          "evidence_locator": "Original release L21–28 announcement and execution data",
+          "support_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Company announcement of capabilities expected available soon. Not a released benchmark, universal Apple eligibility or independently demonstrated reduction in costs."
+        },
+        {
+          "claim_zh": "可評估較小模型、裝置端或私有基建是否符合現有應用品質要求。",
+          "evidence_locator": "Original release L29–37 alternative deployment evaluation",
+          "support_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Company announcement of capabilities expected available soon. Not a released benchmark, universal Apple eligibility or independently demonstrated reduction in costs."
+        },
+        {
+          "claim_zh": "公司預計很快向開發者提供，並計劃發布技術示範。",
+          "evidence_locator": "Original release L42 future availability",
+          "support_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Company announcement of capabilities expected available soon. Not a released benchmark, universal Apple eligibility or independently demonstrated reduction in costs."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-11-30T07:15:07+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+        "second_pass_accessed_at_hkt": "2026-11-30T07:15:07+08:00",
+        "source_reopen_reference": [
+          "turn647307194view0",
+          "turn460934806view1"
+        ],
+        "finding": "Second pass found explicit expected available soon at L42. Corrected launch-ready impression from syndication; retained workload-based comparison and where-available Apple qualification without claimed savings."
+      },
+      "review_notes": "Second pass found explicit expected available soon at L42. Corrected launch-ready impression from syndication; retained workload-based comparison and where-available Apple qualification without claimed savings.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 24,
+        "business_impact": 20,
+        "actionability": 16,
+        "market_relevance": 12,
+        "novelty": 8,
+        "total": 80
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "AI-agent execution traces become evidence for model selection rather than generic leaderboards.",
+        "source_locator": "Original release L21–42: announcement, historical runs, Apple/private deployment, availability soon",
+        "source_url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+        "event_change": "Railtown announces on-demand model evaluation from historical agent execution data.",
+        "affected_workflow": "Model routing and deployment decisions for marketing research or content agents.",
+        "specific_decision": "先整理一組可合法重播的代理任務及品質門檻，待工具可用時測試替代模型。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Real run traces and private/on-device alternatives determine a specific evaluation dataset and acceptance threshold.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-11-30T07:15:07+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Monitor"
+    }
+  ],
+  "edition_type": "weekly",
+  "coverage_start": "2026-11-23",
+  "coverage_end": "2026-11-29"
+}

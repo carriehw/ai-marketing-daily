@@ -1,0 +1,486 @@
+{
+  "edition_date": "2026-11-30",
+  "scope": "AI-assisted Simplified Chinese editorial localization review, not independent human proofreading or product testing",
+  "method": "Per-story Chinese/English fact and caveat parity reviewed; existing OpenCC and marketing glossary build produces Simplified Chinese, with per-story lexical and risk review notes. No independent human proofreader.",
+  "quality_policy": {
+    "mandatory_languages": [
+      "en",
+      "zh-Hant",
+      "zh-Hans"
+    ],
+    "no_added_factual_claims": true,
+    "keep_original_links_and_dates": true,
+    "do_not_erase_uncertainty": true,
+    "do_not_silently_translate_urls_or_identifiers": true,
+    "legacy_archives": "Original historic snapshots, not retrospectively re-factchecked",
+    "human_editorial_review": "No human approval claimed"
+  },
+  "items": [
+    {
+      "url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace?hl=en",
+      "title_zh_hant": "Workspace正式提供MCP與CLI，AI代理接入須準備2027年新規",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“代理、权限范围、数据防泄漏、技术强制执行”。保留2027年2月1日与4月1日，不将即将推出的用户控制写成现有功能，也不扩大到所有普通应用。",
+      "decision": "approved_for_ai_assisted_localization",
+      "simplified_copy": {
+        "title": "Workspace正式提供MCP与CLI，AI代理接入须准备2027年新规",
+        "summary": "Google于11月25日公布Workspace代理接入更新：MCP servers与CLI正式提供，新条款要求AI代理使用这两个入口，技术强制执行由2027年2月1日开始。",
+        "highlights": [
+          "涵盖Gmail、Drive、Docs等服务；Keep仍待加入。",
+          "外部代理须有专用OAuth识别；用量计费2027年4月1日开始。"
+        ],
+        "why": "编辑推论：代理接入改为受管入口，会影响客户电邮与文件自动化的授权及维护；代理商应先列出仍走REST的AI流程，排定迁移与成本预算。",
+        "next_step": "盘点读写Workspace的AI代理，按专用OAuth、确认规则及两个生效日期建立迁移清单。",
+        "detail": "这次改变同时涉及接入工具及代理治理，不能只当成多一个连接器。Google说明MCP与CLI已有使用者确认、权限及稽核机制；限时批准、使用者活动检视及部分敏感文件限制仍列后续推出。团队须按实际管理员设定检查可用权限，并把传统应用与AI代理的要求分开。公告没有证明任何客户流程已通过安全验证，也没有给出可直接套用的省时或回报数字。"
+      },
+      "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+      "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+    },
+    {
+      "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+      "title_zh_hant": "Claude的MCP連接加入技能beta與背景任務，確認流程可中途停下",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“技能、后台任务、交互式确认、文件上传”。beta、正式提供与即将推出分开，Team管理员启用及Enterprise后续范围保留，不把示例说成已验证的节省工时。",
+      "decision": "approved_for_ai_assisted_localization",
+      "simplified_copy": {
+        "title": "Claude的MCP连接加入技能beta与背景任务，确认流程可中途停下",
+        "summary": "Anthropic于11月24日把Skills over MCP带入公开beta，让服务器连工具一并提供工作指引；Tasks及Elicitation正式提供，文件传送仍列即将推出。",
+        "highlights": [
+          "技能按需载入，随服务器更新，不需另行安装。",
+          "Tasks可背景处理；Elicitation可在付费或删除等操作前要求输入。"
+        ],
+        "why": "编辑推论：连接器开始同时传递操作指引及确认流程，CRM研究与商店更新不再只靠一次工具呼叫；团队应把背景任务的完成通知及批准责任写入工作流程。",
+        "next_step": "检查现有MCP连接是否支持新能力，先在测试账户确认长任务完成通知与高影响操作批准。",
+        "detail": "各项能力的开放阶段不同。Skills beta在Pro、Max及Ultra默认开启，Team须管理员启用，Enterprise仍待加入。Tasks及Elicitation在上述个人方案正式提供，Team及Enterprise逐步推出。官方以CRM研究及商店设计说明用途，这些是功能例子，不能当作本刊实测。File Uploads仍未列为已正式提供，不能先承诺客户可以在所有方案传送电子表格或图片。"
+      },
+      "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+      "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+    },
+    {
+      "url": "https://autoclaw.z.ai/en/blog/model/GLM-5.4/",
+      "title_zh_hant": "GLM-5.4接入AutoClaw，指定Coding Plan用戶獲1.5倍用量額度",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“用量额度、旗舰模型、编码计划”。1.5倍只指AutoClaw内V2/V3/团队版的额度，不写速度提升或所有渠道优惠；未读到的架构与开源声称不加入。",
+      "decision": "approved_for_ai_assisted_localization",
+      "simplified_copy": {
+        "title": "GLM-5.4接入AutoClaw，指定Coding Plan用户获1.5倍用量额度",
+        "summary": "Z.ai旗下AutoClaw于11月23日公布接入GLM-5.4，可通过GLM Coding Plan使用；V2、V3及Team版在AutoClaw内使用该模型时有1.5倍额度。",
+        "highlights": [
+          "官方把GLM-5.4列为最新旗舰模型。",
+          "额度安排限于文中列明的计划及AutoClaw场景。"
+        ],
+        "why": "编辑推论：模型已进入既有代理工具，营销开发团队可用相同活动小工具任务比较输出及修订成本；额度增加本身不能证明品质或速度提升。",
+        "next_step": "合资格用户以不含客户机密的活动工具任务做对照测试，记录完成率及人工修订。",
+        "detail": "本篇采用同一事件的官方AutoClaw公告，因主模型博客未能取得可读正文，报道范围收窄至已确认的产品接入及方案条件。1.5倍是用量额度，不是运算速度，也不是所有API或其他工具通用的折扣。公告没有在此交代权重下载、模型架构或跨区服务资格，因此不能据此下结论。测试时仍须保留既有程序审查及资料处理要求。"
+      },
+      "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+      "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+    },
+    {
+      "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+      "title_zh_hant": "Muse進入英國，零售與旅遊品牌面對代理代辦的新入口",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“连接器、账户连接、结账、用户批准”。仅英国18岁以上，部分品牌只是网站交互而非账户连接；PayPal及眼镜仍待加入，不推定香港已开放或转化提升。",
+      "decision": "approved_for_ai_assisted_localization",
+      "simplified_copy": {
+        "title": "Muse进入英国，零售与旅游品牌面对代理代办的新入口",
+        "summary": "Meta于11月23日宣布Muse向英国18岁以上用户开放，支持手机、网页及WhatsApp，并与英国零售及旅游品牌合作；重要动作须先获用户确认。",
+        "highlights": [
+          "部分品牌可连接个人账户，其他品牌由Muse操作网站。",
+          "免费使用并有可选订阅；PayPal及AI眼镜接入仍属后续安排。"
+        ],
+        "why": "编辑推论：购物路径可能由人手浏览转为代理读取及代办，影响商品资料、登录与结账交接；服务英国市场的品牌应测试代理能否正确理解库存及重要条款。",
+        "next_step": "选一条英国顾客旅程，分开测试网站操作与账户连接，记录确认提示及错误交接。",
+        "detail": "原文于11月23日刊出，列出的伙伴包括Marks & Spencer、ASOS、Currys及旅游公司。合作名单不代表每间品牌都具备同一种接入深度：部分可取用已连账户，部分只让代理浏览及操作网站。Meta描述的隐私与安全设计仍须归因公司，不能当成本刊验证。公告亦没有交代香港开放安排或商户转化数据，因此本篇只分析英国旅程的新变化。"
+      },
+      "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+      "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+      "title_zh_hant": "Amazon簽約購買Decart優化技術，交易仍待監管批准",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“优化技术、推理、自研芯片、交割条件”。保留拟购买技术及拟招聘团队，不写已完成收购；未获原文支持的交易价格、降本比例及客户收益全部删去。",
+      "decision": "approved_for_ai_assisted_localization",
+      "simplified_copy": {
+        "title": "Amazon签约购买Decart优化技术，交易仍待监管批准",
+        "summary": "Amazon于11月23日宣布签约购买Decart Optimization Stack的专有技术，并计划招聘其创办人及研究工程团队；交易仍待交割条件与监管批准。",
+        "highlights": [
+          "技术定位是链接软件、模型与硬件的性能优化。",
+          "双方自2025年合作；未公布本篇可核实的交易价格。"
+        ],
+        "why": "编辑推论：云端竞争正延伸至芯片与推理优化整合，可能影响未来营销代理的供应商选择；采购应追踪实际上线与账单变化，不能先把预期降本写进预算。",
+        "next_step": "向AI服务商查明采用的推理平台及价格更新机制，待技术整合落地后再比较总成本。",
+        "detail": "Amazon把这项协议放在自研芯片与模型效率策略之中，并提到双方此前已在Trainium合作。这是技术与人才安排，原文仍以未来式描述效益，不能改写成整间Decart已完成被收购，亦不能保证现有AWS客户立即获得更低价格或更快模型。对营销团队而言，现阶段较有用的是更新供应商观察清单，而非因公告即时迁移生产工作负载。"
+      },
+      "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+      "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+    },
+    {
+      "url": "https://sierra.ai/blog/series-f-30b",
+      "title_zh_hant": "Sierra公布17.5億美元融資，按結果收費的AI客服平台擴張",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“17.5亿美元融资、300亿美元估值、按结果计费”。融资额与估值不混用；现有商业模式只作背景，不把融资或公司收入声称当成客户回报证据。",
+      "decision": "approved_for_ai_assisted_localization",
+      "simplified_copy": {
+        "title": "Sierra公布17.5亿美元融资，按结果收费的AI客服平台扩张",
+        "summary": "Sierra于11月23日公布17.5亿美元Series F，估值300亿美元，由Greenoaks及Lightspeed领投；交易律师亦发布融资公告。",
+        "highlights": [
+          "资金用于AI代理平台成长及客户扩展。",
+          "既有模式按已完成结果计费，融资本身不证明客户回报。"
+        ],
+        "why": "编辑推论：大型融资可能加快客服代理的市场竞争，影响企业采购与续约选择；按结果计费尤其需要先定义「解决」及争议处理，避免把代理完成动作当成顾客问题已解决。",
+        "next_step": "比较客服代理报价时，把可计费结果、人工转接及重开个案规则逐项列入合约评估。",
+        "detail": "本篇把11月23日公布的融资当作产业事件，没有把既有产品功能重新包装成新推出。Sierra创办人在公告中说明按问题解决等结果计费，并由团队设定目标与防护规则。这是理解商业模式的背景，不是第三方量度的成效；公司对收入及部署速度的描述亦未用作客户ROI证据。交易律师公告可核对金额、估值及领投方，不能代替使用者对准确率或服务品质的评估。"
+      },
+      "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+      "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+    },
+    {
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "title_zh_hant": "OpenAI醫療模型配置開放API，專用檢索與患者資料要求分開",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“医疗配置、专用检索索引、受保护健康信息”。配置可用不代表可以上传患者资料；保留BAA与工具设置条件、专业判断要求，不写医疗诊断或合规认证。",
+      "decision": "approved_for_ai_assisted_localization",
+      "simplified_copy": {
+        "title": "OpenAI医疗模型配置开放API，专用检索与患者资料要求分开",
+        "summary": "OpenAI于11月24日宣布医疗模型配置可供API组织使用，经Responses API调用，无须另设ChatGPT for Healthcare工作区；使用患者资料仍有独立要求。",
+        "highlights": [
+          "启用web search后可搜索专用医疗索引并产生附引用的答案。",
+          "配置访问不代表获准处理PHI；仍须适用BAA及账户、工具设定。"
+        ],
+        "why": "编辑推论：垂直模型配置降低建立医疗证据研究工具的接入障碍，影响医疗营销团队的资料搜集；应把公开文献研究与患者资料流程分开评估，并逐项复核引用。",
+        "next_step": "先以公开文献测试引用核对流程；任何患者资料接入另行检查协议、账户及工具资格。",
+        "detail": "官方把配置定位为医疗研究与证据整理，并列出Astra及Sol等模型。专用索引只在启用网页搜索时生效，并不表示每次请求都自动搜索。开发者仍须复核答案与引用，配置亦不取代专业医疗判断。对医疗内容团队而言，可评估的是研究工具的接入方式，而非把模型输出直接转成疗效或诊断声称；本篇没有实测医疗准确率或给予临床建议。"
+      },
+      "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+      "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/omneky-launches-the-always-on-omneky-agent-an-autonomous-agent-that-creates-launches-and-continuously-improves-ad-campaigns-302949953.html",
+      "title_zh_hant": "Omneky推出常駐廣告代理，保存品牌歷史並提出投放後更新",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“持续状态、创意刷新、预算、批准”。保留公司宣传稿归因及人控预算，不把always-on改成无人审批自动花钱；内部评测与广告支出不当作客户ROI。",
+      "decision": "approved_for_ai_assisted_localization",
+      "simplified_copy": {
+        "title": "Omneky推出常驻广告代理，保存品牌历史并提出投放后更新",
+        "summary": "Omneky在11月25日公司新闻稿宣布Always-On AI Growth Agent已可用，涵盖brief、创意与投放后监察，为品牌保留持续状态并按表现提出更新。",
+        "highlights": [
+          "产品、素材及活动历史可跨Slack与网页延续。",
+          "表现监察可提出创意更新；预算、素材与批准仍由人员控制。"
+        ],
+        "why": "编辑推论：代理由单次生成延伸至投放后监察，会改变素材轮替与批准责任；媒体团队须先定义哪些变更可建议、哪些必须人工批准，避免常驻流程累积错误。",
+        "next_step": "以一个受限预算活动检查建议、批准及变更记录，对照原有素材轮替流程。",
+        "detail": "这次新增重点是持续的品牌状态及投放后监察，不是把此前Slack连接器重新当成新产品。公司说明使用者先提供brief与品牌素材，代理再处理策略、创意及活动，并保留审阅与批准。新闻稿带有供应商推广性质，内部广告品质评测与平台经手支出不能证明客户增量成效。本篇只报道可核实的工作流程及开放声明，没有声称本刊已代客户启动投放。"
+      },
+      "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+      "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+    },
+    {
+      "url": "https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases",
+      "title_zh_hant": "RCS過載回應改為503，CRM須重查重試、備用短信與防重複",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“重试、指数退避、备用短信、富卡片”。只针对策略检查过载情形，不扩大到所有503；保留messageId与409逻辑，不能把技术改动说成送达率或ROI提升。",
+      "decision": "approved_for_ai_assisted_localization",
+      "simplified_copy": {
+        "title": "RCS过载回应改为503，CRM须重查重试、备用短信与防重复",
+        "summary": "Google的RCS for Business在11月26日更新指定API过载回应，改用503；指引要求先退避重试并保留messageId。同周亦新增富卡片完整显示媒体的设定。",
+        "highlights": [
+          "策略检查过载的503代表请求未接收或排队，先重试再考虑备用渠道。",
+          "409 ALREADY_EXISTS代表先前成功，不再重试或改发短信。"
+        ],
+        "why": "编辑推论：错误语义改变会影响CRM发送器的重试与短信备援，错误分流可能造成重复消息或额外费用；运营与开发应共同检查实作，而非只更新文案。",
+        "next_step": "在测试环境模拟503与409，核对退避、同一messageId及停止备用发送的条件。",
+        "detail": "这是实质MarTech工作流程改变，并不涉及新增AI模型。官方列明受影响的方法包括消息建立、删除、事件、能力查询及文件建立；不可把特定过载状况推广成所有错误都同样处理。11月24日新增的SCALE_TO_FIT则影响素材检查，可避免富卡片默认置中裁切遮掉重要内容。两项更新整合为同一则RCS周报新闻，技术机制本身没有证明送达率或转化提升。"
+      },
+      "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+      "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+    },
+    {
+      "url": "https://www.einpresswire.com/article/959251267/islaintel-launches-otto-an-ai-omni-channel-marketing-agent-for-u-s-small-businesses",
+      "title_zh_hant": "Otto結束公開beta，網站、搜尋、社交與廣告變更先由人批准",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“公开测试、正式发布、网站管理、逐项批准”。保留美国小企业定位及五个月beta背景，不拿客户同比数字证明因果，不推定香港服务或自动发布获授权。",
+      "decision": "approved_for_ai_assisted_localization",
+      "simplified_copy": {
+        "title": "Otto结束公开beta，网站、搜索、社交与广告变更先由人批准",
+        "summary": "IslaIntel于11月27日公司新闻稿宣布Otto正式推出，结束五个月公开beta，由AI网站管理扩至多渠道营销；公司说所有变更须先获人员批准。",
+        "highlights": [
+          "连接网站、分析与搜索工具，并检视Meta及Google Ads表现。",
+          "可通过自家app、电邮、WhatsApp或MCP连接器提出需求。"
+        ],
+        "why": "编辑推论：小企业可把网站修订与广告建议放进同一批准流程，影响代理商服务多客户的交接；应先确认每个账户的权限隔离及谁有最后发布权。",
+        "next_step": "以一个测试客户验证草稿、批准、发布三步记录，确认不同客户账户不会混用。",
+        "detail": "这次可计数的新进展是退出公开测试及扩展渠道范围，不是声称Otto11月27日才首次存在。公司把网站、SEO、自然社交帖文与广告建议整合，并保留人员逐次批准。新闻稿同时引述早期客户成长数字，但没有控制其他因素，本篇不以此推断代理造成销售增量。其美国小企业定位及连接器选项也不能代替团队对实际账户、地区与资料权限的检查。"
+      },
+      "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+      "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+    },
+    {
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-11-27/doc-inkacvhk7908900.shtml",
+      "title_zh_hant": "豆包工作接入剪映，對話剪片後可交回多軌草稿細調",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体保留“剪映、多轨草稿、口播剪辑、剪映Hub”。香港稿也不把剪映替换成CapCut；不声称字幕准确率、商用授权或跨区开放已经验证。",
+      "decision": "approved_for_ai_assisted_localization",
+      "simplified_copy": {
+        "title": "豆包工作接入剪映，对话剪片后可交回多轨草稿细调",
+        "summary": "新浪科技11月27日报道，豆包工作接入剪映官方插件，可按自然语言要求处理视频、加字幕与修改，再开启剪映多轨草稿细调。",
+        "highlights": [
+          "口播片可去除冗余表达，使用者可边看边提出修改。",
+          "剪映Hub可把文稿、脚本或商品图接入AI生成与剪辑。"
+        ],
+        "why": "编辑推论：AI初剪后仍能交回时间轴细修，会改变中国短片制作的交接；制作团队可比较对话修改与手动剪辑所需回合，保留品牌字词及字幕的人手检查。",
+        "next_step": "以一段已授权口播素材测试初剪、对话修改及多轨交接，记录字幕与节奏错误。",
+        "detail": "这项接入的价值在于把自然语言需求与可继续编辑的草稿连起来，并非只输出一条无法修改的成片。报道亦提到剪映Hub的生成能力，但没有提供本刊可核对的准确率、制作成本或商用素材授权数据。剪映与海外CapCut不能直接当成同一服务的开放范围；服务中国市场的团队仍须按实际账户、客户端及素材权利完成交付检查。"
+      },
+      "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+      "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+    },
+    {
+      "url": "https://claude.com/resources/articles/install-as-app",
+      "title_zh_hant": "Claude Artifacts可安裝成桌面app，beta須逐項處理電腦權限",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“桌面应用、权限、系统托盘、完整计算机访问”。保留beta、在线登录及组织限制；安装不代表经Anthropic审查，完整权限可能读改删文件。",
+      "decision": "approved_for_ai_assisted_localization",
+      "simplified_copy": {
+        "title": "Claude Artifacts可安装成桌面app，beta须逐项处理电脑权限",
+        "summary": "Anthropic于11月24日推出Install as app beta，让Artifacts在Mac及Windows以独立窗口开启，可使用Claude与连接器；电脑操作依权限层级控制。",
+        "highlights": [
+          "请求仍计入Claude方案用量，开启app须在线并登录。",
+          "Team默认开启但完整访问关闭；Enterprise须拥有人启用。"
+        ],
+        "why": "编辑推论：活动追踪器可由一次性交付变成持续使用工具，影响维护及文件权限管理；团队应先选只需通知或读取资料的工具，避免未审查app取得不必要的完整访问。",
+        "next_step": "用测试资料把一个既有追踪器安装成app，逐项检查权限、更新及用量，再决定是否开放团队使用。",
+        "detail": "已安装app会随底层Artifact编辑而更新，权限对应当前版本；外部网站嵌入内容仍可能自行改变。官方说明完整电脑访问可执行程序并读改删档，且不会预先审查app。部分组织部署及Claude Docs、Slides、Sheets等Artifact不可安装。这些限制会影响创意工具的交付方式，不能把beta描述成所有内部工具都可直接取代既有软件。"
+      },
+      "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+      "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+    },
+    {
+      "url": "https://runtimewire.com/article/light-anchor-launches-as-an-ai-native-p-g-and-says-it-hit-10m-in-annualized",
+      "title_zh_hant": "Light Anchor披露AI品牌營運機制：創意、投放與庫存共用決策紀錄",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“共享运营记录、创意引擎、电脑操作代理、韩国美妆与健康品牌”。11月23日CT换算11月24日HKT；不写年化销售等于实收、不把AI评审当成人工批准或因果成效，保留报道佣金披露。",
+      "decision": "approved_for_ai_assisted_localization",
+      "simplified_copy": {
+        "title": "Light Anchor披露AI品牌运营机制：创意、投放与库存共用决策记录",
+        "summary": "Light Anchor在11月24日公开推出的报道及创办人原文中，描述以共享运营记录、AI创意引擎与电脑操作代理管理消费品牌；本篇不采用其未经审计的成效数字。",
+        "highlights": [
+          "创办人称先与10个韩国美妆与健康品牌合作测试。",
+          "创意、广告支出及库存决策共用记录；没有API时用电脑操作代理。"
+        ],
+        "why": "编辑推论：AI若跨创意与运营共用决策记录，品牌交接会由单一素材扩至投放及库存协调；代理商可评估资料与批准责任如何分隔，不能只复制创办人的成长故事。",
+        "next_step": "挑一个品牌流程，把创意版本、广告变更与库存状态串成可稽核记录，保留各步批准人。",
+        "detail": "原始创办人材料具体说明工具、程序、记忆与防护规则，以及AI检查创意和操作商务软件的机制，因此具备实质AI关联。这些仍是公司自述，不代表本刊确认全自动运营或成效。年化销售、跨时段广告对比及成长率没有在本篇用作因果证据；实体产品品质、履约及品牌批准仍需另行处理。RuntimeWire亦披露文章链接可能带来佣金，读者应保留此来源背景。"
+      },
+      "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+      "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+    },
+    {
+      "url": "https://docs.fireworks.ai/updates/changelog",
+      "title_zh_hant": "Fireworks分開即時與背景推理：DeepSeek加速檔正式提供，Spot不保可用",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“推理档位、吞吐量、尽力提供、自动回退”。11月24至25日同平台更新整合一篇，GA与preview分开，50%只对指定Spot价格，不承诺实际总成本减半或速度实测。",
+      "decision": "approved_for_ai_assisted_localization",
+      "simplified_copy": {
+        "title": "Fireworks分开即时与背景推理：DeepSeek加速档正式提供，Spot不保可用",
+        "summary": "Fireworks在11月24至25日更新推理档位：DeepSeek Ultra-fast正式提供，Kimi版本仍为preview；GLM5.3新增较便宜的Spot，但没有可用性保证。",
+        "highlights": [
+          "DeepSeek加速档仍有价格溢价，不是另一个更强模型。",
+          "Spot价格为Standard一半，限Tier3+及Enterprise，亦不自动回退。"
+        ],
+        "why": "编辑推论：同一供应商可把背景内容批次与即时客服分流，影响重试、交付时间及成本预算；能容忍等待的任务才适合评估Spot，不能只看每token价格。",
+        "next_step": "把批次与即时任务分开，为Spot设超时及重试政策，再比较完成成本与等待时间。",
+        "detail": "本篇把11月23至29日内的档位调整整合处理，避免按每个模型拆成多条新闻。官方指Spot在繁忙时排于其他流量之后，吞吐量可降至零，亦不会自动切回Standard；较低单价因此不代表每个流程都能节省一半总成本。Ultra-fast的正式提供及preview状态也须按模型分辨。营销团队应以完成任务所需重试、品质检查与延迟作比较，不能把供应商速度目标当成本刊实测。"
+      },
+      "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+      "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+    },
+    {
+      "url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+      "title_zh_hant": "Railtown擬用代理執行紀錄評估模型，開發者存取仍待推出",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“历史执行数据、模型评估、端侧、私有基础设施”。明确预计很快提供，不写已全面上线；Apple能力限合资格及可用环境，不承诺自动降本或离线能力。",
+      "decision": "approved_for_ai_assisted_localization",
+      "simplified_copy": {
+        "title": "Railtown拟用代理执行记录评估模型，开发者访问仍待推出",
+        "summary": "Railtown于11月27日公布按实际代理执行资料比较替代模型的新能力，支持评估较小模型与不同部署环境；公司仍说预计很快向开发者提供。",
+        "highlights": [
+          "比较依据是历史工作负载，并非单一通用排行榜。",
+          "可评估端侧、私有或主权基建；Apple相关能力仍受可用环境限制。"
+        ],
+        "why": "编辑推论：模型选型可由通用分数转向真实代理任务，影响营销内容及研究流程的路由；团队应先保存合规的任务样本及失败标准，才判断较小模型是否值得替换。",
+        "next_step": "先整理一组可合法重播的代理任务及品质门槛，待工具可用时测试替代模型。",
+        "detail": "官方说明评估能力延伸自本机或Conductr云端的代理观察工具，目的是检查不同模型能否满足同一应用的可靠性需求。装置端或私有部署可作为比较选项，不代表任何任务都能搬走，也不代表资料处理已自动符合所在地要求。成本下降属可能结果，必须同时衡量错误、延迟与重试。这篇报道批准的是已公布的技术方向及推出阶段，并没有声称完成产品测试。"
+      },
+      "reviewed_at_hkt": "2026-11-30T07:26:51+08:00",
+      "method": "Same assistant compared the actual generated Simplified copy with the approved Traditional Chinese and English facts, plan limits, numbers and source dates; Mainland terminology glossary applied. No independent human proofreader."
+    }
+  ],
+  "reviewed_at_hkt": "2026-11-30T07:26:51+08:00"
+}
