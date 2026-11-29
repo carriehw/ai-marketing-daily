@@ -1,0 +1,186 @@
+{
+  "edition_date_hkt": "2026-11-30",
+  "state": "APPROVED",
+  "article": {
+    "title": "OpenAI醫療模型配置開放API，專用檢索與患者資料要求分開",
+    "title_en": "OpenAI opens healthcare model configurations in the API with separate PHI requirements",
+    "summary": "OpenAI於11月24日宣布醫療模型配置可供API組織使用，經Responses API調用，無須另設ChatGPT for Healthcare工作區；使用患者資料仍有獨立要求。",
+    "summary_en": "OpenAI’s November 24 release makes healthcare model configurations available through the Responses API without a Healthcare workspace. Protected health information remains subject to separate requirements.",
+    "highlights": [
+      "啟用web search後可搜尋專用醫療索引並產生附引用的答案。",
+      "配置存取不代表獲准處理PHI；仍須適用BAA及帳戶、工具設定。"
+    ],
+    "highlights_en": [
+      "Enabled web search can use a dedicated healthcare index for cited answers.",
+      "Configuration access alone does not authorize PHI; BAA and account/tool requirements apply."
+    ],
+    "why": "編輯推論：垂直模型配置降低建立醫療證據研究工具的接入障礙，影響醫療行銷團隊的資料蒐集；應把公開文獻研究與患者資料流程分開評估，並逐項覆核引用。",
+    "why_en": "Editorial inference: specialized configurations change access to medical-evidence research tools. Healthcare marketers should separate public-literature research from patient-data workflows and verify citations.",
+    "next_step": "先以公開文獻測試引用核對流程；任何患者資料接入另行檢查協議、帳戶及工具資格。",
+    "next_step_en": "Test citation review with public literature first; assess agreements and account/tool eligibility separately before patient-data use.",
+    "detail": "官方把配置定位為醫療研究與證據整理，並列出Astra及Sol等模型。專用索引只在啟用網頁搜尋時生效，並不表示每次請求都自動搜尋。開發者仍須覆核答案與引用，配置亦不取代專業醫療判斷。對醫療內容團隊而言，可評估的是研究工具的接入方式，而非把模型輸出直接轉成療效或診斷聲稱；本篇沒有實測醫療準確率或給予臨床建議。",
+    "detail_en": "The configurations support healthcare research and evidence synthesis, with the dedicated index used when web search is enabled. Answers and citations still need review and do not replace professional medical judgment. This is a platform-access report, not a clinical accuracy test or permission to turn model output into treatment claims.",
+    "section": "AI 大模型 & 市場動態",
+    "region": "國際",
+    "action": "要留意",
+    "action_en": "Watch",
+    "source": "OpenAI",
+    "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+    "time": "11月24日",
+    "source_kind": "official",
+    "editorial_slug": "healthcare-api-config"
+  },
+  "evidence": {
+    "story_id": "2026-11-30-healthcare-api-config",
+    "title_zh": "OpenAI醫療模型配置開放API，專用檢索與患者資料要求分開",
+    "source_story_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+    "published_article_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+    "source_date_display": "11月24日",
+    "event_date": "2026-11-24",
+    "first_published_date": "2026-11-24",
+    "source_documents": [
+      {
+        "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+        "publisher": "OpenAI",
+        "evidence_locator": "Model Release Notes Nov24 L14–18; linked configuration help L15–31 availability, search and PHI limits",
+        "source_publication_date": "2026-11-24",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-11-30T07:12:45+08:00",
+        "access_method": "Original page read, then separately reopened using web retrieval",
+        "limitations": "Platform availability announcement, not clinical guidance or certification. PHI use requires applicable BAA and account/tool conditions; citations require source review. No diagnostic or marketing effectiveness claims."
+      },
+      {
+        "url": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+        "publisher": "OpenAI",
+        "source_class": "A",
+        "source_publication_date": "2026-11-24",
+        "evidence_locator": "Configuration help L15–31: dedicated index, Responses API availability and PHI limits",
+        "limitations": "Undated supporting help content linked by dated release notes; not evidence of legal or clinical approval.",
+        "accessed_at_hkt": "2026-11-30T07:12:45+08:00",
+        "access_state": "accessible"
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "OpenAI於11月24日發布醫療模型配置API可用公告。",
+        "evidence_locator": "Model Release Notes L14–18 dated announcement",
+        "support_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Platform availability announcement, not clinical guidance or certification. PHI use requires applicable BAA and account/tool conditions; citations require source review. No diagnostic or marketing effectiveness claims."
+      },
+      {
+        "claim_zh": "配置可經Responses API使用，無須ChatGPT for Healthcare工作區。",
+        "evidence_locator": "Model Release Notes L18 access route; configuration help L21–24",
+        "support_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Platform availability announcement, not clinical guidance or certification. PHI use requires applicable BAA and account/tool conditions; citations require source review. No diagnostic or marketing effectiveness claims."
+      },
+      {
+        "claim_zh": "須啟用web search才可用專用醫療索引；配置存取本身不授權處理PHI。",
+        "evidence_locator": "Configuration help L17, L24 and L31 search and PHI conditions",
+        "support_url": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Platform availability announcement, not clinical guidance or certification. PHI use requires applicable BAA and account/tool conditions; citations require source review. No diagnostic or marketing effectiveness claims."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "OpenAI於11月24日發布醫療模型配置API可用公告。",
+        "evidence_locator": "Model Release Notes L14–18 dated announcement",
+        "support_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Platform availability announcement, not clinical guidance or certification. PHI use requires applicable BAA and account/tool conditions; citations require source review. No diagnostic or marketing effectiveness claims."
+      },
+      {
+        "claim_zh": "配置可經Responses API使用，無須ChatGPT for Healthcare工作區。",
+        "evidence_locator": "Model Release Notes L18 access route; configuration help L21–24",
+        "support_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Platform availability announcement, not clinical guidance or certification. PHI use requires applicable BAA and account/tool conditions; citations require source review. No diagnostic or marketing effectiveness claims."
+      },
+      {
+        "claim_zh": "須啟用web search才可用專用醫療索引；配置存取本身不授權處理PHI。",
+        "evidence_locator": "Configuration help L17, L24 and L31 search and PHI conditions",
+        "support_url": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Platform availability announcement, not clinical guidance or certification. PHI use requires applicable BAA and account/tool conditions; citations require source review. No diagnostic or marketing effectiveness claims."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-11-30T07:12:45+08:00",
+    "independent_review": {
+      "method": "Same assistant separately reopened the source for a second factual challenge. No independent human reviewer or product trial is claimed.",
+      "second_pass_accessed_at_hkt": "2026-11-30T07:12:45+08:00",
+      "source_reopen_reference": [
+        "turn842331555view1",
+        "turn227952543view4",
+        "turn263107925view0"
+      ],
+      "finding": "Checked separate configuration help page: no Healthcare workspace required, Responses API and enabled web search necessary for index, access alone does not authorize PHI. Retained professional review warning."
+    },
+    "review_notes": "Checked separate configuration help page: no Healthcare workspace required, Responses API and enabled web search necessary for index, access alone does not authorize PHI. Retained professional review warning.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 23,
+      "business_impact": 19,
+      "actionability": 15,
+      "market_relevance": 10,
+      "novelty": 8,
+      "total": 75
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "Specialized AI configurations extend model platforms into medical evidence applications.",
+      "source_locator": "Model Release Notes Nov24 L14–18; linked configuration help L15–31 availability, search and PHI limits",
+      "source_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "event_change": "Healthcare model configurations become available to API organizations without a separate Healthcare workspace.",
+      "affected_workflow": "Healthcare agency research tools that retrieve and summarize cited medical evidence.",
+      "specific_decision": "先以公開文獻測試引用核對流程；任何患者資料接入另行檢查協議、帳戶及工具資格。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "Dedicated index activation and PHI-specific access conditions define this sector's implementation decision.",
+      "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+      "reviewed_at_hkt": "2026-11-30T07:12:45+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Monitor"
+  },
+  "localization_review": {
+    "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+    "title_zh_hant": "OpenAI醫療模型配置開放API，專用檢索與患者資料要求分開",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "source_dates",
+      "risk_qualifiers",
+      "ai_relevance",
+      "substitution_test"
+    ],
+    "simplified_editorial_note": "简体用“医疗配置、专用检索索引、受保护健康信息”。配置可用不代表可以上传患者资料；保留BAA与工具设置条件、专业判断要求，不写医疗诊断或合规认证。",
+    "decision": "approved_for_ai_assisted_localization"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "Specialized AI configurations extend model platforms into medical evidence applications.",
+    "source_locator": "Model Release Notes Nov24 L14–18; linked configuration help L15–31 availability, search and PHI limits",
+    "source_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+    "event_change": "Healthcare model configurations become available to API organizations without a separate Healthcare workspace.",
+    "affected_workflow": "Healthcare agency research tools that retrieve and summarize cited medical evidence.",
+    "specific_decision": "先以公開文獻測試引用核對流程；任何患者資料接入另行檢查協議、帳戶及工具資格。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "Dedicated index activation and PHI-specific access conditions define this sector's implementation decision.",
+    "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+    "reviewed_at_hkt": "2026-11-30T07:12:45+08:00"
+  }
+}
