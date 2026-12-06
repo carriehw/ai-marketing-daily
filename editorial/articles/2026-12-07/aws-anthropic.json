@@ -175,19 +175,19 @@
       "summary": "AWS于12月2日宣布通过AI Factories提供本地Claude，并推出Claude Managed Agents for Amazon Bedrock preview。",
       "highlights": [
         "AI Factories由AWS部署及运行，并非下载Claude权重。",
-        "Bedrock管理记忆与工作阶段，工具及程序留在客户AWS账户。"
+        "Bedrock管理记忆与会话，工具及程序留在客户AWS账户。"
       ],
-      "why": "编辑推论：模型与代理执行环境增加部署选项，会影响敏感客户资料的处理及代理维护；团队须先分清本地基础设施与preview服务。",
-      "next_step": "为一项敏感资料流程画出记忆、工具及权限位置，再确认preview接入条件。",
-      "detail": "这次合作包含两个不同层次：AI Factories把AWS管理的运算带进客户数据中心；Managed Agents则把Anthropic代理框架作为AWS服务提供。公告中的潜在客户仍有探索性描述，不能当成全面部署证据。资料位置及访问控制按公司说明归因，正式采用仍需按实际架构、账户权限及合约验收，本文没有作安全认证。"
+      "why": "编辑推论：模型与代理执行环境增加部署选项，会影响敏感客户数据的处理及代理维护；团队须先分清本地基础设施与preview服务。",
+      "next_step": "为一项敏感数据流程画出记忆、工具及权限位置，再确认preview接入条件。",
+      "detail": "这次合作包含两个不同层次：AI Factories把AWS管理的运算带进客户数据中心；Managed Agents则把Anthropic代理框架作为AWS服务提供。公告中的潜在客户仍有探索性描述，不能当成全面部署证据。数据位置及访问控制按公司说明归因，正式采用仍需按实际架构、账户权限及合同验收，本文没有作安全认证。"
     },
     "decision": "approved_for_ai_assisted_localization",
-    "reviewed_at_hkt": "2026-12-07T07:08:23+08:00",
+    "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
     "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
   },
   "wording_review": {
-    "reviewed_at_hkt": "2026-12-07T07:08:23+08:00",
+    "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
     "decision": "PASS",
-    "finding": "Compared factual parity, absolute dates, supplier attribution, scope limits and story-specific inference/decision across all three texts."
+    "finding": "Compared factual parity, absolute dates, supplier attribution, scope limits and story-specific inference/decision across all three texts. Final Mainland terminology and supplier scope parity checked; EY control-chain wording clarified to most/all agents."
   }
 }
