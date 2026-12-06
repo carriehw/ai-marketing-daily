@@ -5,7 +5,7 @@
   "coverage_end": "2026-12-06",
   "created_at_hkt": "2026-12-07T07:02:48+08:00",
   "candidate_count": 45,
-  "approved_count": 13,
+  "approved_count": 14,
   "held_count": 0,
   "items": [
     {
@@ -175,8 +175,8 @@
       "title": "Mistral output marking",
       "discovery_url": "https://docs.mistral.ai/resources/ai-act-output-marking/",
       "section": "創意生產工具",
-      "state": "DISCOVERED",
-      "disposition": "verification_queue",
+      "state": "APPROVED",
+      "disposition": "selected",
       "provisional_score": {
         "direct_marketing_relevance": 26,
         "business_impact": 22,
@@ -185,8 +185,8 @@
         "novelty": 9,
         "total": 88
       },
-      "article_packet_path": null,
-      "next_action": "Read original; verify first publication within coverage week and deduplicate against archive before review."
+      "article_packet_path": "editorial/articles/2026-12-07/mistral-marking.json",
+      "next_action": "Reuse complete approved packet; assemble weekly edition after at least 15 approvals."
     },
     {
       "slug": "bedrock-gateway",
@@ -819,5 +819,5 @@
       "next_action": "Review supplier case mechanism and distinguish brand quotations from measured commercial results."
     }
   ],
-  "updated_at_hkt": "2026-12-07T07:13:33+08:00"
+  "updated_at_hkt": "2026-12-07T07:13:37+08:00"
 }
