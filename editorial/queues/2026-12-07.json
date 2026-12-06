@@ -832,7 +832,11 @@
   ],
   "updated_at_hkt": "2026-12-07T07:16:08+08:00",
   "publication": {
-    "state": "READY_FOR_CI",
-    "next_action": "Submit approved December 7 packet; wait for actual workflow and live byte/count validation. No newsletter sending or social publishing."
+    "state": "CI_IN_PROGRESS",
+    "source_commit": "45f4c924e955ffe329190e97b090eac6ea702359",
+    "workflow_run_id": 47715419068,
+    "workflow_run_url": "https://github.com/carriehw/ai-marketing-daily/actions/runs/47715419068",
+    "updated_at_hkt": "2026-12-07T07:18:59+08:00",
+    "next_action": "Track exact run; inspect any failed step, fix only concrete errors without weakening gates. Success requires actual public asset bytes and article counts plus release receipt; no email or social sends."
   }
 }
