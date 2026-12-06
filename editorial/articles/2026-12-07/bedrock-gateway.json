@@ -1,0 +1,193 @@
+{
+  "edition_date_hkt": "2026-12-07",
+  "state": "APPROVED",
+  "article": {
+    "title": "Bedrock預算閘道與智能路由進入受限preview，可先試算流量",
+    "title_en": "Bedrock budget gateway and smart routing enter gated preview with test runs",
+    "summary": "AWS於12月1日公布Bedrock Gateway與smart routing受限preview，可設使用者預算，並先試算實際請求的模型分配。",
+    "summary_en": "AWS announced gated previews of Bedrock Gateway and smart routing on December 1, adding user budgets and test runs of model choices on actual requests.",
+    "highlights": [
+      "預算可按用戶、群組或IAM角色設定，達限額前置阻擋。",
+      "路由在模型家族內選擇；preview涵蓋Anthropic與OpenAI。"
+    ],
+    "highlights_en": [
+      "Budgets can apply to users, groups or IAM roles, blocking requests at the limit.",
+      "Routing selects within model families; preview support covers Anthropic and OpenAI."
+    ],
+    "why": "編輯推論：代理多步循環令支出難預估，前置預算與試算路由會改變成本控制；團隊可先衡量自身任務品質，再決定是否改模型分配。",
+    "why_en": "Editorial inference: variable multi-step agents make spending unpredictable. Budget enforcement and routing test runs change cost control; measure task quality before changing model allocation.",
+    "next_step": "取得preview資格後，以活動摘要與複雜分析分流試算，核對品質及預算阻擋。",
+    "next_step_en": "After gaining preview access, test routing for campaign summaries and complex analysis, checking quality and budget enforcement.",
+    "detail": "Gateway把身份及預算連到模型請求，smart routing則依任務複雜度選擇家族內模型。客戶可先看路由原本會如何選擇，再更換程式中的router ID；這提供評估方式，並非即時保證降低成本。公告的早期節省數字與個別工作負載有關，團隊仍要檢查品牌用語、資料完整性及高風險任務是否被錯配。",
+    "detail_en": "Gateway connects identities and budgets to requests; smart routing selects within a model family based on task needs. Customers can inspect a test run before replacing a model ID with a router ID. Early savings are workload-specific. Check brand wording, completeness and misrouting of sensitive tasks before relying on cost reductions.",
+    "section": "即學技巧 & 玩法",
+    "region": "國際",
+    "action": "要留意",
+    "action_en": "Watch",
+    "source": "AWS",
+    "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+    "time": "12月1日",
+    "source_kind": "official",
+    "editorial_slug": "bedrock-gateway"
+  },
+  "evidence": {
+    "story_id": "2026-12-07-bedrock-gateway",
+    "title_zh": "Bedrock預算閘道與智能路由進入受限preview，可先試算流量",
+    "source_story_url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+    "published_article_url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+    "source_date_display": "12月1日",
+    "event_date": "2026-12-01",
+    "first_published_date": "2026-12-01",
+    "source_documents": [
+      {
+        "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+        "publisher": "AWS",
+        "evidence_locator": "AWS original L10 date; L22 gated preview/budgets; L42–45 router ID/test run/model-family scope",
+        "source_publication_date": "2026-12-01",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-07T07:13:45+08:00",
+        "access_method": "Original source read and separately reopened with web retrieval",
+        "limitations": "Both products in gated preview; access not generally available. Early vendor/customer cost figures are workload-specific and excluded as guaranteed savings."
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "Gateway與smart routing均為gated preview。",
+        "evidence_locator": "AWS L22 product availability",
+        "support_url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Both products in gated preview; access not generally available. Early vendor/customer cost figures are workload-specific and excluded as guaranteed savings."
+      },
+      {
+        "claim_zh": "可按用戶、群組或IAM角色設美元預算，達限額可阻止請求。",
+        "evidence_locator": "AWS L22 budget enforcement",
+        "support_url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Both products in gated preview; access not generally available. Early vendor/customer cost figures are workload-specific and excluded as guaranteed savings."
+      },
+      {
+        "claim_zh": "smart routing可先在真實流量試算，preview支援Anthropic與OpenAI模型。",
+        "evidence_locator": "AWS L43–45 dry run and model scope",
+        "support_url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Both products in gated preview; access not generally available. Early vendor/customer cost figures are workload-specific and excluded as guaranteed savings."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "Gateway與smart routing均為gated preview。",
+        "evidence_locator": "AWS L22 product availability",
+        "support_url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Both products in gated preview; access not generally available. Early vendor/customer cost figures are workload-specific and excluded as guaranteed savings."
+      },
+      {
+        "claim_zh": "可按用戶、群組或IAM角色設美元預算，達限額可阻止請求。",
+        "evidence_locator": "AWS L22 budget enforcement",
+        "support_url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Both products in gated preview; access not generally available. Early vendor/customer cost figures are workload-specific and excluded as guaranteed savings."
+      },
+      {
+        "claim_zh": "smart routing可先在真實流量試算，preview支援Anthropic與OpenAI模型。",
+        "evidence_locator": "AWS L43–45 dry run and model scope",
+        "support_url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Both products in gated preview; access not generally available. Early vendor/customer cost figures are workload-specific and excluded as guaranteed savings."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-07T07:13:45+08:00",
+    "independent_review": {
+      "method": "Same assistant separately reopened original sources for a factual challenge. No independent human reviewer or product trial is claimed.",
+      "second_pass_accessed_at_hkt": "2026-12-07T07:13:45+08:00",
+      "source_reopen_reference": [
+        "turn351936557view0",
+        "turn159203708view3"
+      ],
+      "finding": "Reopened preview status and dry-run workflow. Smart routing is within a family and preview covers Anthropic/OpenAI; no claim of arbitrary cross-provider best-model routing or 50% guaranteed savings."
+    },
+    "review_notes": "Reopened preview status and dry-run workflow. Smart routing is within a family and preview covers Anthropic/OpenAI; no claim of arbitrary cross-provider best-model routing or 50% guaranteed savings.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 26,
+      "business_impact": 22,
+      "actionability": 17,
+      "market_relevance": 13,
+      "novelty": 8,
+      "total": 86
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "Agent inference spending controls and model selection routing.",
+      "source_locator": "AWS original L10 date; L22 gated preview/budgets; L42–45 router ID/test run/model-family scope",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+      "event_change": "Bedrock Gateway and smart routing enter gated preview.",
+      "affected_workflow": "Campaign-agent inference budgets and quality/cost evaluation.",
+      "specific_decision": "取得preview資格後，以活動摘要與複雜分析分流試算，核對品質及預算阻擋。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "Dollar budgets before model requests and shadow routing on existing traffic define an actionable evaluation.",
+      "inference_label": "why and next_step are editorial implications; not measured outcomes.",
+      "reviewed_at_hkt": "2026-12-07T07:13:45+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Monitor"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "Agent inference spending controls and model selection routing.",
+    "source_locator": "AWS original L10 date; L22 gated preview/budgets; L42–45 router ID/test run/model-family scope",
+    "source_url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+    "event_change": "Bedrock Gateway and smart routing enter gated preview.",
+    "affected_workflow": "Campaign-agent inference budgets and quality/cost evaluation.",
+    "specific_decision": "取得preview資格後，以活動摘要與複雜分析分流試算，核對品質及預算阻擋。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "Dollar budgets before model requests and shadow routing on existing traffic define an actionable evaluation.",
+    "inference_label": "why and next_step are editorial implications; not measured outcomes.",
+    "reviewed_at_hkt": "2026-12-07T07:13:45+08:00"
+  },
+  "localization_review": {
+    "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+    "title_zh_hant": "Bedrock預算閘道與智能路由進入受限preview，可先試算流量",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "source_dates",
+      "risk_qualifiers",
+      "ai_relevance",
+      "substitution_test"
+    ],
+    "simplified_editorial_note": "简体用“受限预览、美元预算、路由、试运行”。保留同模型家族范围及Anthropic/OpenAI预览限制，不将早期成本数字写成普遍节省保证。",
+    "simplified_copy": {
+      "title": "Bedrock预算闸道与智能路由进入受限preview，可先试算流量",
+      "summary": "AWS于12月1日公布Bedrock Gateway与smart routing受限preview，可设用户预算，并先试算实际请求的模型分配。",
+      "highlights": [
+        "预算可按用户、群组或IAM角色设置，达限额前置阻挡。",
+        "路由在模型家族内选择；preview涵盖Anthropic与OpenAI。"
+      ],
+      "why": "编辑推论：代理多步循环令支出难预估，前置预算与试算路由会改变成本控制；团队可先衡量自身任务品质，再决定是否改模型分配。",
+      "next_step": "取得preview资格后，以活动摘要与复杂分析分流试算，核对品质及预算阻挡。",
+      "detail": "Gateway把身份及预算连到模型请求，smart routing则依任务复杂度选择家族内模型。客户可先看路由原本会如何选择，再更换程序中的router ID；这提供评估方式，并非实时保证降低成本。公告的早期节省数字与个别工作负载有关，团队仍要检查品牌用语、数据完整性及高风险任务是否被错配。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "reviewed_at_hkt": "2026-12-07T07:14:09+08:00",
+    "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-12-07T07:14:09+08:00",
+    "decision": "PASS",
+    "finding": "Compared factual parity, absolute dates, supplier attribution, scope limits and story-specific inference/decision across all three texts."
+  }
+}
