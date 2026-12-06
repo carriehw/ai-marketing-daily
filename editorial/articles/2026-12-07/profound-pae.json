@@ -1,0 +1,194 @@
+{
+  "edition_date_hkt": "2026-12-07",
+  "state": "APPROVED",
+  "article": {
+    "title": "Profound新增AI購物代理路徑分析，需另驗證識別表現",
+    "title_en": "Profound adds AI shopping-agent journey analytics with validation limits",
+    "summary": "Profound於12月3日推出Personal Agent Experience，辨識AI購物代理並追蹤逐頁瀏覽路徑，協助改善產品資訊。",
+    "summary_en": "Profound launched Personal Agent Experience on December 3 to identify AI shopping agents, track page-by-page journeys and suggest product-information improvements.",
+    "highlights": [
+      "透過現有網站pixel及偵測模型分辨代理與人類訪客。",
+      "Aim可建議改善代理瀏覽過的產品及相容性資訊。"
+    ],
+    "highlights_en": [
+      "An existing website pixel and detection model separate agent and human visits.",
+      "Aim can suggest improvements to product and compatibility information on visited pages."
+    ],
+    "why": "編輯推論：代理路徑變成可量度項目，會改變網站漏斗報告及商品資訊優先次序；團隊應先核對識別品質，再分開報告代理活動。",
+    "why_en": "Editorial inference: agent journeys change funnel reporting and product-content priorities. Validate identification quality before reporting agent activity separately.",
+    "next_step": "以已知代理訪問及伺服器記錄對照偵測結果，保留人類漏斗作基準。",
+    "next_step_en": "Compare detections with known agent visits and server logs while retaining a human-traffic funnel baseline.",
+    "detail": "這項工具著重代理如何讀取網站，不只是品牌在答案引擎中的出現次數。供應商公布的高偵測率來自自家網站測試，不能直接當成每個零售網站的準確率。識別到代理亦不表示該訪問造成成交；採用時要把偵測、頁面路徑與訂單歸因分開，並檢查缺漏及誤判，才決定要修改哪些產品資料。",
+    "detail_en": "The tool examines agents browsing sites rather than only brand mentions in answer engines. Vendor accuracy results come from its own website and do not establish accuracy for every retailer. Detection is not purchase attribution. Separate identification, journeys and orders, checking missed visits and false positives before changing product content.",
+    "section": "廣告平台 & 行銷科技",
+    "region": "國際",
+    "action": "可即用",
+    "action_en": "Ready to Use",
+    "source": "Profound / GlobeNewswire",
+    "url": "https://www.globenewswire.com/news-release/2026/12/03/3414806/0/en/profound-unveils-personal-agent-experience-to-track-ai-shoppers-as-business-to-agent-commerce-takes-off.html",
+    "time": "12月3日",
+    "source_kind": "official",
+    "editorial_slug": "profound-pae"
+  },
+  "evidence": {
+    "story_id": "2026-12-07-profound-pae",
+    "title_zh": "Profound新增AI購物代理路徑分析，需另驗證識別表現",
+    "source_story_url": "https://www.globenewswire.com/news-release/2026/12/03/3414806/0/en/profound-unveils-personal-agent-experience-to-track-ai-shoppers-as-business-to-agent-commerce-takes-off.html",
+    "published_article_url": "https://www.globenewswire.com/news-release/2026/12/03/3414806/0/en/profound-unveils-personal-agent-experience-to-track-ai-shoppers-as-business-to-agent-commerce-takes-off.html",
+    "source_date_display": "12月3日",
+    "event_date": "2026-12-03",
+    "first_published_date": "2026-12-03",
+    "source_documents": [
+      {
+        "url": "https://www.globenewswire.com/news-release/2026/12/03/3414806/0/en/profound-unveils-personal-agent-experience-to-track-ai-shoppers-as-business-to-agent-commerce-takes-off.html",
+        "publisher": "Profound / GlobeNewswire",
+        "evidence_locator": "Issuer original L55 date; L75–78 identification/journeys/pixel; L80 own-site test; L93 access",
+        "source_publication_date": "2026-12-03",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-07T07:10:12+08:00",
+        "access_method": "Original source read and separately reopened with web retrieval",
+        "limitations": "Vendor announcement. Detection performance was tested on its own site, not independently validated across brands; omit universal accuracy, commerce-volume and causal conversion assertions."
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "PAE辨識Muse、Instinct及Grok Bot等AI購物代理。",
+        "evidence_locator": "Issuer L58 and L75 agent identification",
+        "support_url": "https://www.globenewswire.com/news-release/2026/12/03/3414806/0/en/profound-unveils-personal-agent-experience-to-track-ai-shoppers-as-business-to-agent-commerce-takes-off.html",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement. Detection performance was tested on its own site, not independently validated across brands; omit universal accuracy, commerce-volume and causal conversion assertions."
+      },
+      {
+        "claim_zh": "追蹤代理逐頁路徑，Aim提出頁面資訊改善建議。",
+        "evidence_locator": "Issuer L76–77 journeys and suggestions",
+        "support_url": "https://www.globenewswire.com/news-release/2026/12/03/3414806/0/en/profound-unveils-personal-agent-experience-to-track-ai-shoppers-as-business-to-agent-commerce-takes-off.html",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement. Detection performance was tested on its own site, not independently validated across brands; omit universal accuracy, commerce-volume and causal conversion assertions."
+      },
+      {
+        "claim_zh": "使用現有網站pixel及按瀏覽模式訓練的偵測模型。",
+        "evidence_locator": "Issuer L78 detection mechanism",
+        "support_url": "https://www.globenewswire.com/news-release/2026/12/03/3414806/0/en/profound-unveils-personal-agent-experience-to-track-ai-shoppers-as-business-to-agent-commerce-takes-off.html",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement. Detection performance was tested on its own site, not independently validated across brands; omit universal accuracy, commerce-volume and causal conversion assertions."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "PAE辨識Muse、Instinct及Grok Bot等AI購物代理。",
+        "evidence_locator": "Issuer L58 and L75 agent identification",
+        "support_url": "https://www.globenewswire.com/news-release/2026/12/03/3414806/0/en/profound-unveils-personal-agent-experience-to-track-ai-shoppers-as-business-to-agent-commerce-takes-off.html",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement. Detection performance was tested on its own site, not independently validated across brands; omit universal accuracy, commerce-volume and causal conversion assertions."
+      },
+      {
+        "claim_zh": "追蹤代理逐頁路徑，Aim提出頁面資訊改善建議。",
+        "evidence_locator": "Issuer L76–77 journeys and suggestions",
+        "support_url": "https://www.globenewswire.com/news-release/2026/12/03/3414806/0/en/profound-unveils-personal-agent-experience-to-track-ai-shoppers-as-business-to-agent-commerce-takes-off.html",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement. Detection performance was tested on its own site, not independently validated across brands; omit universal accuracy, commerce-volume and causal conversion assertions."
+      },
+      {
+        "claim_zh": "使用現有網站pixel及按瀏覽模式訓練的偵測模型。",
+        "evidence_locator": "Issuer L78 detection mechanism",
+        "support_url": "https://www.globenewswire.com/news-release/2026/12/03/3414806/0/en/profound-unveils-personal-agent-experience-to-track-ai-shoppers-as-business-to-agent-commerce-takes-off.html",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement. Detection performance was tested on its own site, not independently validated across brands; omit universal accuracy, commerce-volume and causal conversion assertions."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-07T07:10:12+08:00",
+    "independent_review": {
+      "method": "Same assistant separately reopened original sources for a factual challenge. No independent human reviewer or product trial is claimed.",
+      "second_pass_accessed_at_hkt": "2026-12-07T07:10:12+08:00",
+      "source_reopen_reference": [
+        "turn179795745view2",
+        "turn768260085view1",
+        "turn443335383view1"
+      ],
+      "finding": "Reopened issuer-distributed copy and canonical original. Retain existing pixel/detection-model mechanism; own-site accuracy does not establish all-brand performance. No new pricing asserted."
+    },
+    "review_notes": "Reopened issuer-distributed copy and canonical original. Retain existing pixel/detection-model mechanism; own-site accuracy does not establish all-brand performance. No new pricing asserted.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 27,
+      "business_impact": 23,
+      "actionability": 18,
+      "market_relevance": 14,
+      "novelty": 9,
+      "total": 91
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "Identifies personal AI shopping-agent visits and paths.",
+      "source_locator": "Issuer original L55 date; L75–78 identification/journeys/pixel; L80 own-site test; L93 access",
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414806/0/en/profound-unveils-personal-agent-experience-to-track-ai-shoppers-as-business-to-agent-commerce-takes-off.html",
+      "event_change": "Personal Agent Experience adds agent detection and page-by-page analysis.",
+      "affected_workflow": "Separating human versus agent website analytics and product-content improvements.",
+      "specific_decision": "以已知代理訪問及伺服器記錄對照偵測結果，保留人類漏斗作基準。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "Agent-path detection using the existing pixel must be reconciled with server logs and known bot visits.",
+      "inference_label": "why and next_step are editorial implications; not measured outcomes.",
+      "reviewed_at_hkt": "2026-12-07T07:10:12+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Test"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "Identifies personal AI shopping-agent visits and paths.",
+    "source_locator": "Issuer original L55 date; L75–78 identification/journeys/pixel; L80 own-site test; L93 access",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414806/0/en/profound-unveils-personal-agent-experience-to-track-ai-shoppers-as-business-to-agent-commerce-takes-off.html",
+    "event_change": "Personal Agent Experience adds agent detection and page-by-page analysis.",
+    "affected_workflow": "Separating human versus agent website analytics and product-content improvements.",
+    "specific_decision": "以已知代理訪問及伺服器記錄對照偵測結果，保留人類漏斗作基準。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "Agent-path detection using the existing pixel must be reconciled with server logs and known bot visits.",
+    "inference_label": "why and next_step are editorial implications; not measured outcomes.",
+    "reviewed_at_hkt": "2026-12-07T07:10:12+08:00"
+  },
+  "localization_review": {
+    "url": "https://www.globenewswire.com/news-release/2026/12/03/3414806/0/en/profound-unveils-personal-agent-experience-to-track-ai-shoppers-as-business-to-agent-commerce-takes-off.html",
+    "title_zh_hant": "Profound新增AI購物代理路徑分析，需另驗證識別表現",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "source_dates",
+      "risk_qualifiers",
+      "ai_relevance",
+      "substitution_test"
+    ],
+    "simplified_editorial_note": "简体用“智能体访问、像素、检测模型、页面路径”。不把自家网站检测率扩写为所有品牌的准确度，区分访客识别与成交归因，保留供应商来源。",
+    "simplified_copy": {
+      "title": "Profound新增AI购物代理路径分析，需另验证识别表现",
+      "summary": "Profound于12月3日推出Personal Agent Experience，辨识AI购物代理并追踪逐页浏览路径，协助改善产品资讯。",
+      "highlights": [
+        "通过现有网站pixel及侦测模型分辨代理与人类访客。",
+        "Aim可建议改善代理浏览过的产品及兼容性资讯。"
+      ],
+      "why": "编辑推论：代理路径变成可量度项目，会改变网站漏斗报告及商品资讯优先次序；团队应先核对识别品质，再分开报告代理活动。",
+      "next_step": "以已知代理访问及服务器记录对照侦测结果，保留人类漏斗作基准。",
+      "detail": "这项工具著重代理如何读取网站，不只是品牌在答案引擎中的出现次数。供应商公布的高侦测率来自自家网站测试，不能直接当成每个零售网站的准确率。识别到代理亦不表示该访问造成成交；采用时要把侦测、页面路径与订单归因分开，并检查缺漏及误判，才决定要修改哪些产品资料。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "reviewed_at_hkt": "2026-12-07T07:10:32+08:00",
+    "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-12-07T07:10:32+08:00",
+    "decision": "PASS",
+    "finding": "Compared factual parity, absolute dates, supplier attribution, scope limits and story-specific inference/decision across all three texts."
+  }
+}
