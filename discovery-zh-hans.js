@@ -143,12 +143,12 @@
       clearList();
       more.hidden = true;
       empty.hidden = false;
-      setStatus(tr('历史搜索资料暂时未能载入，今日新闻仍可正常查看。',
+      setStatus(tr('历史搜索数据暂时未能加载，今日新闻仍可正常查看。',
                    'Archive search is temporarily unavailable; today’s news still works.'));
       return;
     }
     if (!historical) {
-      setStatus(tr('正在载入历史新闻目录…', 'Loading archive search index…'));
+      setStatus(tr('正在加载历史新闻目录…', 'Loading archive search index…'));
       return;
     }
     const results = archiveRows();
@@ -163,7 +163,7 @@
   function ensureHistory() {
     if (historical || archiveError) return renderHistory();
     if (!request) {
-      setStatus(tr('正在载入历史新闻目录…', 'Loading archive search index…'));
+      setStatus(tr('正在加载历史新闻目录…', 'Loading archive search index…'));
       const searchPath = document.documentElement.lang === 'zh-Hans'
         ? 'archive/search-index-zh-hans.json' : 'archive/search-index.json';
       request = fetch(new URL(searchPath, siteBase), {credentials:'omit'})
@@ -225,7 +225,7 @@
       (isEn ? 'Why marketers care: ' : '对营销团队的影响：') + why,
       next ? (isEn ? 'Recommended next step: ' : '建议下一步：') + next : '',
       '',
-      (isEn ? 'Source: ' : '资料来源：') + source + ' | ' + item.time,
+      (isEn ? 'Source: ' : '数据来源：') + source + ' | ' + item.time,
       item.url,
       '',
       (isEn ? 'Read this brief: ' : '阅读本站整理：') + url,

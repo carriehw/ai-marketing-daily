@@ -1,0 +1,579 @@
+{
+  "edition_date": "2026-12-07",
+  "scope": "AI-assisted Simplified Chinese editorial localization review, not independent human proofreading or product testing",
+  "method": "Per-story Chinese/English fact and caveat parity reviewed; existing OpenCC and marketing glossary build produces Simplified Chinese, with per-story lexical and risk review notes. No independent human proofreader.",
+  "quality_policy": {
+    "mandatory_languages": [
+      "en",
+      "zh-Hant",
+      "zh-Hans"
+    ],
+    "no_added_factual_claims": true,
+    "keep_original_links_and_dates": true,
+    "do_not_erase_uncertainty": true,
+    "do_not_silently_translate_urls_or_identifiers": true,
+    "legacy_archives": "Original historic snapshots, not retrospectively re-factchecked",
+    "human_editorial_review": "No human approval claimed"
+  },
+  "items": [
+    {
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "title_zh_hant": "Dots擴至全球付費方案，持續任務仍受權限與用量約束",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“持续任务、连接应用、用量额度”。全球开放不扩写到Wallet，保留美国Plus/Pro与购买复核；临时增加用量不译成无限额度。",
+      "simplified_copy": {
+        "title": "Dots扩至全球付费方案，持续任务仍受权限与用量约束",
+        "summary": "OpenAI于12月2日把Dots扩至全球Plus、Pro及Business方案，Enterprise默认启用，让用户委派持续工作。",
+        "highlights": [
+          "可连接用户选择的电子邮件、日历与文件来源。",
+          "Wallet限美国Plus／Pro；Work及Codex任务仍计原有用量。"
+        ],
+        "why": "编辑推论：持续代理扩大可用人群，会改变潜在客户研究及活动跟进的责任分配；团队应先划定可读数据、批准动作及用量预算。",
+        "next_step": "用一项只读潜在客户监测任务试行，设置来源、完成条件与人工复核点。",
+        "detail": "全球开放是方案层面的变化，不表示每项购买或通讯功能在所有地区同步提供。公司要求购买前让用户检查，Wallet另有美国及方案限制；背景任务亦可在介面查看及删除。团队不宜把暂时增加用量理解成无限配额，也不能把公告列出的任务例子当成客户成效。本文没有试用或代用户启用功能。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+      "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+    },
+    {
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "title_zh_hant": "Amazon推出Ergo開放權重模型，標準服務與Turbo須分開評估",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体统一“开放权重、输入、输出、部署”。保留自定义许可与使用政策，不将开放权重改写为Apache开源；Turbo有限预览与标准价格分开。",
+      "simplified_copy": {
+        "title": "Amazon推出Ergo开放权重模型，标准服务与Turbo须分开评估",
+        "summary": "Amazon于12月1日推出Ergo，Bedrock标准价格为每百万输入token 1美元、输出3美元；Turbo模式仍属有限preview。",
+        "highlights": [
+          "权重采用Amazon专用授权，商业用途须遵守使用政策。",
+          "Turbo价格尚未公布，不能套用标准模式报价。"
+        ],
+        "why": "编辑推论：新增托管及自建选项，会改变长文件与代理工作流程的模型采购；团队应先比较授权、推理成本及部署责任。",
+        "next_step": "用同一组活动文件比较标准Bedrock与自建成本，另列Turbo为待评估项。",
+        "detail": "开放权重提供部署选择，并不代表免除运行与安全管理。Amazon说明自建或微调的客户须自行评估及保护部署；专用授权亦附使用政策。采购时要把标准token报价、基础设施支出及有限preview分开，不能直接把展示速度换算成团队交付时间或投资回报。文中功能与限制按公司公告归因，未作产品实测。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+      "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "title_zh_hant": "Gemini 4 Live更新即時語音，聲音複製保留Tier 3限制",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“实时、语音、预设声音、同意验证”。保留Tier 3限制及各产品分阶段推出，不把70多种语言写成每个市场或每种口音均已验证。",
+      "simplified_copy": {
+        "title": "Gemini 4 Live更新实时语音，声音复制保留Tier 3限制",
+        "summary": "Google于12月2日宣布Gemini 4 Live及Live Translate，后者涵盖70多种语言；开发者声音库增至2000多款。",
+        "highlights": [
+          "Gemini app已可用；API、Translate及Meet按产品逐步推出。",
+          "自定义声音复制限Tier 3项目，须作口头同意验证。"
+        ],
+        "why": "编辑推论：语音及翻译模型更新会改变跨语言客服原型与品牌声音审批；团队应按实际开放产品和声音授权选试点。",
+        "next_step": "先用默认声音测两个目标语言，另确认声音复制资格、同意及审批记录。",
+        "detail": "公告把不同产品的开放时间分开：Gemini app已有Live，开发者入口及翻译产品逐步推出，企业产品仍有后续安排。声音数目增加并不证明每个本地口音都达商用标准，也不代表可任意复制他人声音。营销团队需要另验证品牌名称、数字及转人工情境；本文按Google公告报道，未实测延迟或翻译准确度。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+      "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+    },
+    {
+      "url": "https://www.minimax.io/blog/m4",
+      "title_zh_hant": "MiniMax M4公布百萬token上下文與API價格",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“原生多模态、上下文、缓存输入”。美元价格按每百万token保留；不把技术报告视为权重下载，不把独立Cyber版本写成已向公众开放。",
+      "simplified_copy": {
+        "title": "MiniMax M4公布百万token上下文与API价格",
+        "summary": "MiniMax于12月4日公布M4，采用原生多模态及100万token上下文，提供API、M Plan与MiniMax Code入口。",
+        "highlights": [
+          "API每百万token：输入0.80美元、输出3.10美元、缓存输入0.05美元。",
+          "公众通用版削弱部分网安能力，专门Cyber版本另有安排。"
+        ],
+        "why": "编辑推论：新上下文与报价组合影响大型素材及程序化创意的模型比较；团队可按实际输入输出比例重算成本，再决定是否试点。",
+        "next_step": "选一份长活动简报与一个创意程序任务，记录token用量、错误及修订成本。",
+        "detail": "公司把M4定位于程序、电脑操作及创作等任务，相关展示属供应商材料，并非营销团队的交付保证。评估应先使用已确认的托管入口及公开报价，不把技术报告链接推演成权重已可自由下载。公众版与专门安全研究版本亦须分开，不能将内部网安展示写成一般用户可用功能；本文未作产品实测。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+      "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "title_zh_hant": "Qwen4開放多模態權重，提供自建與託管兩條路線",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体保留完整模型名，使用“权重、配置文件、托管、推理”。不要把35B模型名当全部参数量；保留多模态输入与文字输出的边界。",
+      "simplified_copy": {
+        "title": "Qwen4开放多模态权重，提供自建与托管两条路线",
+        "summary": "12月4日发布的Qwen4-35B-A3B提供Apache-2.0权重，支持文字、图片与视频输入、文字输出及100万token上下文。",
+        "highlights": [
+          "模型库提供Transformers格式权重与配置文件。",
+          "官方模型卡另列Qwen Cloud托管API。"
+        ],
+        "why": "编辑推论：同一模型可自建或托管，会影响客户素材的处理位置与维护成本；代理商可先测长文件及视频理解，再选部署方式。",
+        "next_step": "以一组有答案的图片、视频及长简报比较两种部署，另查执行环境与授权。",
+        "detail": "开放权重与托管API是不同交付方式，不应把模型可下载推演成任何电脑都能顺畅运行。模型卡列出多种推理框架，实际性能仍受版本、内存及设置影响。本文保留完整模型名称，避免把名称中的35B误写成全部参数总量；亦不以供应商评测替代团队对繁简中文、商品细节及视频内容的验收。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+      "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+      "title_zh_hant": "AWS與Anthropic擴大合作，Claude本地部署與代理preview分兩路",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“本地数据中心、托管代理、会话历史、权限”。本地部署不译成可下载权重，保留preview，探索客户不可改写成正式实施或安全认证。",
+      "simplified_copy": {
+        "title": "AWS与Anthropic扩大合作，Claude本地部署与代理preview分两路",
+        "summary": "AWS于12月2日宣布通过AI Factories提供本地Claude，并推出Claude Managed Agents for Amazon Bedrock preview。",
+        "highlights": [
+          "AI Factories由AWS部署及运行，并非下载Claude权重。",
+          "Bedrock管理记忆与会话，工具及程序留在客户AWS账户。"
+        ],
+        "why": "编辑推论：模型与代理执行环境增加部署选项，会影响敏感客户数据的处理及代理维护；团队须先分清本地基础设施与preview服务。",
+        "next_step": "为一项敏感数据流程画出记忆、工具及权限位置，再确认preview接入条件。",
+        "detail": "这次合作包含两个不同层次：AI Factories把AWS管理的运算带进客户数据中心；Managed Agents则把Anthropic代理框架作为AWS服务提供。公告中的潜在客户仍有探索性描述，不能当成全面部署证据。数据位置及访问控制按公司说明归因，正式采用仍需按实际架构、账户权限及合同验收，本文没有作安全认证。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+      "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+      "title_zh_hant": "AWS與OpenAI擴大企業交付合作，加入共同工程服務",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“联合工程交付、客户环境、漏洞修复”。保留12月1日首发日期；6月已有Bedrock访问是历史背景，不写成此次首次接入云端或成效保证。",
+      "simplified_copy": {
+        "title": "AWS与OpenAI扩大企业交付合作，加入共同工程服务",
+        "summary": "AWS于12月1日公布扩大OpenAI合作，新增共同工程交付，并通过AI Factories提供客户数据中心内的模型访问。",
+        "highlights": [
+          "双方工程师在客户环境协作，交付后系统留在客户AWS账户。",
+          "Continuum与Daybreak连接漏洞检查及修复工作流程。"
+        ],
+        "why": "编辑推论：合作由模型访问延伸至落地工程，会影响大型客户AI项目的供应商分工；采购应比较交付范围、维护责任与数据位置。",
+        "next_step": "在下一份AI项目招标中分列模型费、共同工程交付及后续运维责任。",
+        "detail": "OpenAI模型早于2026年6月已首次进入Bedrock，此次新意是共同交付、信息安全流程整合及本地数据中心选项。这与另一则Anthropic代理框架preview属不同能力，不能把共同基础设施重复计作两次模型发布。公司对安全与商业成果的描述仍需客户按实际配置验证，公告本身不证明项目已达回报或合规目标。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+      "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+    },
+    {
+      "url": "https://www.businesswire.com/news/home/20261203107466/en/Emergent-and-Google-Bring-AI-Run-Ad-Campaigns-to-the-Businesses-Built-on-Emergent",
+      "title_zh_hant": "Emergent把Google Ads代理接入建站流程，首發只限新廣告主",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“广告主、账户、投放、转化”。保留Emergent独立域名网站、新Google Ads账户及首发地区限制，不暗示香港已开放；确认步骤不省略。",
+      "simplified_copy": {
+        "title": "Emergent把Google Ads代理接入建站流程，首发只限新广告主",
+        "summary": "Emergent于12月3日与Google推出Ads Agent，可由已上线网站建立广告计划与素材，动作前向所有者确认。",
+        "highlights": [
+          "须为Emergent独立域名网站，且未曾使用Google Ads。",
+          "首发印度、北美、英国及欧洲；现有Ads账户及手机app不支持。"
+        ],
+        "why": "编辑推论：建站后直接接投放代理，会改变小型企业首次开户及素材准备的服务需求；代理商应先判断客户资格，再设审批及衡量方式。",
+        "next_step": "只对符合首发资格的网站试建活动，先核对转换事件、预算与所有者批准。",
+        "detail": "代理可为Search、YouTube、Gmail、Maps及Discover准备文案、图片与视频，并以预约、查询或登记等目标跟进。这些是公告描述的工作流程，不是已证明的增长结果。现有Google Ads客户不能直接套用首发方案，香港亦未被单独列入开放地区；跨地区团队应先确认账户与账单资格，再决定试点范围。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+      "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+    },
+    {
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3415166/0/en/meltwater-launches-ai-vetting-and-reporting-agents-for-influencer-marketing.html",
+      "title_zh_hant": "Meltwater加入創作者審核與報告代理，保留人工決定",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“创作者审核、支持帖文、报告生成”。保留营销人员最终决定及生成前批准，ROI报告方向不译成已证明ROI提升；适用范围限Influencer Marketing方案。",
+      "simplified_copy": {
+        "title": "Meltwater加入创作者审核与报告代理，保留人工决定",
+        "summary": "Meltwater于12月3日推出AI Vetting及Reporting Agents，已提供给所有Influencer Marketing方案，支持创作者审核与活动报告。",
+        "highlights": [
+          "用户定义准则，审核结果附支持贴文与理由。",
+          "报告方向、受众及指标由用户选择，批准后才生成。"
+        ],
+        "why": "编辑推论：准则与证据可带进审核流程，会改变创作者入选及客户报告交接；团队应把品牌禁忌写成可检查准则，保留最后决定。",
+        "next_step": "用已知合适及不合适创作者测审核准则，抽查支持贴文并复核报告指标。",
+        "detail": "审核涵盖品牌契合、竞争品牌活动、产品使用及声誉等自定义要求，供营销人员作最后判断。报告代理可以建议ROI或顶尖创作者等叙事方向，这只是报告内容选择，并不证明活动提升回报。团队仍须检查数据期间、遗漏贴文及声誉判断的语境，避免把生成的理由直接当成事实或自动拒绝名单。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+      "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+    },
+    {
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3414806/0/en/profound-unveils-personal-agent-experience-to-track-ai-shoppers-as-business-to-agent-commerce-takes-off.html",
+      "title_zh_hant": "Profound新增AI購物代理路徑分析，需另驗證識別表現",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“智能体访问、像素、检测模型、页面路径”。不把自家网站检测率扩写为所有品牌的准确度，区分访客识别与成交归因，保留供应商来源。",
+      "simplified_copy": {
+        "title": "Profound新增AI购物代理路径分析，需另验证识别表现",
+        "summary": "Profound于12月3日推出Personal Agent Experience，辨识AI购物代理并追踪逐页浏览路径，协助改善产品信息。",
+        "highlights": [
+          "通过现有网站pixel及检测模型分辨代理与人类访客。",
+          "Aim可建议改善代理浏览过的产品及兼容性信息。"
+        ],
+        "why": "编辑推论：代理路径变成可衡量项目，会改变网站漏斗报告及商品信息优先次序；团队应先核对识别品质，再分开报告代理活动。",
+        "next_step": "以已知代理访问及服务器记录对照检测结果，保留人类漏斗作基准。",
+        "detail": "这项工具著重代理如何读取网站，不只是品牌在答案引擎中的出现次数。供应商公布的高检测率来自自家网站测试，不能直接当成每个零售网站的准确率。识别到代理亦不表示该访问造成成交；采用时要把检测、页面路径与订单归因分开，并检查缺漏及误判，才决定要修改哪些产品数据。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+      "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+    },
+    {
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3414657/0/en/firsthand-unveils-adaptive-sites-to-extend-the-value-of-customer-acquisition-beyond-the-click.html",
+      "title_zh_hant": "Firsthand把AI適應式體驗帶進品牌網站",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“落地页、已批准内容库、域名、访客意图”。删除缺少对照细节的倍数成效，不把匿名部署写成具体品牌成功案例；保留可独立使用的条件。",
+      "simplified_copy": {
+        "title": "Firsthand把AI适应式体验带进品牌网站",
+        "summary": "Firsthand于12月3日推出Adaptive Sites，以访客意图及互动重组品牌已批准内容，在品牌域名上调整网站体验。",
+        "highlights": [
+          "配合既有网站及MarTech，公告指无须整站重建。",
+          "可独立使用；Adaptive Ads属互补选项。"
+        ],
+        "why": "编辑推论：落地页由默认版本转为意图驱动组装，会改变内容审批及测试单位；团队应先限定可用内容与意图信号，再设对照组。",
+        "next_step": "选一个有明确搜索意图的活动，建立批准内容库与固定落地页对照测试。",
+        "detail": "新机制把进站信号带到点击后体验，并随互动继续调整；品牌仍控制内容主题、语气及范围。这提供一种落地页设计方式，并未证明所有活动都能增加转换。公告提及的匿名成效缺少足够对照细节，本文不引用倍数；评估应同时记录内容错配、加载体验及转换，避免只看互动增加。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+      "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+    },
+    {
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "title_zh_hant": "Salesforce插件beta把行銷與報價流程接入ChatGPT",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“插件、记录更新、报价审批”。保留beta及方案/工作区设置限制，写入仍须审批；不把未来Slack Voice列为已开放，也不承诺广告成效。",
+      "simplified_copy": {
+        "title": "Salesforce插件beta把营销与报价流程接入ChatGPT",
+        "summary": "OpenAI于12月2日公布加强版Salesforce插件beta，加入Marketing Cloud与Revenue Cloud工作流程，可在ChatGPT准备活动及报价。",
+        "highlights": [
+          "销售可准备简报与跟进；营销可准备活动供复核。",
+          "写入受管理员、Salesforce权限及用户批准约束。"
+        ],
+        "why": "编辑推论：CRM数据与对话代理连接，会改变活动准备及报价交接；团队应以受限账户测试审批链，而非直接开放写入正式数据。",
+        "next_step": "以测试账户走一次活动草案及报价审批，核对可读字段、写入与审计。",
+        "detail": "这则合作的新内容是Salesforce工作流程与权限连接，与Dots全球方案扩张分开处理。插件仍属beta，实际可用性取决于方案与工作区设置；Salesforce会套用连接账户的业务规则及必要审批。团队须确认画面批准后改动了哪些记录，不能把准备活动写成自动发布，也不能把数据接入当成已改善转换成效的证据。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+      "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+    },
+    {
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "title_zh_hant": "FLUX 3.1加入遮罩編輯，兩種模式按1 MP分開報價",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“蒙版、局部编辑、输入图像”。保留1 MP计价与fast/quality差别，不把三秒或像素级描述写成实测保证；参考图与商标仍需人工核对。",
+      "simplified_copy": {
+        "title": "FLUX 3.1加入蒙版编辑，两种模式按1 MP分开报价",
+        "summary": "Black Forest Labs于12月3日推出FLUX 3.1 Image，在Image Studio及API提供生成与编辑，加入蒙版指定修改区域。",
+        "highlights": [
+          "1 MP每图fast为0.015美元、quality为0.030美元。",
+          "两种模式均包含输入图片费用，不能直接套用至所有分辨率。"
+        ],
+        "why": "编辑推论：局部编辑与模式分价会改变素材变体的制作成本；创意团队应先测蒙版外品牌细节是否保持，再选大量制作模式。",
+        "next_step": "用同一张产品图测改色及文字局部修改，逐项比较fast与quality的合格率。",
+        "detail": "蒙版流程让用户指出可修改范围，再以文字描述修改。对已批准的商品图片，实际验收仍要逐一检查标志、标签及周边构图，而非只看生成速度。公司展示与排名属供应商材料，本文不把极速或精准描述当成团队实测；报价亦须跟所选分辨率、模式及最终API条款一并核对。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+      "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+    },
+    {
+      "url": "https://docs.mistral.ai/resources/ai-act-output-marking/",
+      "title_zh_hant": "Mistral提供輸出標記，API預設關閉與偵測限制須分清",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“水印、元数据、内容凭证”。区分机器标记与可见AI披露，保留API默认关闭及短文本检测限制；12月2日是功能可用日期，不伪称网页另有发布日期。",
+      "simplified_copy": {
+        "title": "Mistral提供输出标记，API默认关闭与检测限制须分清",
+        "summary": "Mistral文件列明Serverless输出标记自12月2日起提供，可用机器可读凭证与水印标示AI参与。",
+        "highlights": [
+          "Vibe合资格输出常开；Studio与API须选择启用。",
+          "约200 token以下文字难可靠检测，无标记不代表人工创作。"
+        ],
+        "why": "编辑推论：生成内容可带机器标记，会改变素材导出与来源查验；团队应检查实际产品设置及格式转换后标记，而非依赖检测结果作唯一判断。",
+        "next_step": "把一份文字PDF与音频走完整导出流程，核对标记、格式转换影响及可见披露。",
+        "detail": "C2PA凭证与水印是不同层次：前者附于支持格式文件，后者在内容中嵌入可检测信号。标记不会自动增加可见AI标签，亦不能单凭功能存在判断已符合所有法规。编辑、翻译及格式转换可能削弱或移除部分标记，检测亦有误判；短广告文案尤其不宜把单次检测当作确定来源的证明。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+      "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+    },
+    {
+      "url": "https://bfl.ai/blog/textur1-graswald",
+      "title_zh_hant": "TEXTUR 1服裝案例：把標誌與布料保真變成AI圖片驗收項",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“面料纹理、模特图、定制、修图”。保留供应商客户案例来源；品牌引语不升级为独立效果验证，未来反馈学习不写成现有功能，不引用销售或退货因果。",
+      "simplified_copy": {
+        "title": "TEXTUR 1服装案例：把标志与布料保真变成AI图片验收项",
+        "summary": "BFL于12月2日公布Graswald AI的TEXTUR 1案例，说明以定制FLUX 3 Image制作模特服装图，保留标志、图案与布料细节。",
+        "highlights": [
+          "案例引述Lyle & Scott对产品完整性与视觉一致性的使用体验。",
+          "把批准、拒绝与修图反馈模型的学习循环仍在开发。"
+        ],
+        "why": "编辑推论：定制把商品细节带进生成流程，会改变电商图片的验收方式；品牌应以真实衣物的标志、纹理及缝线作合格门槛。",
+        "next_step": "选三款细节不同的衣物，让商品及创意团队逐项核对AI图与原商品。",
+        "detail": "这是模型供应商发布的客户案例，具体AI机制是针对服装保真作模型定制，而不是一般品牌合作。品牌引语提供定性使用描述，不能视为独立成效评估或销售提升证据。TEXTUR 1通过Graswald提供；后续反馈学习仍在开发。即使生成图看起来一致，品牌亦要逐件确认商品没有被改写，才可用于产品页。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+      "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+    },
+    {
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+      "title_zh_hant": "Salesforce估算AI影響775億美元Cyber Week銷售，不能視作增量",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体保留“影响销售额”而非“创造增量收入”。3524亿及775亿美元单位一致；11月24日至30日为统计期、12月3日为发布日，观察性差异不译成因果。",
+      "simplified_copy": {
+        "title": "Salesforce估算AI影响775亿美元Cyber Week销售，不能视作增量",
+        "summary": "Salesforce于12月3日发表11月24日至30日分析，估算全球网售3524亿美元，其中775亿美元受AI及代理影响。",
+        "highlights": [
+          "统计期与新闻发布日分开，并非只分析12月活动。",
+          "方法结合第一方、第三方数据与市场假设，不能直接推算AI增量回报。"
+        ],
+        "why": "编辑推论：AI影响被列入零售报告，会改变预算简报及归因口径；团队应把受影响销售与增量测试结果分开呈现。",
+        "next_step": "在节日报告新增AI接触定义及统计期间，增量ROI另用对照测试验证。",
+        "detail": "Salesforce按逾15亿全球购物者活动作汇总分析，并以多来源数据及假设外推市场数字。这反映一种观察及估算方法，不代表AI造成所有相关成交。不同零售商是否使用代理，亦可能伴随其他差异；团队不应把相关性比较直接变成加投承诺，应先核对自身AI接触、代理访问与订单的定义及重复计算风险。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+      "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth-302957185.html",
+      "title_zh_hant": "EY代理調查：99%曾遇問題或險情，控制鏈自報比例僅6%",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“险情、撤销权限、恢复、未加权”。99%包含被阻止事件，不改写为失败率；6%是研究定义不是认证，保留已用代理机构样本及自报相关性限制。",
+      "simplified_copy": {
+        "title": "EY代理调查：99%曾遇问题或险情，控制链自报比例仅6%",
+        "summary": "EY于12月3日公布1754名高层调查：已用AI代理的受访机构中，99%报告问题或险情，6%自报具监测、检测与复原控制链。",
+        "highlights": [
+          "99%包含生效前已阻止的错误，调查未衡量严重程度。控制链涵盖大部分或全部代理。",
+          "结果自报且未加权，控制与节省成本的关系不能视为因果。"
+        ],
+        "why": "编辑推论：代理权限扩大而复原控制未同步，会影响客服与营销代理的运营责任；团队应先测试停用及撤权，而非只写人工监督政策。",
+        "next_step": "挑一个对客代理，演练停止动作、撤销权限、还原数据及指定事故负责人。",
+        "detail": "调查由EY与Oxford Economics合作，于7月至8月进行，对象为已使用代理且达收入或预算门槛的机构，不能代表所有企业。控制链是研究定义，并非审计或有效性认证。营销团队可借此检查代理的停止及复原能力，不能把调查中的自报节省差异当成购买治理产品便会取得相同回报的保证。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+      "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+      "title_zh_hant": "Bedrock預算閘道與智能路由進入受限preview，可先試算流量",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“受限预览、美元预算、路由、试运行”。保留同模型家族范围及Anthropic/OpenAI预览限制，不将早期成本数字写成普遍节省保证。",
+      "simplified_copy": {
+        "title": "Bedrock预算闸道与智能路由进入受限preview，可先试算流量",
+        "summary": "AWS于12月1日公布Bedrock Gateway与smart routing受限preview，可设用户预算，并先试算实际请求的模型分配。",
+        "highlights": [
+          "预算可按用户、群组或IAM角色设置，达限额前置阻挡。",
+          "路由在模型家族内选择；preview涵盖Anthropic与OpenAI。"
+        ],
+        "why": "编辑推论：代理多步循环令支出难预估，前置预算与试算路由会改变成本控制；团队可先衡量自身任务品质，再决定是否改模型分配。",
+        "next_step": "取得preview资格后，以活动摘要与复杂分析分流试算，核对品质及预算阻挡。",
+        "detail": "Gateway把身份及预算连到模型请求，smart routing则依任务复杂度选择家族内模型。客户可先看路由原本会如何选择，再更换程序中的router ID；这提供评估方式，并非实时保证降低成本。公告的早期节省数字与个别工作负载有关，团队仍要检查品牌用语、数据完整性及高风险任务是否被错配。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+      "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+    }
+  ],
+  "reviewed_at_hkt": "2026-12-07T07:16:39+08:00"
+}
