@@ -1,0 +1,195 @@
+{
+  "edition_date_hkt": "2026-12-07",
+  "state": "APPROVED",
+  "article": {
+    "title": "Mistral提供輸出標記，API預設關閉與偵測限制須分清",
+    "title_en": "Mistral adds output marking with opt-in APIs and detection limits",
+    "summary": "Mistral文件列明Serverless輸出標記自12月2日起提供，可用機器可讀憑證與浮水印標示AI參與。",
+    "summary_en": "Mistral’s documentation dates Serverless output-marking availability to December 2, using machine-readable credentials and watermarks to indicate AI involvement.",
+    "highlights": [
+      "Vibe合資格輸出常開；Studio與API須選擇啟用。",
+      "約200 token以下文字難可靠偵測，無標記不代表人手創作。"
+    ],
+    "highlights_en": [
+      "Eligible Vibe outputs are marked by default; Studio and API marking is opt-in.",
+      "Text below roughly 200 tokens is hard to detect reliably; no mark does not prove human authorship."
+    ],
+    "why": "編輯推論：生成內容可帶機器標記，會改變素材匯出與來源查驗；團隊應檢查實際產品設定及轉檔後標記，而非依賴偵測結果作唯一判斷。",
+    "why_en": "Editorial inference: machine-readable marking changes export and provenance checks. Verify product settings and marks after conversion rather than relying on detection alone.",
+    "next_step": "把一份文字PDF與音訊走完整匯出流程，核對標記、轉檔影響及可見披露。",
+    "next_step_en": "Run a text PDF and audio file through the export workflow, checking marks, conversion effects and visible disclosures.",
+    "detail": "C2PA憑證與浮水印是不同層次：前者附於支援格式檔案，後者在內容中嵌入可偵測訊號。標記不會自動增加可見AI標籤，亦不能單憑功能存在判斷已符合所有法規。編輯、翻譯及轉檔可能削弱或移除部分標記，偵測亦有誤判；短廣告文案尤其不宜把單次偵測當作確定來源的證明。",
+    "detail_en": "C2PA credentials attach metadata to supported files; watermarks embed signals in content. Neither automatically supplies a visible AI label or proves legal compliance. Editing, translation and conversion can weaken or remove marks, and detection can produce errors. Short ad copy especially needs more than one detection result to establish provenance.",
+    "section": "創意生產工具",
+    "region": "國際",
+    "action": "影響生意",
+    "action_en": "Business Impact",
+    "source": "Mistral AI",
+    "url": "https://docs.mistral.ai/resources/ai-act-output-marking/",
+    "time": "12月2日",
+    "source_kind": "official",
+    "editorial_slug": "mistral-marking"
+  },
+  "evidence": {
+    "story_id": "2026-12-07-mistral-marking",
+    "title_zh": "Mistral提供輸出標記，API預設關閉與偵測限制須分清",
+    "source_story_url": "https://docs.mistral.ai/resources/ai-act-output-marking/",
+    "published_article_url": "https://docs.mistral.ai/resources/ai-act-output-marking/",
+    "source_date_display": "12月2日",
+    "event_date": "2026-12-02",
+    "first_published_date": "2026-12-02",
+    "source_documents": [
+      {
+        "url": "https://docs.mistral.ai/resources/ai-act-output-marking/",
+        "publisher": "Mistral AI",
+        "evidence_locator": "Official docs L70/L157 dated Serverless availability; L80–88 product defaults/layers; L149–155 detection limits",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-07T07:12:01+08:00",
+        "access_method": "Original source read and separately reopened with web retrieval",
+        "limitations": "Official documentation states feature availability from December 2, not a separate page publication timestamp. Machine-readable marking is not a visible disclosure label or legal-compliance certification; detection can err.",
+        "date_basis": "Undated reference page explicitly states feature available from December 2, 2026; event date used, no separate page-publication timestamp claimed."
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "Serverless輸出標記由2026年12月2日起提供。",
+        "evidence_locator": "Docs L70 and L157 dated availability",
+        "support_url": "https://docs.mistral.ai/resources/ai-act-output-marking/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Official documentation states feature availability from December 2, not a separate page publication timestamp. Machine-readable marking is not a visible disclosure label or legal-compliance certification; detection can err."
+      },
+      {
+        "claim_zh": "標記可含C2PA簽署中繼資料及文字／音訊浮水印。",
+        "evidence_locator": "Docs L84–89 two layers",
+        "support_url": "https://docs.mistral.ai/resources/ai-act-output-marking/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Official documentation states feature availability from December 2, not a separate page publication timestamp. Machine-readable marking is not a visible disclosure label or legal-compliance certification; detection can err."
+      },
+      {
+        "claim_zh": "API／Studio預設關閉，Vibe合資格輸出常開；短文字偵測不可靠。",
+        "evidence_locator": "Docs L118–120 defaults; L149–150 detection limits",
+        "support_url": "https://docs.mistral.ai/resources/ai-act-output-marking/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Official documentation states feature availability from December 2, not a separate page publication timestamp. Machine-readable marking is not a visible disclosure label or legal-compliance certification; detection can err."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "Serverless輸出標記由2026年12月2日起提供。",
+        "evidence_locator": "Docs L70 and L157 dated availability",
+        "support_url": "https://docs.mistral.ai/resources/ai-act-output-marking/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Official documentation states feature availability from December 2, not a separate page publication timestamp. Machine-readable marking is not a visible disclosure label or legal-compliance certification; detection can err."
+      },
+      {
+        "claim_zh": "標記可含C2PA簽署中繼資料及文字／音訊浮水印。",
+        "evidence_locator": "Docs L84–89 two layers",
+        "support_url": "https://docs.mistral.ai/resources/ai-act-output-marking/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Official documentation states feature availability from December 2, not a separate page publication timestamp. Machine-readable marking is not a visible disclosure label or legal-compliance certification; detection can err."
+      },
+      {
+        "claim_zh": "API／Studio預設關閉，Vibe合資格輸出常開；短文字偵測不可靠。",
+        "evidence_locator": "Docs L118–120 defaults; L149–150 detection limits",
+        "support_url": "https://docs.mistral.ai/resources/ai-act-output-marking/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Official documentation states feature availability from December 2, not a separate page publication timestamp. Machine-readable marking is not a visible disclosure label or legal-compliance certification; detection can err."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-07T07:12:01+08:00",
+    "independent_review": {
+      "method": "Same assistant separately reopened original sources for a factual challenge. No independent human reviewer or product trial is claimed.",
+      "second_pass_accessed_at_hkt": "2026-12-07T07:12:01+08:00",
+      "source_reopen_reference": [
+        "turn608301822view1",
+        "turn620372855view3",
+        "turn645057340view0"
+      ],
+      "finding": "Reopened defaults, exclusions and statistical limitations. Vibe eligible outputs always marked, API/Studio opt-in. Short text detection is unreliable; no-mark does not prove human authorship. Date is explicit feature availability."
+    },
+    "review_notes": "Reopened defaults, exclusions and statistical limitations. Vibe eligible outputs always marked, API/Studio opt-in. Short text detection is unreliable; no-mark does not prove human authorship. Date is explicit feature availability.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 26,
+      "business_impact": 22,
+      "actionability": 18,
+      "market_relevance": 13,
+      "novelty": 9,
+      "total": 88
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "AI-generated content provenance marking and detection changes asset workflows.",
+      "source_locator": "Official docs L70/L157 dated Serverless availability; L80–88 product defaults/layers; L149–155 detection limits",
+      "source_url": "https://docs.mistral.ai/resources/ai-act-output-marking/",
+      "event_change": "Serverless output marking available from December 2.",
+      "affected_workflow": "Exporting, labeling and verifying generated campaign text/audio/files.",
+      "specific_decision": "把一份文字PDF與音訊走完整匯出流程，核對標記、轉檔影響及可見披露。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "Product-specific defaults and loss through format changes define a concrete provenance test.",
+      "inference_label": "why and next_step are editorial implications; not measured outcomes.",
+      "reviewed_at_hkt": "2026-12-07T07:12:01+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Test",
+    "first_published_date_basis": "Official dated feature availability statement, not page metadata"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "AI-generated content provenance marking and detection changes asset workflows.",
+    "source_locator": "Official docs L70/L157 dated Serverless availability; L80–88 product defaults/layers; L149–155 detection limits",
+    "source_url": "https://docs.mistral.ai/resources/ai-act-output-marking/",
+    "event_change": "Serverless output marking available from December 2.",
+    "affected_workflow": "Exporting, labeling and verifying generated campaign text/audio/files.",
+    "specific_decision": "把一份文字PDF與音訊走完整匯出流程，核對標記、轉檔影響及可見披露。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "Product-specific defaults and loss through format changes define a concrete provenance test.",
+    "inference_label": "why and next_step are editorial implications; not measured outcomes.",
+    "reviewed_at_hkt": "2026-12-07T07:12:01+08:00"
+  },
+  "localization_review": {
+    "url": "https://docs.mistral.ai/resources/ai-act-output-marking/",
+    "title_zh_hant": "Mistral提供輸出標記，API預設關閉與偵測限制須分清",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "source_dates",
+      "risk_qualifiers",
+      "ai_relevance",
+      "substitution_test"
+    ],
+    "simplified_editorial_note": "简体用“水印、元数据、内容凭证”。区分机器标记与可见AI披露，保留API默认关闭及短文本检测限制；12月2日是功能可用日期，不伪称网页另有发布日期。",
+    "simplified_copy": {
+      "title": "Mistral提供输出标记，API默认关闭与检测限制须分清",
+      "summary": "Mistral文件列明Serverless输出标记自12月2日起提供，可用机器可读凭证与水印标示AI参与。",
+      "highlights": [
+        "Vibe合资格输出常开；Studio与API须选择启用。",
+        "约200 token以下文字难可靠检测，无标记不代表人工创作。"
+      ],
+      "why": "编辑推论：生成内容可带机器标记，会改变素材导出与来源查验；团队应检查实际产品设置及格式转换后标记，而非依赖检测结果作唯一判断。",
+      "next_step": "把一份文字PDF与音频走完整导出流程，核对标记、格式转换影响及可见披露。",
+      "detail": "C2PA凭证与水印是不同层次：前者附于支持格式文件，后者在内容中嵌入可检测信号。标记不会自动增加可见AI标签，亦不能单凭功能存在判断已符合所有法规。编辑、翻译及格式转换可能削弱或移除部分标记，检测亦有误判；短广告文案尤其不宜把单次检测当作确定来源的证明。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+    "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-12-07T07:16:08+08:00",
+    "decision": "PASS",
+    "finding": "Compared factual parity, absolute dates, supplier attribution, scope limits and story-specific inference/decision across all three texts. Final Mainland terminology and supplier scope parity checked; EY control-chain wording clarified to most/all agents."
+  }
+}
