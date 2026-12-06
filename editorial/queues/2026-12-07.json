@@ -832,11 +832,22 @@
   ],
   "updated_at_hkt": "2026-12-07T07:16:08+08:00",
   "publication": {
-    "state": "CI_IN_PROGRESS",
+    "state": "PUBLISHED & VERIFIED",
     "source_commit": "45f4c924e955ffe329190e97b090eac6ea702359",
     "workflow_run_id": 47715419068,
     "workflow_run_url": "https://github.com/carriehw/ai-marketing-daily/actions/runs/47715419068",
-    "updated_at_hkt": "2026-12-07T07:18:59+08:00",
-    "next_action": "Track exact run; inspect any failed step, fix only concrete errors without weakening gates. Success requires actual public asset bytes and article counts plus release receipt; no email or social sends."
+    "release_receipt_path": "editorial/releases/2026-12-07.json",
+    "verified_at_hkt": "2026-12-07T07:19:45+08:00",
+    "final_checked_at_hkt": "2026-12-07T07:21:05+08:00",
+    "language_article_counts": {
+      "en": 18,
+      "zh-hant": 18,
+      "zh-hans": 18
+    },
+    "newsletter_full_story_count": 18,
+    "public_assets_rechecked": 25,
+    "data_sha256": "ba5505cefe76c7aedc741961bc90b7f85fd7035e53ff38c734cb96527f78ce7e",
+    "evidence_sha256": "186efb2c79fe05b8695dc13993b399ca4b3fdd26a1d8c1c0a2f1340aa2d4d966",
+    "next_action": "Edition complete. Next invocation must verify current Monday receipt before opening any new funnel; remaining reserves are not approved or automatically carried forward."
   }
 }
