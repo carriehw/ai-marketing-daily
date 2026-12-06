@@ -1,0 +1,204 @@
+{
+  "edition_date_hkt": "2026-12-07",
+  "state": "APPROVED",
+  "article": {
+    "title": "Qwen4開放多模態權重，提供自建與託管兩條路線",
+    "title_en": "Qwen4 releases multimodal weights with self-hosted and managed routes",
+    "summary": "12月4日發布的Qwen4-35B-A3B提供Apache-2.0權重，支援文字、圖片與影片輸入、文字輸出及100萬token上下文。",
+    "summary_en": "Released on December 4, Qwen4-35B-A3B offers Apache-2.0 weights, text/image/video input, text output and a million-token context.",
+    "highlights": [
+      "模型庫提供Transformers格式權重與設定檔。",
+      "官方模型卡另列Qwen Cloud託管API。"
+    ],
+    "highlights_en": [
+      "The repository supplies Transformers-format weights and configurations.",
+      "The official model card also lists a managed Qwen Cloud API."
+    ],
+    "why": "編輯推論：同一模型可自建或託管，會影響客戶素材的處理位置與維護成本；代理商可先測長文件及影片理解，再選部署方式。",
+    "why_en": "Editorial inference: self-hosted and managed access change where client assets are processed and who maintains inference. Test document and video understanding before selecting a deployment.",
+    "next_step": "以一組有答案的圖片、影片及長簡報比較兩種部署，另查執行環境與授權。",
+    "next_step_en": "Compare both routes on images, video and a long brief with known answers; check runtime and licence requirements.",
+    "detail": "開放權重與託管API是不同交付方式，不應把模型可下載推演成任何電腦都能順暢運行。模型卡列出多種推理框架，實際效能仍受版本、記憶體及設定影響。本文保留完整模型名稱，避免把名稱中的35B誤寫成全部參數總量；亦不以供應商評測替代團隊對繁簡中文、商品細節及影片內容的驗收。",
+    "detail_en": "Downloadable weights do not imply that every computer can run the model well. Runtime versions, memory and settings matter. Keep the complete model name rather than interpreting 35B as its full parameter total. Supplier benchmarks cannot replace checks of Chinese copy, product details and video interpretation.",
+    "section": "AI 大模型 & 市場動態",
+    "region": "中國",
+    "action": "可即用",
+    "action_en": "Ready to Use",
+    "source": "Qwen / Hugging Face",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "time": "12月4日",
+    "source_kind": "official",
+    "editorial_slug": "qwen4"
+  },
+  "evidence": {
+    "story_id": "2026-12-07-qwen4",
+    "title_zh": "Qwen4開放多模態權重，提供自建與託管兩條路線",
+    "source_story_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "published_article_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "source_date_display": "12月4日",
+    "event_date": "2026-12-04",
+    "first_published_date": "2026-12-04",
+    "source_documents": [
+      {
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "publisher": "Qwen / Hugging Face",
+        "evidence_locator": "Model card L192–206 weights/managed access/context; licence header L55; Hugging Face launch post L43,87–97",
+        "source_publication_date": "2026-12-04",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-07T07:05:07+08:00",
+        "access_method": "Original source read and separately reopened with web retrieval",
+        "limitations": "Model card and collaborating platform launch post, not an independent model evaluation. Model name does not represent the full parameter total; hardware needs vary by runtime."
+      },
+      {
+        "url": "https://huggingface.co/blog/qwen4",
+        "publisher": "Hugging Face",
+        "evidence_locator": "Launch post L43 date; L87–97 modalities, licence and runtime support",
+        "source_publication_date": "2026-12-04",
+        "limitations": "Hugging Face collaborated with Qwen on launch support; not independent quality or hardware benchmarking.",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-07T07:05:07+08:00",
+        "access_method": "Original supporting source read with web retrieval"
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "Qwen4-35B-A3B權重及設定檔已提供。",
+        "evidence_locator": "Model card L192–194 repository artifacts",
+        "support_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Model card and collaborating platform launch post, not an independent model evaluation. Model name does not represent the full parameter total; hardware needs vary by runtime."
+      },
+      {
+        "claim_zh": "模型支援文字、圖片及影片輸入，文字輸出，100萬token上下文。",
+        "evidence_locator": "Hugging Face launch L89–95 modalities/context",
+        "support_url": "https://huggingface.co/blog/qwen4",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Model card and collaborating platform launch post, not an independent model evaluation. Model name does not represent the full parameter total; hardware needs vary by runtime."
+      },
+      {
+        "claim_zh": "採Apache-2.0，另有官方Qwen Cloud託管API。",
+        "evidence_locator": "Model licence header L55; L195–197 official API",
+        "support_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Model card and collaborating platform launch post, not an independent model evaluation. Model name does not represent the full parameter total; hardware needs vary by runtime."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "Qwen4-35B-A3B權重及設定檔已提供。",
+        "evidence_locator": "Model card L192–194 repository artifacts",
+        "support_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Model card and collaborating platform launch post, not an independent model evaluation. Model name does not represent the full parameter total; hardware needs vary by runtime."
+      },
+      {
+        "claim_zh": "模型支援文字、圖片及影片輸入，文字輸出，100萬token上下文。",
+        "evidence_locator": "Hugging Face launch L89–95 modalities/context",
+        "support_url": "https://huggingface.co/blog/qwen4",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Model card and collaborating platform launch post, not an independent model evaluation. Model name does not represent the full parameter total; hardware needs vary by runtime."
+      },
+      {
+        "claim_zh": "採Apache-2.0，另有官方Qwen Cloud託管API。",
+        "evidence_locator": "Model licence header L55; L195–197 official API",
+        "support_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Model card and collaborating platform launch post, not an independent model evaluation. Model name does not represent the full parameter total; hardware needs vary by runtime."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-07T07:05:07+08:00",
+    "independent_review": {
+      "method": "Same assistant separately reopened original sources for a factual challenge. No independent human reviewer or product trial is claimed.",
+      "second_pass_accessed_at_hkt": "2026-12-07T07:05:07+08:00",
+      "source_reopen_reference": [
+        "turn685216674view1",
+        "turn328845035view4"
+      ],
+      "finding": "Confirmed weights versus managed API and date. Avoid total-parameter claim because main model, extra embeddings and MTP accounting differ; preserve Apache-2.0 and runtime caveats."
+    },
+    "review_notes": "Confirmed weights versus managed API and date. Avoid total-parameter claim because main model, extra embeddings and MTP accounting differ; preserve Apache-2.0 and runtime caveats.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 28,
+      "business_impact": 23,
+      "actionability": 19,
+      "market_relevance": 14,
+      "novelty": 9,
+      "total": 93
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "New openly licensed multimodal model with local and managed inference options.",
+      "source_locator": "Model card L192–206 weights/managed access/context; licence header L55; Hugging Face launch post L43,87–97",
+      "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "event_change": "Qwen4 weights and day-zero inference ecosystem support released.",
+      "affected_workflow": "Self-hosted image/video document interpretation for marketing assets.",
+      "specific_decision": "以一組有答案的圖片、影片及長簡報比較兩種部署，另查執行環境與授權。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "Apache licence, native modalities and runtime compatibility define an actual hosting decision.",
+      "inference_label": "why and next_step are editorial implications; not measured outcomes.",
+      "reviewed_at_hkt": "2026-12-07T07:05:07+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Test"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "New openly licensed multimodal model with local and managed inference options.",
+    "source_locator": "Model card L192–206 weights/managed access/context; licence header L55; Hugging Face launch post L43,87–97",
+    "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "event_change": "Qwen4 weights and day-zero inference ecosystem support released.",
+    "affected_workflow": "Self-hosted image/video document interpretation for marketing assets.",
+    "specific_decision": "以一組有答案的圖片、影片及長簡報比較兩種部署，另查執行環境與授權。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "Apache licence, native modalities and runtime compatibility define an actual hosting decision.",
+    "inference_label": "why and next_step are editorial implications; not measured outcomes.",
+    "reviewed_at_hkt": "2026-12-07T07:05:07+08:00"
+  },
+  "localization_review": {
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "title_zh_hant": "Qwen4開放多模態權重，提供自建與託管兩條路線",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "source_dates",
+      "risk_qualifiers",
+      "ai_relevance",
+      "substitution_test"
+    ],
+    "simplified_editorial_note": "简体保留完整模型名，使用“权重、配置文件、托管、推理”。不要把35B模型名当全部参数量；保留多模态输入与文字输出的边界。",
+    "simplified_copy": {
+      "title": "Qwen4开放多模态权重，提供自建与托管两条路线",
+      "summary": "12月4日发布的Qwen4-35B-A3B提供Apache-2.0权重，支持文字、图片与视频输入、文字输出及100万token上下文。",
+      "highlights": [
+        "模型库提供Transformers格式权重与配置文件。",
+        "官方模型卡另列Qwen Cloud托管API。"
+      ],
+      "why": "编辑推论：同一模型可自建或托管，会影响客户素材的处理位置与维护成本；代理商可先测长文件及视频理解，再选部署方式。",
+      "next_step": "以一组有答案的图片、视频及长简报比较两种部署，另查执行环境与授权。",
+      "detail": "开放权重与托管API是不同交付方式，不应把模型可下载推演成任何电脑都能顺畅运行。模型卡列出多种推理框架，实际性能仍受版本、内存及设定影响。本文保留完整模型名称，避免把名称中的35B误写成全部参数总量；亦不以供应商评测替代团队对繁简中文、商品细节及视频内容的验收。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "reviewed_at_hkt": "2026-12-07T07:06:41+08:00",
+    "method": "Same assistant compared generated Simplified copy against Traditional Chinese and English facts, figures, dates, availability and risks; applied Mainland glossary. No independent human proofreader."
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-12-07T07:06:41+08:00",
+    "decision": "PASS",
+    "finding": "Compared factual parity, absolute dates, supplier attribution, scope limits and story-specific inference/decision across all three texts."
+  }
+}
