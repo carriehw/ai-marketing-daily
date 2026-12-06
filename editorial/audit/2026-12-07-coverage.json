@@ -1,0 +1,86 @@
+{
+  "edition_date_hkt": "2026-12-07",
+  "completed_at_hkt": "2026-12-07T07:02:48+08:00",
+  "stage": "AI industry coverage review before first article approval",
+  "coverage_start": "2026-11-30",
+  "coverage_end": "2026-12-06",
+  "searches": [
+    {
+      "dimension": "models",
+      "findings": [
+        "Amazon Ergo",
+        "MiniMax M4",
+        "Qwen4",
+        "Gemini 4 Live"
+      ],
+      "source_urls": [
+        "https://www.aboutamazon.com/amazon-ergo",
+        "https://www.minimax.io/blog/m4",
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      ]
+    },
+    {
+      "dimension": "platforms and business models",
+      "findings": [
+        "Dots worldwide paid-plan expansion",
+        "Bedrock gateway/routing"
+      ],
+      "source_urls": [
+        "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "https://www.aboutamazon.com/amazon-aws-news"
+      ]
+    },
+    {
+      "dimension": "competition and partnerships",
+      "findings": [
+        "Open-weights model competition",
+        "AWS/OpenAI joint enterprise delivery",
+        "AWS/Anthropic managed harness and on-premises access"
+      ],
+      "source_urls": [
+        "https://www.aboutamazon.com/amazon-ergo",
+        "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+        "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai"
+      ]
+    },
+    {
+      "dimension": "policy and governance",
+      "findings": [
+        "Mistral marking controls",
+        "DeepSeek risk-policy lead needs exact-date confirmation",
+        "EY agent control survey"
+      ],
+      "source_urls": [
+        "https://docs.mistral.ai/resources/ai-act-output-marking/",
+        "https://aihot.space/days/20261204/",
+        "https://www.prnewswire.com/news-releases/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth-302957185.html"
+      ]
+    }
+  ],
+  "planned_first_section": [
+    "amazon-ergo",
+    "minimax-m4",
+    "qwen4",
+    "gemini4-live",
+    "dots-global",
+    "aws-anthropic",
+    "aws-openai"
+  ],
+  "selection_rationale": "Seven distinct model/platform/deployment developments targeted. OpenAI and Anthropic announcements overlap on AI Factories but have materially different joint engineering and managed harness changes; keep these distinctions and consolidate any repeated generic infrastructure description.",
+  "exclusions": [
+    {
+      "event": "Prior November 23–29 edition",
+      "reason": "Previously published events cannot count without a material new development."
+    },
+    {
+      "event": "SAS predictions, broad CMO budgets, generic cloud migration",
+      "reason": "Do not pass substantive technical or AI relevance gate."
+    },
+    {
+      "event": "Other model/research leads",
+      "reason": "Recorded reserve until original source and actual date verified; not counted as approved."
+    }
+  ],
+  "quality_notes": "Research and original-source assertions are attributed; self-reported benchmarks are not independent results. China coverage via Qwen/MiniMax. APAC/brand categories remain subject to actual original evidence, with no geographic quota filler."
+}
