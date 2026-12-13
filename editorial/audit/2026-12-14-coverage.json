@@ -1,0 +1,48 @@
+{
+  "edition_date_hkt": "2026-12-14",
+  "created_at_hkt": "2026-12-14T06:59:19+08:00",
+  "stage": "Pre-approval industry coverage review",
+  "coverage_start": "2026-12-07",
+  "coverage_end": "2026-12-13",
+  "search_dimensions": [
+    "models",
+    "platforms",
+    "competition",
+    "partnerships",
+    "policy and governance",
+    "business models"
+  ],
+  "initial_primary_sources": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://research.meta.ai/blog/muse-ember-1-1",
+    "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+    "https://claude.com/resources/articles/async-tools",
+    "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+    "https://cohere.com/blog/transcribe-2"
+  ],
+  "planned_first_section": [
+    "gpt63-astra",
+    "muse-ember11",
+    "ling32-weights",
+    "claude-duet",
+    "claude-async",
+    "geminiforce",
+    "cohere-transcribe2"
+  ],
+  "coverage_findings": {
+    "models": "New flagship, low-cost agent update, Chinese open-weight release and ASR release identified; hosted access must be separated from later downloadable weights.",
+    "platforms": "Claude Duet exits research preview; async API tools have platform/model restrictions.",
+    "partnerships": "Geminiforce is a separate December 9 Google/Salesforce integration, distinct from December 2 OpenAI/Salesforce item already published.",
+    "competition": "Model cost/availability and open-weight deployment are material; no vendor benchmark translated into agency ROI.",
+    "policy": "Agent permission and Microsoft sensitivity-label changes recorded; cryptography statement has conflicting dates and will not count without original-date verification.",
+    "business_models": "Hosted model pricing, enterprise plugin procurement and Lavender acquisition recorded for source verification."
+  },
+  "date_challenges": [
+    "Muse blog is December 8 although trackers say December 7.",
+    "Ling hosted API predates December; only new weights may count.",
+    "Brandtech index original says December 3; exclude from current week absent new development.",
+    "A2UI 1.0 may be November 11 re-reporting; verify original before counting.",
+    "Profound PAE already published last week; unchanged repeat excluded."
+  ],
+  "approved_before_this_audit": 0
+}
