@@ -1,0 +1,2119 @@
+{
+  "schema_version": "1.0",
+  "edition_date_hkt": "2026-12-14",
+  "coverage_floor": 15,
+  "coverage_target": 20,
+  "verified_at_hkt": "2026-12-14T07:15:11+08:00",
+  "status": "approved",
+  "editorial_owner": "Carrie Hui",
+  "release_status": "pending_live_validation",
+  "audit_status": "same_assistant_original_source_and_reopen_review_completed",
+  "review_provenance": "Codex same-assistant original-source review, separate source reopening and factual challenge, then bilingual copy and Simplified localization risk review. No independent human approval or product trial claimed.",
+  "corrections": [
+    {
+      "finding": "Muse original December 8; promotional access is temporary, standard prices not represented as already charged."
+    },
+    {
+      "finding": "Ling hosted API predates December; new downloadable weights count as material development."
+    },
+    {
+      "finding": "Geminiforce directions and beta/self-hosted/coming-soon stages remain distinct."
+    },
+    {
+      "finding": "Canva plan paragraphs conflict: report only common Free/Pro scope; other plans unconfirmed."
+    },
+    {
+      "finding": "Google eight-speaker separation applies to recordings under15minutes, not all8hourfiles."
+    },
+    {
+      "finding": "Qwen-SVG public README timestamp establishes research artifact; no released weights claimed."
+    },
+    {
+      "finding": "Lavender acquisition is completed according to issuer; integration remains roadmap."
+    }
+  ],
+  "stories": [
+    {
+      "story_id": "2026-12-14-gpt63-astra",
+      "title_zh": "GPT-6.3 Astra加入原生影音理解，API標準價維持不變",
+      "source_story_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "published_article_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source_date_display": "12月11日",
+      "event_date": "2026-12-11",
+      "first_published_date": "2026-12-11",
+      "source_documents": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "publisher": "OpenAI",
+          "evidence_locator": "Launch L107/L135 native AV; L268 alignment limitation; L274–275 pricing/rollout; official model notes December 11",
+          "source_publication_date": "2026-12-11",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:01:52+08:00",
+          "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+          "limitations": "Vendor announcement and evaluations, not independent capability or savings tests. Rollout to paid ChatGPT/Codex plans; deployment providers may differ. Some lower-severity boundary regressions disclosed."
+        },
+        {
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "publisher": "OpenAI Help Center",
+          "source_publication_date": "2026-12-11",
+          "evidence_locator": "December 11 section L14–18 API release date",
+          "limitations": "Official release index confirms date; product feature scope is in original announcement.",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:01:52+08:00",
+          "access_method": "Original supporting source inspected"
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "GPT-6.3 Astra可直接理解聲音與影片動作。",
+          "evidence_locator": "Launch L107 and L135–136 native AV",
+          "support_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement and evaluations, not independent capability or savings tests. Rollout to paid ChatGPT/Codex plans; deployment providers may differ. Some lower-severity boundary regressions disclosed."
+        },
+        {
+          "claim_zh": "API每百萬token輸入8美元、快取0.40美元、輸出40美元。",
+          "evidence_locator": "Launch L274 pricing",
+          "support_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement and evaluations, not independent capability or savings tests. Rollout to paid ChatGPT/Codex plans; deployment providers may differ. Some lower-severity boundary regressions disclosed."
+        },
+        {
+          "claim_zh": "向Plus、Pro、Business、Edu及Enterprise的ChatGPT／Codex推出。",
+          "evidence_locator": "Launch L274–275 rollout",
+          "support_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement and evaluations, not independent capability or savings tests. Rollout to paid ChatGPT/Codex plans; deployment providers may differ. Some lower-severity boundary regressions disclosed."
+        },
+        {
+          "claim_zh": "供應商披露部分測試更易越過警告或超出用戶要求。",
+          "evidence_locator": "Launch L268 lower-severity regression",
+          "support_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement and evaluations, not independent capability or savings tests. Rollout to paid ChatGPT/Codex plans; deployment providers may differ. Some lower-severity boundary regressions disclosed."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "GPT-6.3 Astra可直接理解聲音與影片動作。",
+          "evidence_locator": "Launch L107 and L135–136 native AV",
+          "support_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement and evaluations, not independent capability or savings tests. Rollout to paid ChatGPT/Codex plans; deployment providers may differ. Some lower-severity boundary regressions disclosed."
+        },
+        {
+          "claim_zh": "API每百萬token輸入8美元、快取0.40美元、輸出40美元。",
+          "evidence_locator": "Launch L274 pricing",
+          "support_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement and evaluations, not independent capability or savings tests. Rollout to paid ChatGPT/Codex plans; deployment providers may differ. Some lower-severity boundary regressions disclosed."
+        },
+        {
+          "claim_zh": "向Plus、Pro、Business、Edu及Enterprise的ChatGPT／Codex推出。",
+          "evidence_locator": "Launch L274–275 rollout",
+          "support_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement and evaluations, not independent capability or savings tests. Rollout to paid ChatGPT/Codex plans; deployment providers may differ. Some lower-severity boundary regressions disclosed."
+        },
+        {
+          "claim_zh": "供應商披露部分測試更易越過警告或超出用戶要求。",
+          "evidence_locator": "Launch L268 lower-severity regression",
+          "support_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement and evaluations, not independent capability or savings tests. Rollout to paid ChatGPT/Codex plans; deployment providers may differ. Some lower-severity boundary regressions disclosed."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-14T07:01:52+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+        "second_pass_accessed_at_hkt": "2026-12-14T07:01:52+08:00",
+        "source_reopen_reference": [
+          "turn370658497view0",
+          "turn248146485view1",
+          "turn248146485view4"
+        ],
+        "finding": "Reopened rollout, rates and safety disclosures. Keep native AV as supplier-described capability; no independent benchmark or cost-per-task result asserted. Original release notes confirm December 11."
+      },
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 29,
+        "business_impact": 24,
+        "actionability": 19,
+        "market_relevance": 14,
+        "novelty": 10,
+        "total": 96
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Flagship model adds direct audio/video perception and extended professional work.",
+        "source_locator": "Launch L107/L135 native AV; L268 alignment limitation; L274–275 pricing/rollout; official model notes December 11",
+        "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "event_change": "GPT-6.3 Astra launch and native AV rollout.",
+        "affected_workflow": "Video asset review and multimodal campaign analysis.",
+        "specific_decision": "選一條有產品標籤及口播的短片，逐秒核對模型指出的細節與遺漏。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Known visual/audio cues and source-aligned timecodes create a specific acceptance test for native AV rather than generic model advice.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-12-14T07:01:52+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test",
+      "review_notes": "Reopened rollout, rates and safety disclosures. Keep native AV as supplier-described capability; no independent benchmark or cost-per-task result asserted. Original release notes confirm December 11."
+    },
+    {
+      "story_id": "2026-12-14-geminiforce",
+      "title_zh": "Geminiforce連接Salesforce與Gemini，三項整合開放階段各異",
+      "source_story_url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+      "published_article_url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+      "source_date_display": "12月9日",
+      "event_date": "2026-12-09",
+      "first_published_date": "2026-12-09",
+      "source_documents": [
+        {
+          "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+          "publisher": "Salesforce / Google Cloud",
+          "evidence_locator": "Original L11–14 date/partnership/approvals; L42–46 beta, Slack direction and self-hosted Tableau",
+          "source_publication_date": "2026-12-09",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:04:36+08:00",
+          "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+          "limitations": "Supplier partnership announcement. Salesforce plugin beta; Gemini inside Slack and hosted Tableau plugin are future roadmap. Existing access/permissions apply; no independent productivity or security certification."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Salesforce in Gemini插件現為beta。",
+          "evidence_locator": "Roadmap L44 beta",
+          "support_url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier partnership announcement. Salesforce plugin beta; Gemini inside Slack and hosted Tableau plugin are future roadmap. Existing access/permissions apply; no independent productivity or security certification."
+        },
+        {
+          "claim_zh": "Slack資料可進Gemini；Slack內使用Gemini仍待推出。",
+          "evidence_locator": "Roadmap L45 direction-specific scope",
+          "support_url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier partnership announcement. Salesforce plugin beta; Gemini inside Slack and hosted Tableau plugin are future roadmap. Existing access/permissions apply; no independent productivity or security certification."
+        },
+        {
+          "claim_zh": "Tableau目前為自建MCP server，託管插件待推出；Salesforce更新須批准。",
+          "evidence_locator": "Roadmap L46; original L14 updates",
+          "support_url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier partnership announcement. Salesforce plugin beta; Gemini inside Slack and hosted Tableau plugin are future roadmap. Existing access/permissions apply; no independent productivity or security certification."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Salesforce in Gemini插件現為beta。",
+          "evidence_locator": "Roadmap L44 beta",
+          "support_url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier partnership announcement. Salesforce plugin beta; Gemini inside Slack and hosted Tableau plugin are future roadmap. Existing access/permissions apply; no independent productivity or security certification."
+        },
+        {
+          "claim_zh": "Slack資料可進Gemini；Slack內使用Gemini仍待推出。",
+          "evidence_locator": "Roadmap L45 direction-specific scope",
+          "support_url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier partnership announcement. Salesforce plugin beta; Gemini inside Slack and hosted Tableau plugin are future roadmap. Existing access/permissions apply; no independent productivity or security certification."
+        },
+        {
+          "claim_zh": "Tableau目前為自建MCP server，託管插件待推出；Salesforce更新須批准。",
+          "evidence_locator": "Roadmap L46; original L14 updates",
+          "support_url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier partnership announcement. Salesforce plugin beta; Gemini inside Slack and hosted Tableau plugin are future roadmap. Existing access/permissions apply; no independent productivity or security certification."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-14T07:04:36+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+        "second_pass_accessed_at_hkt": "2026-12-14T07:04:36+08:00",
+        "source_reopen_reference": [
+          "turn673400686view1",
+          "turn621025383view1",
+          "turn760229915view3"
+        ],
+        "finding": "Separate live Slack-in-Gemini from coming-soon reverse integration; Tableau is currently self-hosted MCP. Distinct Google partnership, not repeat of December 2 OpenAI announcement. No KPMG ROI asserted."
+      },
+      "review_notes": "Separate live Slack-in-Gemini from coming-soon reverse integration; Tableau is currently self-hosted MCP. Distinct Google partnership, not repeat of December 2 OpenAI announcement. No KPMG ROI asserted.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 28,
+        "business_impact": 24,
+        "actionability": 19,
+        "market_relevance": 14,
+        "novelty": 9,
+        "total": 94
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Enterprise agent connects Salesforce, Slack and Tableau in Gemini.",
+        "source_locator": "Original L11–14 date/partnership/approvals; L42–46 beta, Slack direction and self-hosted Tableau",
+        "source_url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+        "event_change": "Geminiforce partnership with beta CRM plugin and staged collaboration integrations.",
+        "affected_workflow": "Account preparation and CRM updates across Google/Slack/Tableau.",
+        "specific_decision": "先測Salesforce beta的記錄批准，再確認Slack方向及Tableau自建環境的維護人員。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "The direction of Slack integration, self-hosted Tableau and per-update approvals define actual deployment choices.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-12-14T07:04:36+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-14-claude-duet",
+      "title_zh": "Claude Duet撤候補名單，企業與部分歐洲市場仍另有安排",
+      "source_story_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "published_article_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "source_date_display": "12月10日",
+      "event_date": "2026-12-10",
+      "first_published_date": "2026-12-10",
+      "source_documents": [
+        {
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "publisher": "Anthropic",
+          "evidence_locator": "Original L25/33 out of preview/date; L54–57 countries/plans/private beta; L65–69 permissions",
+          "source_publication_date": "2026-12-10",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:02:40+08:00",
+          "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+          "limitations": "Anthropic product announcement, not independent performance or security evaluation. EEA, UK and Switzerland excluded; Enterprise access remains private beta. Higher-risk approvals described as design intent."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Duet於12月10日離開research preview，150多國的Pro、Max、Ultra及Team毋須候補。",
+          "evidence_locator": "Original L25 and L33 date/plan expansion",
+          "support_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Anthropic product announcement, not independent performance or security evaluation. EEA, UK and Switzerland excluded; Enterprise access remains private beta. Higher-risk approvals described as design intent."
+        },
+        {
+          "claim_zh": "EEA、英國及瑞士未涵蓋；Enterprise可申請private beta。",
+          "evidence_locator": "Original L54–57 regional/enterprise limits",
+          "support_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Anthropic product announcement, not independent performance or security evaluation. EEA, UK and Switzerland excluded; Enterprise access remains private beta. Higher-risk approvals described as design intent."
+        },
+        {
+          "claim_zh": "可設定持續授權規則，高風險付款及刪除仍設計為要求批准。",
+          "evidence_locator": "Original L65–69 controls",
+          "support_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Anthropic product announcement, not independent performance or security evaluation. EEA, UK and Switzerland excluded; Enterprise access remains private beta. Higher-risk approvals described as design intent."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Duet於12月10日離開research preview，150多國的Pro、Max、Ultra及Team毋須候補。",
+          "evidence_locator": "Original L25 and L33 date/plan expansion",
+          "support_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Anthropic product announcement, not independent performance or security evaluation. EEA, UK and Switzerland excluded; Enterprise access remains private beta. Higher-risk approvals described as design intent."
+        },
+        {
+          "claim_zh": "EEA、英國及瑞士未涵蓋；Enterprise可申請private beta。",
+          "evidence_locator": "Original L54–57 regional/enterprise limits",
+          "support_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Anthropic product announcement, not independent performance or security evaluation. EEA, UK and Switzerland excluded; Enterprise access remains private beta. Higher-risk approvals described as design intent."
+        },
+        {
+          "claim_zh": "可設定持續授權規則，高風險付款及刪除仍設計為要求批准。",
+          "evidence_locator": "Original L65–69 controls",
+          "support_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Anthropic product announcement, not independent performance or security evaluation. EEA, UK and Switzerland excluded; Enterprise access remains private beta. Higher-risk approvals described as design intent."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-14T07:02:40+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+        "second_pass_accessed_at_hkt": "2026-12-14T07:02:40+08:00",
+        "source_reopen_reference": [
+          "turn673400686view0",
+          "turn248146485view0"
+        ],
+        "finding": "Archive shows earlier research preview, not this no-waitlist expansion. Retain EEA/UK/Switzerland exclusions and Enterprise private beta; no country-by-country Hong Kong promise or unlimited autonomy."
+      },
+      "review_notes": "Archive shows earlier research preview, not this no-waitlist expansion. Retain EEA/UK/Switzerland exclusions and Enterprise private beta; no country-by-country Hong Kong promise or unlimited autonomy.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 28,
+        "business_impact": 23,
+        "actionability": 19,
+        "market_relevance": 14,
+        "novelty": 9,
+        "total": 93
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Proactive agent leaves research preview with broader paid-plan access.",
+        "source_locator": "Original L25/33 out of preview/date; L54–57 countries/plans/private beta; L65–69 permissions",
+        "source_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+        "event_change": "Duet removes waitlist in 150+ countries on named plans.",
+        "affected_workflow": "Recurring campaign preparation across connected email/calendar/apps.",
+        "specific_decision": "以只讀客戶會議準備作首個任務，把發送、付款及刪除的授權另外列明。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Standing rules versus payments/deletions and enterprise/private-beta distinction define task delegation boundaries.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-12-14T07:02:40+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-14-muse-ember11",
+      "title_zh": "Muse Ember 1.1降低標價，取消長提示附加費",
+      "source_story_url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "published_article_url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "source_date_display": "12月8日",
+      "event_date": "2026-12-08",
+      "first_published_date": "2026-12-08",
+      "source_documents": [
+        {
+          "url": "https://research.meta.ai/blog/muse-ember-1-1",
+          "publisher": "Meta",
+          "evidence_locator": "Meta blog L25 date; L100 pricing changes; L176–185 standard rates/context",
+          "source_publication_date": "2026-12-08",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:01:53+08:00",
+          "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+          "limitations": "Meta launch claims, not independently verified quality or savings. Time-limited free access is not ongoing pricing; standard listed rates described, not assumed to be currently charged during promotion."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Muse Ember 1.1在Muse Code及Meta Model API提供。",
+          "evidence_locator": "Availability L176 model access",
+          "support_url": "https://research.meta.ai/blog/muse-ember-1-1",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Meta launch claims, not independently verified quality or savings. Time-limited free access is not ongoing pricing; standard listed rates described, not assumed to be currently charged during promotion."
+        },
+        {
+          "claim_zh": "公布標準價每百萬token輸入0.07美元、輸出0.35美元，長提示不加價。",
+          "evidence_locator": "Availability L176 rates",
+          "support_url": "https://research.meta.ai/blog/muse-ember-1-1",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Meta launch claims, not independently verified quality or savings. Time-limited free access is not ongoing pricing; standard listed rates described, not assumed to be currently charged during promotion."
+        },
+        {
+          "claim_zh": "快取輸入列價為每百萬token 0.002美元，上下文為100萬token。",
+          "evidence_locator": "Footnote L185 cache/context",
+          "support_url": "https://research.meta.ai/blog/muse-ember-1-1",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Meta launch claims, not independently verified quality or savings. Time-limited free access is not ongoing pricing; standard listed rates described, not assumed to be currently charged during promotion."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Muse Ember 1.1在Muse Code及Meta Model API提供。",
+          "evidence_locator": "Availability L176 model access",
+          "support_url": "https://research.meta.ai/blog/muse-ember-1-1",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Meta launch claims, not independently verified quality or savings. Time-limited free access is not ongoing pricing; standard listed rates described, not assumed to be currently charged during promotion."
+        },
+        {
+          "claim_zh": "公布標準價每百萬token輸入0.07美元、輸出0.35美元，長提示不加價。",
+          "evidence_locator": "Availability L176 rates",
+          "support_url": "https://research.meta.ai/blog/muse-ember-1-1",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Meta launch claims, not independently verified quality or savings. Time-limited free access is not ongoing pricing; standard listed rates described, not assumed to be currently charged during promotion."
+        },
+        {
+          "claim_zh": "快取輸入列價為每百萬token 0.002美元，上下文為100萬token。",
+          "evidence_locator": "Footnote L185 cache/context",
+          "support_url": "https://research.meta.ai/blog/muse-ember-1-1",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Meta launch claims, not independently verified quality or savings. Time-limited free access is not ongoing pricing; standard listed rates described, not assumed to be currently charged during promotion."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-14T07:01:53+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+        "second_pass_accessed_at_hkt": "2026-12-14T07:01:53+08:00",
+        "source_reopen_reference": [
+          "turn120634743view0",
+          "turn621025383view2",
+          "turn760229915view0"
+        ],
+        "finding": "Original blog is December 8, not tracker December 7. Separate posted standard rates from free promotion; omit universal half-cost claim and internal comparative benchmark results."
+      },
+      "review_notes": "Original blog is December 8, not tracker December 7. Separate posted standard rates from free promotion; omit universal half-cost claim and internal comparative benchmark results.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 27,
+        "business_impact": 23,
+        "actionability": 18,
+        "market_relevance": 14,
+        "novelty": 8,
+        "total": 90
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Low-cost agent model update changes pricing and long-prompt billing.",
+        "source_locator": "Meta blog L25 date; L100 pricing changes; L176–185 standard rates/context",
+        "source_url": "https://research.meta.ai/blog/muse-ember-1-1",
+        "event_change": "Muse Ember 1.1 offers new listed rates without long-context premium.",
+        "affected_workflow": "High-volume document and campaign-agent sub-tasks.",
+        "specific_decision": "用一份重複使用的品牌簡報，按實際快取命中及修訂次數重算任務成本。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Cached versus fresh input and long-prompt premium directly determine a task-specific cost model.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-12-14T07:01:53+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-14-ling32-weights",
+      "title_zh": "Ling-3.2-flash發布MIT權重，部署需求須與API分開評估",
+      "source_story_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "published_article_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "source_date_display": "12月7日",
+      "event_date": "2026-12-07",
+      "first_published_date": "2026-12-07",
+      "source_documents": [
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+          "publisher": "inclusionAI / Hugging Face",
+          "evidence_locator": "Model card L55 MIT, L76 modalities/context, L114 deployment; official commit history December 7 upload L187–205",
+          "source_publication_date": "2026-12-07",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:01:53+08:00",
+          "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+          "limitations": "Model card contains supplier benchmarks; not independent tests. December 7 refers to newly published weights, not first hosted API launch. Parameter metadata differs, so omit total count. Deployment needs substantial compute."
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/commits/main",
+          "publisher": "inclusionAI / Hugging Face",
+          "source_publication_date": "2026-12-07",
+          "evidence_locator": "December 7 L187–205 upload and initial commit",
+          "limitations": "Repository history dates the artifact publication; not the earlier hosted API's launch.",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:01:53+08:00",
+          "access_method": "Original supporting source inspected"
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Ling-3.2-flash權重庫採MIT授權。",
+          "evidence_locator": "Model card L55 licence; commit history L189 upload",
+          "support_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Model card contains supplier benchmarks; not independent tests. December 7 refers to newly published weights, not first hosted API launch. Parameter metadata differs, so omit total count. Deployment needs substantial compute."
+        },
+        {
+          "claim_zh": "支援文字、圖片及影片輸入。",
+          "evidence_locator": "Model card L76 modalities",
+          "support_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Model card contains supplier benchmarks; not independent tests. December 7 refers to newly published weights, not first hosted API launch. Parameter metadata differs, so omit total count. Deployment needs substantial compute."
+        },
+        {
+          "claim_zh": "100萬上下文部署範例使用多GPU及YaRN設定。",
+          "evidence_locator": "Model card L114–125 deployment recipe",
+          "support_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Model card contains supplier benchmarks; not independent tests. December 7 refers to newly published weights, not first hosted API launch. Parameter metadata differs, so omit total count. Deployment needs substantial compute."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Ling-3.2-flash權重庫採MIT授權。",
+          "evidence_locator": "Model card L55 licence; commit history L189 upload",
+          "support_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Model card contains supplier benchmarks; not independent tests. December 7 refers to newly published weights, not first hosted API launch. Parameter metadata differs, so omit total count. Deployment needs substantial compute."
+        },
+        {
+          "claim_zh": "支援文字、圖片及影片輸入。",
+          "evidence_locator": "Model card L76 modalities",
+          "support_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Model card contains supplier benchmarks; not independent tests. December 7 refers to newly published weights, not first hosted API launch. Parameter metadata differs, so omit total count. Deployment needs substantial compute."
+        },
+        {
+          "claim_zh": "100萬上下文部署範例使用多GPU及YaRN設定。",
+          "evidence_locator": "Model card L114–125 deployment recipe",
+          "support_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Model card contains supplier benchmarks; not independent tests. December 7 refers to newly published weights, not first hosted API launch. Parameter metadata differs, so omit total count. Deployment needs substantial compute."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-14T07:01:53+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+        "second_pass_accessed_at_hkt": "2026-12-14T07:01:53+08:00",
+        "source_reopen_reference": [
+          "turn120634743view1",
+          "turn760229915view1",
+          "turn248146485view3"
+        ],
+        "finding": "Confirmed MIT weights and dated December 7 repository upload. Hosted API existed earlier, so headline is weights publication. One-million-context recipe uses YaRN; do not call it native context or laptop-sized."
+      },
+      "review_notes": "Confirmed MIT weights and dated December 7 repository upload. Hosted API existed earlier, so headline is weights publication. One-million-context recipe uses YaRN; do not call it native context or laptop-sized.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 27,
+        "business_impact": 22,
+        "actionability": 18,
+        "market_relevance": 13,
+        "novelty": 9,
+        "total": 89
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "New downloadable multimodal model weights under MIT.",
+        "source_locator": "Model card L55 MIT, L76 modalities/context, L114 deployment; official commit history December 7 upload L187–205",
+        "source_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+        "event_change": "Ling-3.2-flash weights published after earlier hosted access.",
+        "affected_workflow": "Self-hosted processing of client documents and visual assets.",
+        "specific_decision": "請技術團隊按模型卡估算目標上下文的硬體配置，再安排有標準答案的素材測試。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "MIT licence, multimodal inputs and multi-GPU context recipe define hosting feasibility.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-12-14T07:01:53+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-14-claude-async",
+      "title_zh": "Claude非同步工具讓代理邊等邊工作，結果依賴仍須處理",
+      "source_story_url": "https://claude.com/resources/articles/async-tools",
+      "published_article_url": "https://claude.com/resources/articles/async-tools",
+      "source_date_display": "12月9日",
+      "event_date": "2026-12-09",
+      "first_published_date": "2026-12-09",
+      "source_documents": [
+        {
+          "url": "https://claude.com/resources/articles/async-tools",
+          "publisher": "Anthropic",
+          "evidence_locator": "Original L27 date; L37–44 async behavior; L47 model/platform availability; platform release notes December 9 L49–53",
+          "source_publication_date": "2026-12-09",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:02:40+08:00",
+          "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+          "limitations": "Supplier API announcement, not evidence that every workflow runs faster. Messages API GA and Managed Agents beta differ by platform; only independent work can progress while a result is pending."
+        },
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "source_publication_date": "2026-12-09",
+          "evidence_locator": "December 9 L49–53 running tool result and Managed Agents beta",
+          "limitations": "Official API release notes; support depends on model and provider.",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:02:40+08:00",
+          "access_method": "Original supporting source inspected"
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "async tools在Messages API正式提供，Managed Agents仍屬beta。",
+          "evidence_locator": "Original L37 availability",
+          "support_url": "https://claude.com/resources/articles/async-tools",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier API announcement, not evidence that every workflow runs faster. Messages API GA and Managed Agents beta differ by platform; only independent work can progress while a result is pending."
+        },
+        {
+          "claim_zh": "應用可先回覆工具仍運行，稍後才交結果，Claude可做其他工作。",
+          "evidence_locator": "Original L40–44 async lifecycle",
+          "support_url": "https://claude.com/resources/articles/async-tools",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier API announcement, not evidence that every workflow runs faster. Messages API GA and Managed Agents beta differ by platform; only independent work can progress while a result is pending."
+        },
+        {
+          "claim_zh": "支援Opus 4.8及更新模型，部分雲端平台只限Messages API。",
+          "evidence_locator": "Original L47 model/provider boundaries",
+          "support_url": "https://claude.com/resources/articles/async-tools",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier API announcement, not evidence that every workflow runs faster. Messages API GA and Managed Agents beta differ by platform; only independent work can progress while a result is pending."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "async tools在Messages API正式提供，Managed Agents仍屬beta。",
+          "evidence_locator": "Original L37 availability",
+          "support_url": "https://claude.com/resources/articles/async-tools",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier API announcement, not evidence that every workflow runs faster. Messages API GA and Managed Agents beta differ by platform; only independent work can progress while a result is pending."
+        },
+        {
+          "claim_zh": "應用可先回覆工具仍運行，稍後才交結果，Claude可做其他工作。",
+          "evidence_locator": "Original L40–44 async lifecycle",
+          "support_url": "https://claude.com/resources/articles/async-tools",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier API announcement, not evidence that every workflow runs faster. Messages API GA and Managed Agents beta differ by platform; only independent work can progress while a result is pending."
+        },
+        {
+          "claim_zh": "支援Opus 4.8及更新模型，部分雲端平台只限Messages API。",
+          "evidence_locator": "Original L47 model/provider boundaries",
+          "support_url": "https://claude.com/resources/articles/async-tools",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier API announcement, not evidence that every workflow runs faster. Messages API GA and Managed Agents beta differ by platform; only independent work can progress while a result is pending."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-14T07:02:40+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+        "second_pass_accessed_at_hkt": "2026-12-14T07:02:40+08:00",
+        "source_reopen_reference": [
+          "turn665163598view0",
+          "turn760229915view2",
+          "turn665163598view1"
+        ],
+        "finding": "Preserve Opus 4.8+ and provider-specific Messages-only routes. Slow result is pending, not complete; no implication that dependent tasks may use missing data."
+      },
+      "review_notes": "Preserve Opus 4.8+ and provider-specific Messages-only routes. Slow result is pending, not complete; no implication that dependent tasks may use missing data.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 26,
+        "business_impact": 22,
+        "actionability": 17,
+        "market_relevance": 13,
+        "novelty": 9,
+        "total": 87
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Agent tools can return running state and supply results later.",
+        "source_locator": "Original L27 date; L37–44 async behavior; L47 model/platform availability; platform release notes December 9 L49–53",
+        "source_url": "https://claude.com/resources/articles/async-tools",
+        "event_change": "Async tool support generally available in Messages API, beta in Managed Agents.",
+        "affected_workflow": "Long-running dataset checks while drafting independent campaign notes.",
+        "specific_decision": "測一次延遲資料查詢，驗證代理會等待真實結果才寫入相關結論。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Running-state handling, late result arrival and dependent-step blocking are specific integration acceptance cases.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-12-14T07:02:40+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-14-cohere-transcribe2",
+      "title_zh": "Cohere Transcribe 2與Nano加入逐詞時間戳及逐字／整理模式",
+      "source_story_url": "https://cohere.com/blog/transcribe-2",
+      "published_article_url": "https://cohere.com/blog/transcribe-2",
+      "source_date_display": "12月7日",
+      "event_date": "2026-12-07",
+      "first_published_date": "2026-12-07",
+      "source_documents": [
+        {
+          "url": "https://cohere.com/blog/transcribe-2",
+          "publisher": "Cohere",
+          "evidence_locator": "Original L159 release date; L191–217 features/licence/languages; L376–388 weights and hosted access",
+          "source_publication_date": "2026-12-07",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:04:36+08:00",
+          "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+          "limitations": "Supplier announcement and benchmarks, not independent ASR tests. Fourteen listed languages include Mandarin, not a claim of Cantonese support. API trial rate-limited; main and Nano combined as one release event."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Transcribe 2與Nano於12月7日一同發布，採Apache 2.0。",
+          "evidence_locator": "Original L159 and L195–199 combined release/licence",
+          "support_url": "https://cohere.com/blog/transcribe-2",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement and benchmarks, not independent ASR tests. Fourteen listed languages include Mandarin, not a claim of Cantonese support. API trial rate-limited; main and Nano combined as one release event."
+        },
+        {
+          "claim_zh": "新增逐詞時間戳、自動語言辨識及逐字／整理模式。",
+          "evidence_locator": "Original L191 and L198 features",
+          "support_url": "https://cohere.com/blog/transcribe-2",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement and benchmarks, not independent ASR tests. Fourteen listed languages include Mandarin, not a claim of Cantonese support. API trial rate-limited; main and Nano combined as one release event."
+        },
+        {
+          "claim_zh": "支援清單為14種語言，其中中文列明Mandarin；可下載或使用託管入口。",
+          "evidence_locator": "Original L211–214 language list; L376–388 access",
+          "support_url": "https://cohere.com/blog/transcribe-2",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement and benchmarks, not independent ASR tests. Fourteen listed languages include Mandarin, not a claim of Cantonese support. API trial rate-limited; main and Nano combined as one release event."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Transcribe 2與Nano於12月7日一同發布，採Apache 2.0。",
+          "evidence_locator": "Original L159 and L195–199 combined release/licence",
+          "support_url": "https://cohere.com/blog/transcribe-2",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement and benchmarks, not independent ASR tests. Fourteen listed languages include Mandarin, not a claim of Cantonese support. API trial rate-limited; main and Nano combined as one release event."
+        },
+        {
+          "claim_zh": "新增逐詞時間戳、自動語言辨識及逐字／整理模式。",
+          "evidence_locator": "Original L191 and L198 features",
+          "support_url": "https://cohere.com/blog/transcribe-2",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement and benchmarks, not independent ASR tests. Fourteen listed languages include Mandarin, not a claim of Cantonese support. API trial rate-limited; main and Nano combined as one release event."
+        },
+        {
+          "claim_zh": "支援清單為14種語言，其中中文列明Mandarin；可下載或使用託管入口。",
+          "evidence_locator": "Original L211–214 language list; L376–388 access",
+          "support_url": "https://cohere.com/blog/transcribe-2",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement and benchmarks, not independent ASR tests. Fourteen listed languages include Mandarin, not a claim of Cantonese support. API trial rate-limited; main and Nano combined as one release event."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-14T07:04:36+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+        "second_pass_accessed_at_hkt": "2026-12-14T07:04:36+08:00",
+        "source_reopen_reference": [
+          "turn120634743view2",
+          "turn248146485view2",
+          "turn673400686view5"
+        ],
+        "finding": "Confirmed December 7, Apache 2.0 and both sizes. Explicit Mandarin list prevents overstating Cantonese availability. Keep Nano in same story; no best-model or measured speed claim."
+      },
+      "review_notes": "Confirmed December 7, Apache 2.0 and both sizes. Explicit Mandarin list prevents overstating Cantonese availability. Keep Nano in same story; no best-model or measured speed claim.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 26,
+        "business_impact": 21,
+        "actionability": 17,
+        "market_relevance": 13,
+        "novelty": 8,
+        "total": 85
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Open-weight speech-recognition models add alignment and transcript controls.",
+        "source_locator": "Original L159 release date; L191–217 features/licence/languages; L376–388 weights and hosted access",
+        "source_url": "https://cohere.com/blog/transcribe-2",
+        "event_change": "Transcribe 2 and Nano released with timestamps, language detection and clean/verbatim output.",
+        "affected_workflow": "Transcribing interviews and preparing multilingual content/subtitles.",
+        "specific_decision": "用一段普通話訪問對照逐字與整理稿，抽查專有名詞及字幕時間點。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Mandarin versus Cantonese and clean versus verbatim modes change whether a transcript can serve as an exact quote.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-12-14T07:04:36+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-14-cognitiv-viant",
+      "title_zh": "ContextGPT直接接入Viant，展示及線上影片分群無須Deal ID",
+      "source_story_url": "https://www.viantinc.com/company/news/press-releases/cognitiv-partners-with-viant-as-first-dsp-to-offer-its-deep-learning-contextual-targeting/",
+      "published_article_url": "https://www.viantinc.com/company/news/press-releases/cognitiv-partners-with-viant-as-first-dsp-to-offer-its-deep-learning-contextual-targeting/",
+      "source_date_display": "12月8日",
+      "event_date": "2026-12-08",
+      "first_published_date": "2026-12-08",
+      "source_documents": [
+        {
+          "url": "https://www.viantinc.com/company/news/press-releases/cognitiv-partners-with-viant-as-first-dsp-to-offer-its-deep-learning-contextual-targeting/",
+          "publisher": "Viant / Cognitiv",
+          "evidence_locator": "Release L83–95: date, Display/OLV direct activation, semantics and reporting",
+          "source_publication_date": "2026-12-08",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:09:57+08:00",
+          "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+          "limitations": "Vendor announcement. Semantic classification and reporting access do not demonstrate incremental lift, perfect brand safety or CTV availability for this integration."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "12月8日公布Display與OLV情境分群在Viant內直接啟用。",
+          "evidence_locator": "Original source lines L83–89",
+          "support_url": "https://www.viantinc.com/company/news/press-releases/cognitiv-partners-with-viant-as-first-dsp-to-offer-its-deep-learning-contextual-targeting/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement. Semantic classification and reporting access do not demonstrate incremental lift, perfect brand safety or CTV availability for this integration."
+        },
+        {
+          "claim_zh": "分群啟用不需設定Deal ID。",
+          "evidence_locator": "Original source lines L87–89",
+          "support_url": "https://www.viantinc.com/company/news/press-releases/cognitiv-partners-with-viant-as-first-dsp-to-offer-its-deep-learning-contextual-targeting/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement. Semantic classification and reporting access do not demonstrate incremental lift, perfect brand safety or CTV availability for this integration."
+        },
+        {
+          "claim_zh": "ContextGPT以LLM及深度學習嵌入判讀語意、情緒與語氣。",
+          "evidence_locator": "Source line L92",
+          "support_url": "https://www.viantinc.com/company/news/press-releases/cognitiv-partners-with-viant-as-first-dsp-to-offer-its-deep-learning-contextual-targeting/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement. Semantic classification and reporting access do not demonstrate incremental lift, perfect brand safety or CTV availability for this integration."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "12月8日公布Display與OLV情境分群在Viant內直接啟用。",
+          "evidence_locator": "Original source lines L83–89",
+          "support_url": "https://www.viantinc.com/company/news/press-releases/cognitiv-partners-with-viant-as-first-dsp-to-offer-its-deep-learning-contextual-targeting/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement. Semantic classification and reporting access do not demonstrate incremental lift, perfect brand safety or CTV availability for this integration."
+        },
+        {
+          "claim_zh": "分群啟用不需設定Deal ID。",
+          "evidence_locator": "Original source lines L87–89",
+          "support_url": "https://www.viantinc.com/company/news/press-releases/cognitiv-partners-with-viant-as-first-dsp-to-offer-its-deep-learning-contextual-targeting/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement. Semantic classification and reporting access do not demonstrate incremental lift, perfect brand safety or CTV availability for this integration."
+        },
+        {
+          "claim_zh": "ContextGPT以LLM及深度學習嵌入判讀語意、情緒與語氣。",
+          "evidence_locator": "Source line L92",
+          "support_url": "https://www.viantinc.com/company/news/press-releases/cognitiv-partners-with-viant-as-first-dsp-to-offer-its-deep-learning-contextual-targeting/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement. Semantic classification and reporting access do not demonstrate incremental lift, perfect brand safety or CTV availability for this integration."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-14T07:09:57+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+        "second_pass_accessed_at_hkt": "2026-12-14T07:09:57+08:00",
+        "source_reopen_reference": [
+          "turn727099340view0",
+          "turn346047038view1"
+        ],
+        "finding": "Reopened release and retained Display/OLV scope, without Deal IDs. Reporting methods exist but no independent causal campaign result is supplied; omit testimonial as proof."
+      },
+      "review_notes": "Reopened release and retained Display/OLV scope, without Deal IDs. Reporting methods exist but no independent causal campaign result is supplied; omit testimonial as proof.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 28,
+        "business_impact": 24,
+        "actionability": 19,
+        "market_relevance": 14,
+        "novelty": 9,
+        "total": 94
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "ContextGPT uses LLMs and embeddings for contextual page classification.",
+        "source_locator": "Release L83–95: date, Display/OLV direct activation, semantics and reporting",
+        "source_url": "https://www.viantinc.com/company/news/press-releases/cognitiv-partners-with-viant-as-first-dsp-to-offer-its-deep-learning-contextual-targeting/",
+        "event_change": "Direct activation inside Viant replaces Deal ID setup for these segments.",
+        "affected_workflow": "Contextual media activation and evaluation.",
+        "specific_decision": "在相同Display或OLV條件建立小額比較，抽查頁面語氣與排除類別，保留對照組。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Display/OLV scope and removal of Deal IDs determine campaign setup and test design.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-12-14T07:09:57+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-14-triton-agentic",
+      "title_zh": "Triton推出TAP Agentic，音訊直購保留交易及素材批准",
+      "source_story_url": "https://www.tritondigital.com/resources/audio-insights-and-news/triton-digital-launches-tap-agentic-becoming-first-audio-ad-server-to-bring-adcp-to-publishers",
+      "published_article_url": "https://www.tritondigital.com/resources/audio-insights-and-news/triton-digital-launches-tap-agentic-becoming-first-audio-ad-server-to-bring-adcp-to-publishers",
+      "source_date_display": "12月10日",
+      "event_date": "2026-12-10",
+      "first_published_date": "2026-12-10",
+      "source_documents": [
+        {
+          "url": "https://www.tritondigital.com/resources/audio-insights-and-news/triton-digital-launches-tap-agentic-becoming-first-audio-ad-server-to-bring-adcp-to-publishers",
+          "publisher": "Triton Digital",
+          "evidence_locator": "Release L65–72: managed seller agent, AdCP, UI, approval controls",
+          "source_publication_date": "2026-12-10",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:09:57+08:00",
+          "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+          "limitations": "Vendor announcement; October pilot is historical, not a new December campaign result. No revenue or speed outcome generalized."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "12月10日推出TAP Agentic，由Triton管理賣方代理。",
+          "evidence_locator": "Original source lines L65–66,71",
+          "support_url": "https://www.tritondigital.com/resources/audio-insights-and-news/triton-digital-launches-tap-agentic-becoming-first-audio-ad-server-to-bring-adcp-to-publishers",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement; October pilot is historical, not a new December campaign result. No revenue or speed outcome generalized."
+        },
+        {
+          "claim_zh": "採AdCP，涵蓋商品探索、交易建立、素材提交與報告。",
+          "evidence_locator": "Original source lines L66–68",
+          "support_url": "https://www.tritondigital.com/resources/audio-insights-and-news/triton-digital-launches-tap-agentic-becoming-first-audio-ad-server-to-bring-adcp-to-publishers",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement; October pilot is historical, not a new December campaign result. No revenue or speed outcome generalized."
+        },
+        {
+          "claim_zh": "新增出版社交易介面；媒體交易及素材均須批准才能投放。",
+          "evidence_locator": "Original source lines L69–71",
+          "support_url": "https://www.tritondigital.com/resources/audio-insights-and-news/triton-digital-launches-tap-agentic-becoming-first-audio-ad-server-to-bring-adcp-to-publishers",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement; October pilot is historical, not a new December campaign result. No revenue or speed outcome generalized."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "12月10日推出TAP Agentic，由Triton管理賣方代理。",
+          "evidence_locator": "Original source lines L65–66,71",
+          "support_url": "https://www.tritondigital.com/resources/audio-insights-and-news/triton-digital-launches-tap-agentic-becoming-first-audio-ad-server-to-bring-adcp-to-publishers",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement; October pilot is historical, not a new December campaign result. No revenue or speed outcome generalized."
+        },
+        {
+          "claim_zh": "採AdCP，涵蓋商品探索、交易建立、素材提交與報告。",
+          "evidence_locator": "Original source lines L66–68",
+          "support_url": "https://www.tritondigital.com/resources/audio-insights-and-news/triton-digital-launches-tap-agentic-becoming-first-audio-ad-server-to-bring-adcp-to-publishers",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement; October pilot is historical, not a new December campaign result. No revenue or speed outcome generalized."
+        },
+        {
+          "claim_zh": "新增出版社交易介面；媒體交易及素材均須批准才能投放。",
+          "evidence_locator": "Original source lines L69–71",
+          "support_url": "https://www.tritondigital.com/resources/audio-insights-and-news/triton-digital-launches-tap-agentic-becoming-first-audio-ad-server-to-bring-adcp-to-publishers",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Vendor announcement; October pilot is historical, not a new December campaign result. No revenue or speed outcome generalized."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-14T07:09:57+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+        "second_pass_accessed_at_hkt": "2026-12-14T07:09:57+08:00",
+        "source_reopen_reference": [
+          "turn727099340view2",
+          "turn346047038view2"
+        ],
+        "finding": "Reopening distinguishes December publisher offering/UI from October seller-agent pilot. Both media buy and creative need publisher approval; agentic does not mean uncontrolled buying."
+      },
+      "review_notes": "Reopening distinguishes December publisher offering/UI from October seller-agent pilot. Both media buy and creative need publisher approval; agentic does not mean uncontrolled buying.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 27,
+        "business_impact": 23,
+        "actionability": 18,
+        "market_relevance": 14,
+        "novelty": 8,
+        "total": 90
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "AdCP seller agent exposes audio inventory to AI buying agents.",
+        "source_locator": "Release L65–72: managed seller agent, AdCP, UI, approval controls",
+        "source_url": "https://www.tritondigital.com/resources/audio-insights-and-news/triton-digital-launches-tap-agentic-becoming-first-audio-ad-server-to-bring-adcp-to-publishers",
+        "event_change": "Managed TAP Agentic offering and publisher interface.",
+        "affected_workflow": "Audio direct-deal discovery, approval and delivery reporting.",
+        "specific_decision": "列出可交易買方、價格底線及交易／素材批准人，試走一次拒批與修改流程。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Publisher buyer/pricing controls and separate media/creative approvals define the approval matrix.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-12-14T07:09:57+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-14-dnb-gemini",
+      "title_zh": "D&B把企業圖譜接進Gemini，新增帳戶策略與通話準備技能",
+      "source_story_url": "https://www.dnb.com/en-us/newsroom/press-releases/dnb-launches-growth-plugin-for-google-cloud-gemini-agents.html",
+      "published_article_url": "https://www.dnb.com/en-us/newsroom/press-releases/dnb-launches-growth-plugin-for-google-cloud-gemini-agents.html",
+      "source_date_display": "12月9日",
+      "event_date": "2026-12-09",
+      "first_published_date": "2026-12-09",
+      "source_documents": [
+        {
+          "url": "https://www.dnb.com/en-us/newsroom/press-releases/dnb-launches-growth-plugin-for-google-cloud-gemini-agents.html",
+          "publisher": "Dun & Bradstreet",
+          "evidence_locator": "Release L25–32: MCP, graph data, account/call skills, availability",
+          "source_publication_date": "2026-12-09",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:09:57+08:00",
+          "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+          "limitations": "Supplier announcement; availability does not establish included licensing, free access or independently measured revenue improvement."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "12月9日公布MCP插件，連接D&B Commercial Graph。",
+          "evidence_locator": "Source line L25",
+          "support_url": "https://www.dnb.com/en-us/newsroom/press-releases/dnb-launches-growth-plugin-for-google-cloud-gemini-agents.html",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement; availability does not establish included licensing, free access or independently measured revenue improvement."
+        },
+        {
+          "claim_zh": "提供Account Playbook與Call Prep兩項技能，簡報附底層來源連結。",
+          "evidence_locator": "Original source lines L26–27",
+          "support_url": "https://www.dnb.com/en-us/newsroom/press-releases/dnb-launches-growth-plugin-for-google-cloud-gemini-agents.html",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement; availability does not establish included licensing, free access or independently measured revenue improvement."
+        },
+        {
+          "claim_zh": "可用自然語言篩選企業與聯絡人，已上架Google Cloud Marketplace。",
+          "evidence_locator": "Original source lines L31–32",
+          "support_url": "https://www.dnb.com/en-us/newsroom/press-releases/dnb-launches-growth-plugin-for-google-cloud-gemini-agents.html",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement; availability does not establish included licensing, free access or independently measured revenue improvement."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "12月9日公布MCP插件，連接D&B Commercial Graph。",
+          "evidence_locator": "Source line L25",
+          "support_url": "https://www.dnb.com/en-us/newsroom/press-releases/dnb-launches-growth-plugin-for-google-cloud-gemini-agents.html",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement; availability does not establish included licensing, free access or independently measured revenue improvement."
+        },
+        {
+          "claim_zh": "提供Account Playbook與Call Prep兩項技能，簡報附底層來源連結。",
+          "evidence_locator": "Original source lines L26–27",
+          "support_url": "https://www.dnb.com/en-us/newsroom/press-releases/dnb-launches-growth-plugin-for-google-cloud-gemini-agents.html",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement; availability does not establish included licensing, free access or independently measured revenue improvement."
+        },
+        {
+          "claim_zh": "可用自然語言篩選企業與聯絡人，已上架Google Cloud Marketplace。",
+          "evidence_locator": "Original source lines L31–32",
+          "support_url": "https://www.dnb.com/en-us/newsroom/press-releases/dnb-launches-growth-plugin-for-google-cloud-gemini-agents.html",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement; availability does not establish included licensing, free access or independently measured revenue improvement."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-14T07:09:57+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+        "second_pass_accessed_at_hkt": "2026-12-14T07:09:57+08:00",
+        "source_reopen_reference": [
+          "turn537731546view0",
+          "turn346047038view0"
+        ],
+        "finding": "Reopened official release. Confirmed live Marketplace listing and two named skills; do not infer pricing or universal access. Source-linked briefs are a mechanism, not verified sales lift."
+      },
+      "review_notes": "Reopened official release. Confirmed live Marketplace listing and two named skills; do not infer pricing or universal access. Source-linked briefs are a mechanism, not verified sales lift.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 27,
+        "business_impact": 23,
+        "actionability": 18,
+        "market_relevance": 14,
+        "novelty": 8,
+        "total": 90
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "MCP connects D&B business graph to Gemini agent.",
+        "source_locator": "Release L25–32: MCP, graph data, account/call skills, availability",
+        "source_url": "https://www.dnb.com/en-us/newsroom/press-releases/dnb-launches-growth-plugin-for-google-cloud-gemini-agents.html",
+        "event_change": "New Gemini plugin adds graph-backed account and call preparation.",
+        "affected_workflow": "B2B account research and seller handoffs.",
+        "specific_decision": "挑一組同名或跨國企業，檢查配對、企業關係及簡報來源，並確認授權費用。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Company matching and source-linked call/account skills require entity-resolution checks specific to this plugin.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-12-14T07:09:57+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-14-claude-tag",
+      "title_zh": "Claude Tag在Slack正式提供，團隊須先設定搜尋與用量邊界",
+      "source_story_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "published_article_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "source_date_display": "12月8日",
+      "event_date": "2026-12-08",
+      "first_published_date": "2026-12-08",
+      "source_documents": [
+        {
+          "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+          "publisher": "Anthropic",
+          "evidence_locator": "Article L29–45 GA/new controls; L48,59–69 permissions, billing, restrictions",
+          "source_publication_date": "2026-12-08",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:12:35+08:00",
+          "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+          "limitations": "Supplier announcement. Team/Enterprise only; Tag API beta. No data residency; incompatible with ZDR/customer-managed keys/HIPAA configuration. No claimed customer performance reproduced."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "12月8日宣布Claude Tag在Slack正式提供，Team及Enterprise可用。",
+          "evidence_locator": "Original source lines L29,42,68",
+          "support_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement. Team/Enterprise only; Tag API beta. No data residency; incompatible with ZDR/customer-managed keys/HIPAA configuration. No claimed customer performance reproduced."
+        },
+        {
+          "claim_zh": "可設為只在@提及時回應，預設可搜尋未加入的公開頻道且Owner可限制。",
+          "evidence_locator": "Original source lines L48,61",
+          "support_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement. Team/Enterprise only; Tag API beta. No data residency; incompatible with ZDR/customer-managed keys/HIPAA configuration. No claimed customer performance reproduced."
+        },
+        {
+          "claim_zh": "頻道／群組按用量計費；不支援資料駐留及特定受規管設定。",
+          "evidence_locator": "Original source lines L63,69",
+          "support_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement. Team/Enterprise only; Tag API beta. No data residency; incompatible with ZDR/customer-managed keys/HIPAA configuration. No claimed customer performance reproduced."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "12月8日宣布Claude Tag在Slack正式提供，Team及Enterprise可用。",
+          "evidence_locator": "Original source lines L29,42,68",
+          "support_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement. Team/Enterprise only; Tag API beta. No data residency; incompatible with ZDR/customer-managed keys/HIPAA configuration. No claimed customer performance reproduced."
+        },
+        {
+          "claim_zh": "可設為只在@提及時回應，預設可搜尋未加入的公開頻道且Owner可限制。",
+          "evidence_locator": "Original source lines L48,61",
+          "support_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement. Team/Enterprise only; Tag API beta. No data residency; incompatible with ZDR/customer-managed keys/HIPAA configuration. No claimed customer performance reproduced."
+        },
+        {
+          "claim_zh": "頻道／群組按用量計費；不支援資料駐留及特定受規管設定。",
+          "evidence_locator": "Original source lines L63,69",
+          "support_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement. Team/Enterprise only; Tag API beta. No data residency; incompatible with ZDR/customer-managed keys/HIPAA configuration. No claimed customer performance reproduced."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-14T07:12:35+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+        "second_pass_accessed_at_hkt": "2026-12-14T07:12:35+08:00",
+        "source_reopen_reference": [
+          "turn601828628view0",
+          "turn455790317view3"
+        ],
+        "finding": "Reopened admin and access paragraphs. GA is new stage from June beta. Public-channel search default and usage billing require explicit controls; API remains beta and regulated configurations excluded."
+      },
+      "review_notes": "Reopened admin and access paragraphs. GA is new stage from June beta. Public-channel search default and usage billing require explicit controls; API remains beta and regulated configurations excluded.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 26,
+        "business_impact": 22,
+        "actionability": 18,
+        "market_relevance": 13,
+        "novelty": 9,
+        "total": 88
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Shared Slack agent acts on channel context and connected business tools.",
+        "source_locator": "Article L29–45 GA/new controls; L48,59–69 permissions, billing, restrictions",
+        "source_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+        "event_change": "Claude Tag GA adds connectors, group DMs and admin controls.",
+        "affected_workflow": "Collaborative request triage, campaign/support handoffs in Slack.",
+        "specific_decision": "先選一個低敏感度頻道，設@提及模式、用量上限，核對服務帳戶與個人操作的稽核身份。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Mention-only mode, public-channel search and service/member audit identities determine safe shared workflow scope.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-12-14T07:12:35+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-14-knorex-trials",
+      "title_zh": "KNOREX公布五客戶試用廣告MCP，全面開放仍屬計劃",
+      "source_story_url": "https://rss.globenewswire.com/news-release/2026/12/11/3419956/0/en/knorex-announces-five-customers-trialing-its-mcp-server-for-agentic-ai-advertising.html",
+      "published_article_url": "https://rss.globenewswire.com/news-release/2026/12/11/3419956/0/en/knorex-announces-five-customers-trialing-its-mcp-server-for-agentic-ai-advertising.html",
+      "source_date_display": "12月11日",
+      "event_date": "2026-12-11",
+      "first_published_date": "2026-12-11",
+      "source_documents": [
+        {
+          "url": "https://rss.globenewswire.com/news-release/2026/12/11/3419956/0/en/knorex-announces-five-customers-trialing-its-mcp-server-for-agentic-ai-advertising.html",
+          "publisher": "KNOREX / GlobeNewswire",
+          "evidence_locator": "Issuer release L55–80: five trials, September origin, channels and future expansion",
+          "source_publication_date": "2026-12-11",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:09:58+08:00",
+          "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+          "limitations": "Company-issued release distributed by GlobeNewswire. Five trials, not proven successful deployments or general availability. MCP server originally launched September. No names or comparative performance disclosed."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "12月11日公布五名客戶正試用MCP server，原系統9月推出。",
+          "evidence_locator": "Original source lines L55–58",
+          "support_url": "https://rss.globenewswire.com/news-release/2026/12/11/3419956/0/en/knorex-announces-five-customers-trialing-its-mcp-server-for-agentic-ai-advertising.html",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Company-issued release distributed by GlobeNewswire. Five trials, not proven successful deployments or general availability. MCP server originally launched September. No names or comparative performance disclosed."
+        },
+        {
+          "claim_zh": "試用連接客戶自有代理，涵蓋Google Ads、Meta及程式化廣告。",
+          "evidence_locator": "Original source lines L59,65–67",
+          "support_url": "https://rss.globenewswire.com/news-release/2026/12/11/3419956/0/en/knorex-announces-five-customers-trialing-its-mcp-server-for-agentic-ai-advertising.html",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Company-issued release distributed by GlobeNewswire. Five trials, not proven successful deployments or general availability. MCP server originally launched September. No names or comparative performance disclosed."
+        },
+        {
+          "claim_zh": "完成初期試用後才計劃擴大到客戶及相容第三方AI平台。",
+          "evidence_locator": "Original source lines L61,80",
+          "support_url": "https://rss.globenewswire.com/news-release/2026/12/11/3419956/0/en/knorex-announces-five-customers-trialing-its-mcp-server-for-agentic-ai-advertising.html",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Company-issued release distributed by GlobeNewswire. Five trials, not proven successful deployments or general availability. MCP server originally launched September. No names or comparative performance disclosed."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "12月11日公布五名客戶正試用MCP server，原系統9月推出。",
+          "evidence_locator": "Original source lines L55–58",
+          "support_url": "https://rss.globenewswire.com/news-release/2026/12/11/3419956/0/en/knorex-announces-five-customers-trialing-its-mcp-server-for-agentic-ai-advertising.html",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Company-issued release distributed by GlobeNewswire. Five trials, not proven successful deployments or general availability. MCP server originally launched September. No names or comparative performance disclosed."
+        },
+        {
+          "claim_zh": "試用連接客戶自有代理，涵蓋Google Ads、Meta及程式化廣告。",
+          "evidence_locator": "Original source lines L59,65–67",
+          "support_url": "https://rss.globenewswire.com/news-release/2026/12/11/3419956/0/en/knorex-announces-five-customers-trialing-its-mcp-server-for-agentic-ai-advertising.html",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Company-issued release distributed by GlobeNewswire. Five trials, not proven successful deployments or general availability. MCP server originally launched September. No names or comparative performance disclosed."
+        },
+        {
+          "claim_zh": "完成初期試用後才計劃擴大到客戶及相容第三方AI平台。",
+          "evidence_locator": "Original source lines L61,80",
+          "support_url": "https://rss.globenewswire.com/news-release/2026/12/11/3419956/0/en/knorex-announces-five-customers-trialing-its-mcp-server-for-agentic-ai-advertising.html",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Company-issued release distributed by GlobeNewswire. Five trials, not proven successful deployments or general availability. MCP server originally launched September. No names or comparative performance disclosed."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-14T07:09:58+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+        "second_pass_accessed_at_hkt": "2026-12-14T07:09:58+08:00",
+        "source_reopen_reference": [
+          "turn727099340view3",
+          "turn346047038view3"
+        ],
+        "finding": "Reopened and separated new five-customer trial milestone from September launch. Broad access including Claude/ChatGPT remains planned; no trial success or financial outcome claimed."
+      },
+      "review_notes": "Reopened and separated new five-customer trial milestone from September launch. Broad access including Claude/ChatGPT remains planned; no trial success or financial outcome claimed.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 26,
+        "business_impact": 21,
+        "actionability": 17,
+        "market_relevance": 13,
+        "novelty": 8,
+        "total": 85
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Customer-owned AI agents connect through MCP to advertising execution.",
+        "source_locator": "Issuer release L55–80: five trials, September origin, channels and future expansion",
+        "source_url": "https://rss.globenewswire.com/news-release/2026/12/11/3419956/0/en/knorex-announces-five-customers-trialing-its-mcp-server-for-agentic-ai-advertising.html",
+        "event_change": "Five customers commenced trials of existing MCP server.",
+        "affected_workflow": "Audience planning to activation across Google Ads, Meta and programmatic.",
+        "specific_decision": "向供應商索取試用權限及復原機制，逐項列出代理可建立、修改與停止的廣告操作。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Customer-owned agents and cross-channel write actions require a test of budget and authorization boundaries.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-12-14T07:09:58+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Monitor"
+    },
+    {
+      "story_id": "2026-12-14-nano-banana3",
+      "title_zh": "Nano Banana 3加入物件分層與透明背景，SVG限指定入口",
+      "source_story_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "published_article_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source_date_display": "12月8日",
+      "event_date": "2026-12-08",
+      "first_published_date": "2026-12-08",
+      "source_documents": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "publisher": "Google",
+          "evidence_locator": "Article L218 date; L271 update; L275–294 object/layer/SVG; L332–336 rollout",
+          "source_publication_date": "2026-12-08",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:12:35+08:00",
+          "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+          "limitations": "Supplier capabilities and demos, no independent pixel-preservation test. Features differ by product; SVG specifically API/Flow. Paid API access, subscription/rollout limits apply. No native 8K claim."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "12月8日公布，12月9日更新，提供物件局部編輯與分層。",
+          "evidence_locator": "L218,271,279–282",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier capabilities and demos, no independent pixel-preservation test. Features differ by product; SVG specifically API/Flow. Paid API access, subscription/rollout limits apply. No native 8K claim."
+        },
+        {
+          "claim_zh": "可用色碼改色及透明背景；API或Flow可要求SVG可編輯文字。",
+          "evidence_locator": "Original source lines L285–294",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier capabilities and demos, no independent pixel-preservation test. Features differ by product; SVG specifically API/Flow. Paid API access, subscription/rollout limits apply. No native 8K claim."
+        },
+        {
+          "claim_zh": "功能因產品而異，API開發入口為付費層。",
+          "evidence_locator": "Original source lines L275,335",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier capabilities and demos, no independent pixel-preservation test. Features differ by product; SVG specifically API/Flow. Paid API access, subscription/rollout limits apply. No native 8K claim."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "12月8日公布，12月9日更新，提供物件局部編輯與分層。",
+          "evidence_locator": "L218,271,279–282",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier capabilities and demos, no independent pixel-preservation test. Features differ by product; SVG specifically API/Flow. Paid API access, subscription/rollout limits apply. No native 8K claim."
+        },
+        {
+          "claim_zh": "可用色碼改色及透明背景；API或Flow可要求SVG可編輯文字。",
+          "evidence_locator": "Original source lines L285–294",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier capabilities and demos, no independent pixel-preservation test. Features differ by product; SVG specifically API/Flow. Paid API access, subscription/rollout limits apply. No native 8K claim."
+        },
+        {
+          "claim_zh": "功能因產品而異，API開發入口為付費層。",
+          "evidence_locator": "Original source lines L275,335",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier capabilities and demos, no independent pixel-preservation test. Features differ by product; SVG specifically API/Flow. Paid API access, subscription/rollout limits apply. No native 8K claim."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-14T07:12:35+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+        "second_pass_accessed_at_hkt": "2026-12-14T07:12:35+08:00",
+        "source_reopen_reference": [
+          "turn370658497view1",
+          "turn679855799view1",
+          "turn601828628view1"
+        ],
+        "finding": "Second pass retains December 8 publication with December 9 update. SVG is API/Flow-specific and developer route paid; 8K is upscaling rather than native output. Avoid guaranteed unchanged pixels."
+      },
+      "review_notes": "Second pass retains December 8 publication with December 9 update. SVG is API/Flow-specific and developer route paid; 8K is upscaling rather than native output. Avoid guaranteed unchanged pixels.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 29,
+        "business_impact": 24,
+        "actionability": 19,
+        "market_relevance": 14,
+        "novelty": 9,
+        "total": 95
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "New image model offers object edits, layering and editable SVG routes.",
+        "source_locator": "Article L218 date; L271 update; L275–294 object/layer/SVG; L332–336 rollout",
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "event_change": "Nano Banana 3 adds granular editing and transparent output.",
+        "affected_workflow": "Brand asset revisions and localized design handoff.",
+        "specific_decision": "以同一品牌圖測試局部改字、改色與SVG匯出，檢查文字、圖層及未指定區域。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "SVG product route and layer/text editability specifically determine handoff format and acceptance checks.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-12-14T07:12:35+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-14-canva-cora",
+      "title_zh": "Canva Cora以整個專案產生可編輯設計，先確認方案範圍",
+      "source_story_url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+      "published_article_url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+      "source_date_display": "12月8日",
+      "event_date": "2026-12-08",
+      "first_published_date": "2026-12-08",
+      "source_documents": [
+        {
+          "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+          "publisher": "Canva",
+          "evidence_locator": "Official newsroom dated index; article L44–57 design format and project agent; L66 context; L83 Free/Pro",
+          "source_publication_date": "2026-12-08",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:12:35+08:00",
+          "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+          "limitations": "Official article inconsistent: introduction L36 includes Business, rollout L83 confirms only Free/Pro and more plans coming. Report common confirmed scope only; other plans require clarification. Supplier examples and up-to-95% infrastructure saving not customer ROI."
+        },
+        {
+          "url": "https://www.canva.com/newsroom/news/",
+          "publisher": "Canva",
+          "source_publication_date": "2026-12-08",
+          "evidence_locator": "Dated official newsroom listing retrieved in turn565040631search0; Cora entry dated December 8",
+          "limitations": "Rendered index omits date in text extraction; indexed official listing explicitly dates entry.",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:12:35+08:00",
+          "access_method": "Original supporting source inspected"
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Canva官方新聞列表將Cora公告列為12月8日。",
+          "evidence_locator": "Official newsroom Cora dated entry",
+          "support_url": "https://www.canva.com/newsroom/news/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Official article inconsistent: introduction L36 includes Business, rollout L83 confirms only Free/Pro and more plans coming. Report common confirmed scope only; other plans require clarification. Supplier examples and up-to-95% infrastructure saving not customer ROI."
+        },
+        {
+          "claim_zh": "單一代理可處理整個專案，輸出為可修改Canva設計。",
+          "evidence_locator": "Original source lines L44–56",
+          "support_url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Official article inconsistent: introduction L36 includes Business, rollout L83 confirms only Free/Pro and more plans coming. Report common confirmed scope only; other plans require clarification. Supplier examples and up-to-95% infrastructure saving not customer ROI."
+        },
+        {
+          "claim_zh": "可結合Brand Kit及已連接應用背景；Free與Pro全球提供。",
+          "evidence_locator": "Original source lines L66,83",
+          "support_url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Official article inconsistent: introduction L36 includes Business, rollout L83 confirms only Free/Pro and more plans coming. Report common confirmed scope only; other plans require clarification. Supplier examples and up-to-95% infrastructure saving not customer ROI."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Canva官方新聞列表將Cora公告列為12月8日。",
+          "evidence_locator": "Official newsroom Cora dated entry",
+          "support_url": "https://www.canva.com/newsroom/news/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Official article inconsistent: introduction L36 includes Business, rollout L83 confirms only Free/Pro and more plans coming. Report common confirmed scope only; other plans require clarification. Supplier examples and up-to-95% infrastructure saving not customer ROI."
+        },
+        {
+          "claim_zh": "單一代理可處理整個專案，輸出為可修改Canva設計。",
+          "evidence_locator": "Original source lines L44–56",
+          "support_url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Official article inconsistent: introduction L36 includes Business, rollout L83 confirms only Free/Pro and more plans coming. Report common confirmed scope only; other plans require clarification. Supplier examples and up-to-95% infrastructure saving not customer ROI."
+        },
+        {
+          "claim_zh": "可結合Brand Kit及已連接應用背景；Free與Pro全球提供。",
+          "evidence_locator": "Original source lines L66,83",
+          "support_url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Official article inconsistent: introduction L36 includes Business, rollout L83 confirms only Free/Pro and more plans coming. Report common confirmed scope only; other plans require clarification. Supplier examples and up-to-95% infrastructure saving not customer ROI."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-14T07:12:35+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+        "second_pass_accessed_at_hkt": "2026-12-14T07:12:35+08:00",
+        "source_reopen_reference": [
+          "turn626174872view0",
+          "turn621846944view2",
+          "turn679855799view2",
+          "turn602905551view1"
+        ],
+        "finding": "Reopened article and official dated newsroom listing. Kept Free/Pro common to both contradictory plan paragraphs, held Business claim. Editable Canva format is mechanism; omit anonymous campaign outcome and infrastructure cost percentage."
+      },
+      "review_notes": "Reopened article and official dated newsroom listing. Kept Free/Pro common to both contradictory plan paragraphs, held Business claim. Editable Canva format is mechanism; omit anonymous campaign outcome and infrastructure cost percentage.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 29,
+        "business_impact": 24,
+        "actionability": 19,
+        "market_relevance": 14,
+        "novelty": 9,
+        "total": 95
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Creative agent works natively in Canva Design Format using brand/context.",
+        "source_locator": "Official newsroom dated index; article L44–57 design format and project agent; L66 context; L83 Free/Pro",
+        "source_url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+        "event_change": "Cora moves from task agents to whole-project editable creative work.",
+        "affected_workflow": "Campaign planning and editable multi-format asset assembly.",
+        "specific_decision": "選一個不含機密資料的brief，檢查社交圖與簡報是否可逐項修改，並查明帳戶可用層級。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Editable Canva objects, Brand Kit and connection permissions shape review rather than judging a flattened image.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-12-14T07:12:35+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-14-flux31-video",
+      "title_zh": "FLUX 3.1 Video正式提供，單次混合最多八項圖像影音參考",
+      "source_story_url": "https://docs.bfl.ml/release-notes",
+      "published_article_url": "https://docs.bfl.ml/release-notes",
+      "source_date_display": "12月9日",
+      "event_date": "2026-12-09",
+      "first_published_date": "2026-12-09",
+      "source_documents": [
+        {
+          "url": "https://docs.bfl.ml/release-notes",
+          "publisher": "Black Forest Labs",
+          "evidence_locator": "Release notes December 9 L23–41: GA, 1–8 references, edit modes and billing",
+          "source_publication_date": "2026-12-09",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:12:36+08:00",
+          "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+          "limitations": "Supplier release notes; no independent consistency test. Video distinct from December 3 Image release. Per-output-second rates differ by mode/workflow/resolution and promotional discounts are temporary; no price quoted."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "12月9日FLUX 3.1 Video正式提供，支援同步音訊與影片編輯。",
+          "evidence_locator": "Original source lines L23–27",
+          "support_url": "https://docs.bfl.ml/release-notes",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier release notes; no independent consistency test. Video distinct from December 3 Image release. Per-output-second rates differ by mode/workflow/resolution and promotional discounts are temporary; no price quoted."
+        },
+        {
+          "claim_zh": "Omni Reference每次共1至8項參考，可混合圖像、影片與音軌。",
+          "evidence_locator": "Source line L29",
+          "support_url": "https://docs.bfl.ml/release-notes",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier release notes; no independent consistency test. Video distinct from December 3 Image release. Per-output-second rates differ by mode/workflow/resolution and promotional discounts are temporary; no price quoted."
+        },
+        {
+          "claim_zh": "提供quality及fast模式；按輸出秒數、流程及解像度計費。",
+          "evidence_locator": "Original source lines L31,35–41",
+          "support_url": "https://docs.bfl.ml/release-notes",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier release notes; no independent consistency test. Video distinct from December 3 Image release. Per-output-second rates differ by mode/workflow/resolution and promotional discounts are temporary; no price quoted."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "12月9日FLUX 3.1 Video正式提供，支援同步音訊與影片編輯。",
+          "evidence_locator": "Original source lines L23–27",
+          "support_url": "https://docs.bfl.ml/release-notes",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier release notes; no independent consistency test. Video distinct from December 3 Image release. Per-output-second rates differ by mode/workflow/resolution and promotional discounts are temporary; no price quoted."
+        },
+        {
+          "claim_zh": "Omni Reference每次共1至8項參考，可混合圖像、影片與音軌。",
+          "evidence_locator": "Source line L29",
+          "support_url": "https://docs.bfl.ml/release-notes",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier release notes; no independent consistency test. Video distinct from December 3 Image release. Per-output-second rates differ by mode/workflow/resolution and promotional discounts are temporary; no price quoted."
+        },
+        {
+          "claim_zh": "提供quality及fast模式；按輸出秒數、流程及解像度計費。",
+          "evidence_locator": "Original source lines L31,35–41",
+          "support_url": "https://docs.bfl.ml/release-notes",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier release notes; no independent consistency test. Video distinct from December 3 Image release. Per-output-second rates differ by mode/workflow/resolution and promotional discounts are temporary; no price quoted."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-14T07:12:36+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+        "second_pass_accessed_at_hkt": "2026-12-14T07:12:36+08:00",
+        "source_reopen_reference": [
+          "turn621846944view1",
+          "turn602905551view2"
+        ],
+        "finding": "Reopened December 9 section. Mixed references total eight, not eight per modality; video release distinct from old Image story. Omit promotional dates/rates and untested consistency guarantees."
+      },
+      "review_notes": "Reopened December 9 section. Mixed references total eight, not eight per modality; video release distinct from old Image story. Omit promotional dates/rates and untested consistency guarantees.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 27,
+        "business_impact": 23,
+        "actionability": 18,
+        "market_relevance": 14,
+        "novelty": 8,
+        "total": 90
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Generative video and editing with mixed visual/audio references.",
+        "source_locator": "Release notes December 9 L23–41: GA, 1–8 references, edit modes and billing",
+        "source_url": "https://docs.bfl.ml/release-notes",
+        "event_change": "FLUX 3.1 Video GA with Omni Reference and unified clip editing.",
+        "affected_workflow": "Short-form video variants and product/voice continuity review.",
+        "specific_decision": "用已獲授權的產品圖、片段及音軌測一組版本，逐鏡核對產品、聲音與字幕一致性。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Eight total mixed references and quality/fast modes determine asset packaging and cost review.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-12-14T07:12:36+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-14-google-transcribe",
+      "title_zh": "Gemini Transcribe新增長錄音及詞表控制，八人分離有限制",
+      "source_story_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "published_article_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source_date_display": "12月10日",
+      "event_date": "2026-12-10",
+      "first_published_date": "2026-12-10",
+      "source_documents": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "publisher": "Google",
+          "evidence_locator": "Article L218,253–255: date, streaming/batch, duration; L285–300 glossary/speakers/access",
+          "source_publication_date": "2026-12-10",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:12:36+08:00",
+          "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+          "limitations": "Supplier announcement/benchmarks; no independent accent/noise test. Eight-speaker separation applies only to recordings under15 minutes, not all8-hour files. No assumed Cantonese or regulatory compliance."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "12月10日公布Live與batch兩個模型，可從API與AI Studio使用。",
+          "evidence_locator": "L218,253–255,299",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement/benchmarks; no independent accent/noise test. Eight-speaker separation applies only to recordings under15 minutes, not all8-hour files. No assumed Cantonese or regulatory compliance."
+        },
+        {
+          "claim_zh": "batch可處理最長8小時音訊及逐詞時間戳。",
+          "evidence_locator": "Original source lines L255,281",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement/benchmarks; no independent accent/noise test. Eight-speaker separation applies only to recordings under15 minutes, not all8-hour files. No assumed Cantonese or regulatory compliance."
+        },
+        {
+          "claim_zh": "兩者最多1000個自訂詞；batch八人辨識限少於15分鐘錄音。",
+          "evidence_locator": "Original source lines L285,289",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement/benchmarks; no independent accent/noise test. Eight-speaker separation applies only to recordings under15 minutes, not all8-hour files. No assumed Cantonese or regulatory compliance."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "12月10日公布Live與batch兩個模型，可從API與AI Studio使用。",
+          "evidence_locator": "L218,253–255,299",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement/benchmarks; no independent accent/noise test. Eight-speaker separation applies only to recordings under15 minutes, not all8-hour files. No assumed Cantonese or regulatory compliance."
+        },
+        {
+          "claim_zh": "batch可處理最長8小時音訊及逐詞時間戳。",
+          "evidence_locator": "Original source lines L255,281",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement/benchmarks; no independent accent/noise test. Eight-speaker separation applies only to recordings under15 minutes, not all8-hour files. No assumed Cantonese or regulatory compliance."
+        },
+        {
+          "claim_zh": "兩者最多1000個自訂詞；batch八人辨識限少於15分鐘錄音。",
+          "evidence_locator": "Original source lines L285,289",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Supplier announcement/benchmarks; no independent accent/noise test. Eight-speaker separation applies only to recordings under15 minutes, not all8-hour files. No assumed Cantonese or regulatory compliance."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-14T07:12:36+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+        "second_pass_accessed_at_hkt": "2026-12-14T07:12:36+08:00",
+        "source_reopen_reference": [
+          "turn679855799view0",
+          "turn602905551view3"
+        ],
+        "finding": "Reopened numeric scope: batch8 hours but8speaker diarization under15min only. Both support up1000 custom terms; API/Studio available. Omit benchmark ranking and general accuracy guarantees."
+      },
+      "review_notes": "Reopened numeric scope: batch8 hours but8speaker diarization under15min only. Both support up1000 custom terms; API/Studio available. Omit benchmark ranking and general accuracy guarantees.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 27,
+        "business_impact": 22,
+        "actionability": 18,
+        "market_relevance": 13,
+        "novelty": 9,
+        "total": 89
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "New streaming and batch speech-recognition models.",
+        "source_locator": "Article L218,253–255: date, streaming/batch, duration; L285–300 glossary/speakers/access",
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "event_change": "Transcribe Live1 and Transcribe1 add glossary and timestamp workflows.",
+        "affected_workflow": "Call capture, long-form content transcription and subtitle alignment.",
+        "specific_decision": "建立品牌與產品詞表，以短多人錄音及長單人錄音分別驗證時間戳和說話者標記。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Under15minute speaker cap versus8hour input and glossary biasing change chunking and evaluation.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-12-14T07:12:36+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-14-qwen-svg",
+      "title_zh": "Qwen-SVG公開研究文件，以程式碼統一圖像、文字與音訊",
+      "source_story_url": "https://github.com/QwenLM/Qwen-SVG",
+      "published_article_url": "https://github.com/QwenLM/Qwen-SVG",
+      "source_date_display": "12月8日",
+      "event_date": "2026-12-08",
+      "first_published_date": "2026-12-08",
+      "source_documents": [
+        {
+          "url": "https://github.com/QwenLM/Qwen-SVG",
+          "publisher": "Qwen team / GitHub",
+          "evidence_locator": "README L182–200 shared code/path/text/audio; repo file list L164–168; initial README commit4eb7735 December8 15:30UTC",
+          "source_publication_date": "2026-12-08",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:14:10+08:00",
+          "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+          "limitations": "Research documentation and examples, not released model weights or production API. Initial README commit dates artifact; repo and blog give no product availability. No rendering/product test performed."
+        },
+        {
+          "url": "https://github.com/QwenLM/Qwen-SVG/commit/4eb77353a098c43066a0969dde02e136a8b13632",
+          "publisher": "Qwen team / GitHub",
+          "source_publication_date": "2026-12-08",
+          "evidence_locator": "GitHub REST commits history: root commit Add the Qwen-SVG README,2026-12-08T15:30:11Z",
+          "limitations": "Artifact timestamp establishes README availability, not model weight release.",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:14:10+08:00",
+          "access_method": "Original supporting source inspected"
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "官方庫12月8日首次提交Qwen-SVG README。",
+          "evidence_locator": "Root README commit4eb77353a098c43066a0969dde02e136a8b13632",
+          "support_url": "https://github.com/QwenLM/Qwen-SVG/commit/4eb77353a098c43066a0969dde02e136a8b13632",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Research documentation and examples, not released model weights or production API. Initial README commit dates artifact; repo and blog give no product availability. No rendering/product test performed."
+        },
+        {
+          "claim_zh": "研究以程式碼表示圖像、動態、文字與音訊，音訊使用JavaScript解碼。",
+          "evidence_locator": "README L182–187",
+          "support_url": "https://github.com/QwenLM/Qwen-SVG",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Research documentation and examples, not released model weights or production API. Initial README commit dates artifact; repo and blog give no product availability. No rendering/product test performed."
+        },
+        {
+          "claim_zh": "文字可為可編輯text元素或字形path；庫提供研究報告及說明文件。",
+          "evidence_locator": "L164–168,198–200",
+          "support_url": "https://github.com/QwenLM/Qwen-SVG",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Research documentation and examples, not released model weights or production API. Initial README commit dates artifact; repo and blog give no product availability. No rendering/product test performed."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "官方庫12月8日首次提交Qwen-SVG README。",
+          "evidence_locator": "Root README commit4eb77353a098c43066a0969dde02e136a8b13632",
+          "support_url": "https://github.com/QwenLM/Qwen-SVG/commit/4eb77353a098c43066a0969dde02e136a8b13632",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Research documentation and examples, not released model weights or production API. Initial README commit dates artifact; repo and blog give no product availability. No rendering/product test performed."
+        },
+        {
+          "claim_zh": "研究以程式碼表示圖像、動態、文字與音訊，音訊使用JavaScript解碼。",
+          "evidence_locator": "README L182–187",
+          "support_url": "https://github.com/QwenLM/Qwen-SVG",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Research documentation and examples, not released model weights or production API. Initial README commit dates artifact; repo and blog give no product availability. No rendering/product test performed."
+        },
+        {
+          "claim_zh": "文字可為可編輯text元素或字形path；庫提供研究報告及說明文件。",
+          "evidence_locator": "L164–168,198–200",
+          "support_url": "https://github.com/QwenLM/Qwen-SVG",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Research documentation and examples, not released model weights or production API. Initial README commit dates artifact; repo and blog give no product availability. No rendering/product test performed."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-14T07:14:10+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+        "second_pass_accessed_at_hkt": "2026-12-14T07:14:10+08:00",
+        "source_reopen_reference": [
+          "turn601828628view3",
+          "turn455790317view2"
+        ],
+        "finding": "Reopened original README and inspected official repository commit history. Initial README December8 15:30UTC=23:30HKT. Current tree has report/readmes, no model weights. Editable text differs from outlined paths; no product launch asserted."
+      },
+      "review_notes": "Reopened original README and inspected official repository commit history. Initial README December8 15:30UTC=23:30HKT. Current tree has report/readmes, no model weights. Editable text differs from outlined paths; no product launch asserted.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 26,
+        "business_impact": 22,
+        "actionability": 17,
+        "market_relevance": 13,
+        "novelty": 9,
+        "total": 87
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Multimodal generation research represents vision, language and sound as explicit code.",
+        "source_locator": "README L182–200 shared code/path/text/audio; repo file list L164–168; initial README commit4eb7735 December8 15:30UTC",
+        "source_url": "https://github.com/QwenLM/Qwen-SVG",
+        "event_change": "Public Qwen-SVG research artifact proposes shared code representation.",
+        "affected_workflow": "Future editable asset and localized text handoffs.",
+        "specific_decision": "檢視研究文件中的文字元素與路徑差異，列出品牌修改及瀏覽器音訊播放需驗證的條件。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Text elements versus outlined paths and JavaScript audio decoding change editability and rendering requirements.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-12-14T07:14:10+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Monitor"
+    },
+    {
+      "story_id": "2026-12-14-zoominfo-lavender",
+      "title_zh": "ZoomInfo收購Lavender，計劃把AI電郵智能接進買方圖譜",
+      "source_story_url": "https://zoominfotechnologiesinc.gcs-web.com/news-releases/news-release-details/zoominfo-acquires-lavender-so-its-gtm-ai-agents-know-what-earns",
+      "published_article_url": "https://zoominfotechnologiesinc.gcs-web.com/news-releases/news-release-details/zoominfo-acquires-lavender-so-its-gtm-ai-agents-know-what-earns",
+      "source_date_display": "12月10日",
+      "event_date": "2026-12-10",
+      "first_published_date": "2026-12-10",
+      "source_documents": [
+        {
+          "url": "https://zoominfotechnologiesinc.gcs-web.com/news-releases/news-release-details/zoominfo-acquires-lavender-so-its-gtm-ai-agents-know-what-earns",
+          "publisher": "ZoomInfo",
+          "evidence_locator": "Issuer IR release L62–68 acquisition and planned integration; L90 team/product scope; L103 terms",
+          "source_publication_date": "2026-12-10",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-14T07:14:10+08:00",
+          "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+          "limitations": "Business Wire and Yahoo direct access failed; same issuer release read/reopened on official IR. Acquisition completed according to company; product integration is prospective. Vendor benchmark correlations not causal results and omitted."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "12月10日ZoomInfo宣布已收購Lavender。",
+          "evidence_locator": "Original source lines L62–67",
+          "support_url": "https://zoominfotechnologiesinc.gcs-web.com/news-releases/news-release-details/zoominfo-acquires-lavender-so-its-gtm-ai-agents-know-what-earns",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Business Wire and Yahoo direct access failed; same issuer release read/reopened on official IR. Acquisition completed according to company; product integration is prospective. Vendor benchmark correlations not causal results and omitted."
+        },
+        {
+          "claim_zh": "計劃把電郵智能接入GTM Context Graph、GTM One及GTM.ai。",
+          "evidence_locator": "Original source lines L68,90,95",
+          "support_url": "https://zoominfotechnologiesinc.gcs-web.com/news-releases/news-release-details/zoominfo-acquires-lavender-so-its-gtm-ai-agents-know-what-earns",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Business Wire and Yahoo direct access failed; same issuer release read/reopened on official IR. Acquisition completed according to company; product integration is prospective. Vendor benchmark correlations not causal results and omitted."
+        },
+        {
+          "claim_zh": "Lavender團隊已加入Agentic AI Platform團隊；交易條款未披露。",
+          "evidence_locator": "Original source lines L90,103",
+          "support_url": "https://zoominfotechnologiesinc.gcs-web.com/news-releases/news-release-details/zoominfo-acquires-lavender-so-its-gtm-ai-agents-know-what-earns",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Business Wire and Yahoo direct access failed; same issuer release read/reopened on official IR. Acquisition completed according to company; product integration is prospective. Vendor benchmark correlations not causal results and omitted."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "12月10日ZoomInfo宣布已收購Lavender。",
+          "evidence_locator": "Original source lines L62–67",
+          "support_url": "https://zoominfotechnologiesinc.gcs-web.com/news-releases/news-release-details/zoominfo-acquires-lavender-so-its-gtm-ai-agents-know-what-earns",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Business Wire and Yahoo direct access failed; same issuer release read/reopened on official IR. Acquisition completed according to company; product integration is prospective. Vendor benchmark correlations not causal results and omitted."
+        },
+        {
+          "claim_zh": "計劃把電郵智能接入GTM Context Graph、GTM One及GTM.ai。",
+          "evidence_locator": "Original source lines L68,90,95",
+          "support_url": "https://zoominfotechnologiesinc.gcs-web.com/news-releases/news-release-details/zoominfo-acquires-lavender-so-its-gtm-ai-agents-know-what-earns",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Business Wire and Yahoo direct access failed; same issuer release read/reopened on official IR. Acquisition completed according to company; product integration is prospective. Vendor benchmark correlations not causal results and omitted."
+        },
+        {
+          "claim_zh": "Lavender團隊已加入Agentic AI Platform團隊；交易條款未披露。",
+          "evidence_locator": "Original source lines L90,103",
+          "support_url": "https://zoominfotechnologiesinc.gcs-web.com/news-releases/news-release-details/zoominfo-acquires-lavender-so-its-gtm-ai-agents-know-what-earns",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Business Wire and Yahoo direct access failed; same issuer release read/reopened on official IR. Acquisition completed according to company; product integration is prospective. Vendor benchmark correlations not causal results and omitted."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-14T07:14:10+08:00",
+      "independent_review": {
+        "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+        "second_pass_accessed_at_hkt": "2026-12-14T07:14:10+08:00",
+        "source_reopen_reference": [
+          "turn919148950view0",
+          "turn279665577view0"
+        ],
+        "finding": "Second pass confirms has acquired, team has joined; will integrate into GTM graph and products is roadmap. Do not repeat Dec1GTMOne launch as new. Omit reply-rate benchmark and undisclosed transaction valuation."
+      },
+      "review_notes": "Second pass confirms has acquired, team has joined; will integrate into GTM graph and products is roadmap. Do not repeat Dec1GTMOne launch as new. Omit reply-rate benchmark and undisclosed transaction valuation.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 26,
+        "business_impact": 22,
+        "actionability": 18,
+        "market_relevance": 13,
+        "novelty": 9,
+        "total": 88
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Acquisition of AI email-intelligence models and agents to integrate with buyer graph.",
+        "source_locator": "Issuer IR release L62–68 acquisition and planned integration; L90 team/product scope; L103 terms",
+        "source_url": "https://zoominfotechnologiesinc.gcs-web.com/news-releases/news-release-details/zoominfo-acquires-lavender-so-its-gtm-ai-agents-know-what-earns",
+        "event_change": "ZoomInfo acquires Lavender and adds team to agent platform.",
+        "affected_workflow": "B2B outreach scoring and customer-specific outcome feedback.",
+        "specific_decision": "向供應商確認現有Lavender帳戶安排、GTM整合可用時間，以及每客戶回應資料的使用邊界。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "Existing Lavender contract migration and future GTM integration differ; assess availability before workflow migration.",
+        "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+        "reviewed_at_hkt": "2026-12-14T07:14:10+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    }
+  ],
+  "edition_type": "weekly",
+  "coverage_start": "2026-12-07",
+  "coverage_end": "2026-12-13",
+  "coverage_audit_path": "editorial/audit/2026-12-14-coverage.json"
+}

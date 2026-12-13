@@ -1,0 +1,579 @@
+{
+  "edition_date": "2026-12-14",
+  "scope": "AI-assisted Simplified Chinese editorial localization review, not independent human proofreading or product testing",
+  "method": "Per-story Chinese/English fact and caveat parity reviewed; existing OpenCC and marketing glossary build produces Simplified Chinese, with per-story lexical and risk review notes. No independent human proofreader.",
+  "quality_policy": {
+    "mandatory_languages": [
+      "en",
+      "zh-Hant",
+      "zh-Hans"
+    ],
+    "no_added_factual_claims": true,
+    "keep_original_links_and_dates": true,
+    "do_not_erase_uncertainty": true,
+    "do_not_silently_translate_urls_or_identifiers": true,
+    "legacy_archives": "Original historic snapshots, not retrospectively re-factchecked",
+    "human_editorial_review": "No human approval claimed"
+  },
+  "items": [
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "title_zh_hant": "GPT-6.3 Astra加入原生影音理解，API標準價維持不變",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“原生音视频理解、缓存输入、逐步推出”。8／0.40／40美元单位一致；保留付费方案与供应商安全评测限制，不将演示变成广告团队实测或节省保证。",
+      "simplified_copy": {
+        "title": "GPT-6.3 Astra加入原生音视频理解，API标准价维持不变",
+        "summary": "OpenAI于12月11日推出GPT-6.3 Astra，加入直接理解声音与视频动作，并向付费ChatGPT及Codex方案逐步开放。",
+        "highlights": [
+          "API每百万token：输入8美元、缓存0.40美元、输出40美元。",
+          "供应商亦披露部分低严重度测试更易超出用户要求。"
+        ],
+        "why": "编辑推论：音视频可直接进入分析，会改变素材检查与研究前处理；团队应以已知声画细节验收，再决定哪些抽帧或转录步骤可减少。",
+        "next_step": "选一条有产品标签及口播的短片，逐秒核对模型指出的细节与遗漏。",
+        "detail": "这次更新的重点不只是文字推理，而是把声音与动作一并纳入理解。API报价与前代相同，不代表每个音视频任务的总费用不变，仍受输入长度及处理方式影响。公司展示与评测需保留归因；对长任务尤其要定义可做动作及停止条件，不能把能力提升理解为可省去素材、品牌声称与输出的最后验收。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-14T07:03:13+08:00",
+      "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+    },
+    {
+      "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+      "title_zh_hant": "Geminiforce連接Salesforce與Gemini，三項整合開放階段各異",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“自托管MCP服务器、插件、记录更新”。区分两个Slack方向及当前/未来Tableau，不把beta写成全面可用，保留逐项批准；不复用上期OpenAI合作作为新增新闻。",
+      "simplified_copy": {
+        "title": "Geminiforce连接Salesforce与Gemini，三项整合开放阶段各异",
+        "summary": "Salesforce与Google Cloud于12月9日公布Geminiforce，连接Salesforce、Slack及Tableau；CRM插件已提供beta。",
+        "highlights": [
+          "Slack数据可在Gemini使用，反向在Slack调用Gemini仍待推出。",
+          "Tableau目前为自建MCP server，托管插件待推出；Salesforce更新须用户批准。"
+        ],
+        "why": "编辑推论：客户数据及分析接进同一代理，会改变会议准备与CRM交接；团队须按已开放方向设计流程，不能以完整路线图作采购前提。",
+        "next_step": "先测Salesforce beta的记录批准，再确认Slack方向及Tableau自建环境的维护人员。",
+        "detail": "整合的供应阶段不同，不能用一个「已推出」概括全部功能。Google与Salesforce形容可从客户背景走到草稿或更新，实际仍套用各平台权限及审批。对现有Google Workspace团队，值得先验证一条受控的会议准备流程，保留来源数据与修改记录；合作公告及设计伙伴描述并未证明任何组织已取得固定生产力增幅。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-14T07:08:31+08:00",
+      "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+    },
+    {
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "title_zh_hant": "Claude Duet撤候補名單，企業與部分歐洲市場仍另有安排",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“候补名单、研究预览、持续授权规则”。保留EEA/英国/瑞士排除及Enterprise私人测试，不把旧预览重新当新产品；付款删除批准是产品设计而非独立安全保证。",
+      "simplified_copy": {
+        "title": "Claude Duet撤候补名单，企业与部分欧洲市场仍另有安排",
+        "summary": "Anthropic于12月10日让Duet离开研究预览，在150多国向Pro、Max、Ultra及Team开放，无须候补名单。",
+        "highlights": [
+          "EEA、英国及瑞士未涵盖；Enterprise仍可申请私人测试。",
+          "可设持续授权规则，付款与删除等高风险动作仍设计为须批准。"
+        ],
+        "why": "编辑推论：撤候补扩大持续代理的可用人群，会改变简报及跟进分工；团队应先按方案及地区资格，界定可读数据与可执行动作。",
+        "next_step": "以只读客户会议准备作首个任务，把发送、付款及删除的授权另外列明。",
+        "detail": "Duet可通过连接工具及云端电脑准备工作，较早的研究预览已在部分市场提供，这次新意是扩大供应及撤候补。持续授权不代表所有动作均可自动执行；企业方案亦未同步改为全面开放。使用前应核对实际账户资格与数据来源，让准备草稿及对外执行有清楚分界，避免把公告例子当成已证实的省时成果。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-14T07:03:25+08:00",
+      "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+    },
+    {
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "title_zh_hant": "Muse Ember 1.1降低標價，取消長提示附加費",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“长提示、缓存输入、标准标价”。保留12月8日官方日期及限时免费并非常态收费的区别，不把任务成本宣传写成客户ROI或开放权重。",
+      "simplified_copy": {
+        "title": "Muse Ember 1.1降低标价，取消长提示附加费",
+        "summary": "Meta于12月8日公布Muse Ember 1.1，提供Muse Code与API入口，更新标准标价并取消长提示附加费。",
+        "highlights": [
+          "每百万token标准标价：输入0.07美元、输出0.35美元。",
+          "缓存输入0.002美元；100万token上下文，限时免费不作常态成本。"
+        ],
+        "why": "编辑推论：长文件与重用背景数据的计费改变，会影响大量代理子任务的模型分工；团队应分开计算新输入、缓存及输出。",
+        "next_step": "用一份重复使用的品牌简报，按实际缓存命中及修订次数重算任务成本。",
+        "detail": "低标价提供另一种模型配置选项，并不证明能以相同比例降低完整项目费用。长文件处理仍须验收细节与工具使用，重试及人员复核亦属成本。Meta的评测数字是特定设置下的比较，本文不将其换算成代理商回报；采用前需确认实际供应平台的用量条款、优惠结束后收费及可用模型版本。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-14T07:03:17+08:00",
+      "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+    },
+    {
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "title_zh_hant": "Ling-3.2-flash發布MIT權重，部署需求須與API分開評估",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“开放权重、部署、内存、推理”。12月7日指权重发布，不能改写为首次API上线；百万上下文依配置，不写成原生上下文或普通电脑即可运行。",
+      "simplified_copy": {
+        "title": "Ling-3.2-flash发布MIT权重，部署需求须与API分开评估",
+        "summary": "inclusionAI于12月7日把Ling-3.2-flash权重上传Hugging Face，采用MIT授权，支持文字、图片与视频输入。",
+        "highlights": [
+          "新进展是权重发布，并非首次提供托管API。",
+          "百万上下文示例采用多GPU与YaRN延伸设置。"
+        ],
+        "why": "编辑推论：权重可下载后，客户素材处理增加自建选项；采购需把授权及运算需求列清，再比较托管与自建的完整成本。",
+        "next_step": "请技术团队按模型卡估算目标上下文的硬件配置，再安排有标准答案的素材测试。",
+        "detail": "模型卡列出推理框架及部署指令，亦有供应商自评的程序与文件表现。这些内容说明可评估的能力，不能当成营销流程已通过验收。权重发布日期与较早的API供应是两件事；百万上下文范例还涉及延伸设置与大型运算配置。团队需要另核对内存、维护及数据处理责任，不应只凭模型名称判断部署成本。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-14T07:03:21+08:00",
+      "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+    },
+    {
+      "url": "https://claude.com/resources/articles/async-tools",
+      "title_zh_hant": "Claude非同步工具讓代理邊等邊工作，結果依賴仍須處理",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“异步工具、运行中、依赖步骤”。区分Messages API正式提供与Managed Agents beta；运行中不译成已完成，保留平台及模型范围，不能承诺所有任务提速。",
+      "simplified_copy": {
+        "title": "Claude异步工具让代理边等边工作，结果依赖仍须处理",
+        "summary": "Anthropic于12月9日推出异步工具：Messages API已正式提供，Managed Agents以beta支持，工具结果可稍后交回。",
+        "highlights": [
+          "应用先标示工具运行中，Claude可处理其他独立工作。",
+          "支持Opus 4.8及更新模型，部分供应平台仅提供Messages API路线。"
+        ],
+        "why": "编辑推论：数据检查不必阻塞所有准备工作，会改变代理流程调度；团队可让独立草稿先行，依赖分析结果的决策仍要等待。",
+        "next_step": "测一次延迟数据查询，验证代理会等待真实结果才写入相关结论。",
+        "detail": "异步改变的是工具调用的回应流程，并非让工具瞬间完成，也不代表所有步骤都可并行。应用需保留运行状态、接收稍后结果，并处理错误或取消。对活动报告而言，可以先整理不依赖新数据的段落；花费、转化及受众结论仍须等数据回来。接入前亦要核对模型及云端供应商所支持的功能范围。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-14T07:03:29+08:00",
+      "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+    },
+    {
+      "url": "https://cohere.com/blog/transcribe-2",
+      "title_zh_hant": "Cohere Transcribe 2與Nano加入逐詞時間戳及逐字／整理模式",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“逐词时间戳、逐字稿、整理模式”。14种语言中的中文是普通话，不延伸为粤语；Nano并入同一发布，权重可下载不等于任意硬件准确率已验证。",
+      "simplified_copy": {
+        "title": "Cohere Transcribe 2与Nano加入逐词时间戳及逐字／整理模式",
+        "summary": "Cohere于12月7日发布Transcribe 2与Nano，采用Apache 2.0开放权重，新增逐词时间戳、自动语言辨识及两种转录模式。",
+        "highlights": [
+          "14种支持语言包括普通话，不能直接延伸为粤语支持。",
+          "可下载自建，亦提供Cohere API与Model Vault等托管入口。"
+        ],
+        "why": "编辑推论：逐词时间与稿件模式影响字幕及引语整理；内容团队应先分清需要原话保留或整理成文，再选模式及语言。",
+        "next_step": "用一段普通话采访对照逐字与整理稿，抽查专有名词及字幕时间点。",
+        "detail": "较小的Nano与主模型同时发布，前者主打较轻量部署，选择仍须配合准确度要求。时间戳可协助找回录音片段，整理模式亦可能改动口语表达；涉及受访者原话时仍需回听。供应商准确率及吞吐量属特定评测结果，不能套用到所有口音、噪音或混合语言素材，香港团队尤其要另验证粤语与英语夹杂情境。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-14T07:08:35+08:00",
+      "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+    },
+    {
+      "url": "https://www.viantinc.com/company/news/press-releases/cognitiv-partners-with-viant-as-first-dsp-to-offer-its-deep-learning-contextual-targeting/",
+      "title_zh_hant": "ContextGPT直接接入Viant，展示及線上影片分群無須Deal ID",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“情境定向、细分群组、展示广告、在线视频”。保留Display/OLV范围，不能因Viant主营CTV而扩展为CTV；衡量工具不等于已证明增量成效。",
+      "simplified_copy": {
+        "title": "ContextGPT直接接入Viant，展示及线上视频分群无须Deal ID",
+        "summary": "Cognitiv与Viant于12月8日公布直接整合，广告主可在DSP内启用ContextGPT情境分群，省去Deal ID设置。",
+        "highlights": [
+          "公布范围为Display与线上视频广告（OLV）。",
+          "分类使用大型语言模型与嵌入判读网页语意，而非只看关键字。"
+        ],
+        "why": "编辑推论：分群入口直接放进DSP，会缩短情境投放设置流程；媒体团队应先比较分类覆盖及误判，再按相同衡量设计判断是否扩量。",
+        "next_step": "在相同Display或OLV条件建立小额比较，抽查页面语气与排除类别，保留对照组。",
+        "detail": "供应商指分类可随网页内容更新，亦提供现成及自定义分群。对买方而言，操作入口减少不代表分类不会误判，品牌适合度仍需检查实际页面。Viant提到可用既有报告及转化衡量工具，这是评估途径，并非本次整合已取得增量回报的证据；不能将其他渠道的能力自动延伸到公告范围。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-14T07:10:14+08:00",
+      "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+    },
+    {
+      "url": "https://www.tritondigital.com/resources/audio-insights-and-news/triton-digital-launches-tap-agentic-becoming-first-audio-ad-server-to-bring-adcp-to-publishers",
+      "title_zh_hant": "Triton推出TAP Agentic，音訊直購保留交易及素材批准",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“发布商、卖方代理、素材审批”。明确12月新品与10月试点的时间区别，不引用历史速度当本次成效；买方、定价及两类批准控制不能省略。",
+      "simplified_copy": {
+        "title": "Triton推出TAP Agentic，音频直购保留交易及素材批准",
+        "summary": "Triton Digital于12月10日推出TAP Agentic，让音频发布商通过托管卖方代理接收AI买方交易，并新增管理介面。",
+        "highlights": [
+          "AdCP串连库存探索、媒体交易、素材提交及投放报告。",
+          "发布商控制买方与定价，交易和素材未获批准均不能投放。"
+        ],
+        "why": "编辑推论：AI买方可直接接进音频库存，改变直购接单流程；发布商须先把价格及两种批准责任写入操作规则，再开放代理交易。",
+        "next_step": "列出可交易买方、价格底线及交易／素材批准人，试走一次拒批与修改流程。",
+        "detail": "Triton负责卖方代理及TAP整合，发布商不必自行建立同类代理。这次新增服务与介面承接其较早的音频代理工作，不能把历史试点的速度当成每宗新交易的保证。业务控制仍包括卖什么、向谁出售及价格；导入时应以完整的审批与报告链作验收，不能只确认代理能成功建立订单。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-14T07:10:18+08:00",
+      "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+    },
+    {
+      "url": "https://www.dnb.com/en-us/newsroom/press-releases/dnb-launches-growth-plugin-for-google-cloud-gemini-agents.html",
+      "title_zh_hant": "D&B把企業圖譜接進Gemini，新增帳戶策略與通話準備技能",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体将客户研究与销售线索区分，保留商业图谱、来源链接和两项技能的范围；上架不等于免费或所有套餐已包含，不把简报生成写成销售提升。",
+      "simplified_copy": {
+        "title": "D&B把企业图谱接进Gemini，新增账户策略与通话准备技能",
+        "summary": "Dun & Bradstreet于12月9日推出Gemini代理插件，通过MCP提供企业背景与来源链接，已上架Google Cloud Marketplace。",
+        "highlights": [
+          "Account Playbook及Call Prep把企业数据整理成账户策略与通话简报。",
+          "自然语言可按产业、地区、职位及意向等条件搜索企业与联络人。"
+        ],
+        "why": "编辑推论：企业图谱直接进入代理，改变B2B名单研究与销售交接；先核对公司配对及来源，再决定是否取代人工拼接简报。",
+        "next_step": "挑一组同名或跨国企业，检查配对、企业关系及简报来源，并确认授权费用。",
+        "detail": "公告列出企业关系、竞争对手、技术及新闻等背景数据，重点是把数据带到准备客户接触的流程。图谱配对错误仍可能导致错误联络或不合适的建议，因此须保留原始来源与内部复核。Marketplace上架亦不代表现有合同自动包含使用权；公告未提供可套用到所有团队的成交率或收入成效。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-14T07:10:10+08:00",
+      "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+    },
+    {
+      "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "title_zh_hant": "Claude Tag在Slack正式提供，團隊須先設定搜尋與用量邊界",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“频道、群聊、连接器、数据驻留”。GA与API beta分清，默认公开频道搜索及用量计费不能略去；不将供应商案例百分比当一般团队效果。",
+      "simplified_copy": {
+        "title": "Claude Tag在Slack正式提供，团队须先设置搜索与用量边界",
+        "summary": "Anthropic于12月8日宣布Claude Tag在Slack正式提供，Team及Enterprise可用；新增个人连接器、群组对话及管理控制。",
+        "highlights": [
+          "频道可设只回应@提及；Owner可限制默认公开频道搜索。",
+          "频道与群组按用量计费；不支持数据驻留，部分数据保护设置不适用。"
+        ],
+        "why": "编辑推论：共享代理把Slack讨论接到外部工具，改变请求分流与交接；营销运营应先按频道限制搜索、连接器及费用，再开放主动处理。",
+        "next_step": "先选一个低敏感度频道，设@提及模式、用量上限，核对服务账户与个人操作的审计身份。",
+        "detail": "正式提供与早期beta是不同开放阶段，管理API仍为beta。连接器权限及搜索范围会影响代理取得什么背景数据，不能只按是否加入频道判断。公告列明零数据保留、客户自管密钥及特定医疗设置等限制；需要这些条件的组织应先确认兼容性。供应商描述的个别使用案例，不构成任何团队都会得到相同效率的证据。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-14T07:12:59+08:00",
+      "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+    },
+    {
+      "url": "https://rss.globenewswire.com/news-release/2026/12/11/3419956/0/en/knorex-announces-five-customers-trialing-its-mcp-server-for-agentic-ai-advertising.html",
+      "title_zh_hant": "KNOREX公布五客戶試用廣告MCP，全面開放仍屬計劃",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“试用、程序化广告、客户自有代理”。五名客户的试用进展不译成正式部署或成效，Claude/ChatGPT仍是扩展计划，不把9月原发布改为12月。",
+      "simplified_copy": {
+        "title": "KNOREX公布五客户试用广告MCP，全面开放仍属计划",
+        "summary": "KNOREX于12月11日公布五名客户正试用其MCP server，将自有AI代理接到跨渠道广告执行；未公布试用成效。",
+        "highlights": [
+          "试用范围包括Google Ads、Meta及程序化广告。",
+          "服务器原于9月推出；扩展到更多客户及第三方AI平台仍待后续阶段。"
+        ],
+        "why": "编辑推论：自有受众决策可接到广告写入操作，改变数据团队与投手交接；应先界定预算及批准边界，再考虑参与同类试用。",
+        "next_step": "向供应商索取试用权限及复原机制，逐项列出代理可建立、修改与停止的广告操作。",
+        "detail": "公告的新进展是客户开始试用，并非重新推出服务器。KNOREX描述由受众探索及规划延伸到启用、建立活动与管理的连接方式，仍未提供客户名称、对照测试或可核实的投放改善。对代理商与企业而言，可先评估现有数据及授权是否适合接入，采购决策则须另确认可用阶段及实际控制能力。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-14T07:10:22+08:00",
+      "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "title_zh_hant": "Nano Banana 3加入物件分層與透明背景，SVG限指定入口",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“图层、透明背景、可编辑文字”。不把放大到8K写成原生8K，SVG仅限已注明入口；保持产品分批与付费限制，不保证中文字或未修改像素绝对正确。",
+      "simplified_copy": {
+        "title": "Nano Banana 3加入对象分层与透明背景，SVG限指定入口",
+        "summary": "Google于12月8日公布Nano Banana 3，加入局部对象编辑、分层及透明背景；API与Flow可要求可编辑SVG输出。",
+        "highlights": [
+          "可指定色码及字体；功能供应因使用产品而异。",
+          "开发者API属付费入口；不能把所有展示能力视为每个方案均已包含。"
+        ],
+        "why": "编辑推论：从平面图转向可修改对象与文字，改变品牌修稿交接；设计主管应按所需输出格式选入口，并把字体及品牌色列入验收。",
+        "next_step": "以同一品牌图测试局部改字、改色与SVG导出，检查文字、图层及未指定区域。",
+        "detail": "公告的更新版本，列出更细的输出与产品范围。可编辑文字对后续本地化有实际意义，仍须确认收到的是可修改对象而非仅外观相似的平面图。生成模型的字形、拼写、颜色及其他区域可能需要人工修正，供应商示范不能取代品牌验收；不同Google与合作工具的开放阶段亦应逐一确认。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-14T07:13:02+08:00",
+      "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+    },
+    {
+      "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+      "title_zh_hant": "Canva Cora以整個專案產生可編輯設計，先確認方案範圍",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“项目、品牌工具包、可编辑设计”。Free/Pro为公告前后均支持的范围，Business段落冲突不延伸；不把供应商成本下降或匿名示例当客户ROI，连接内容要先授权。",
+      "simplified_copy": {
+        "title": "Canva Cora以整个项目产生可编辑设计，先确认方案范围",
+        "summary": "Canva于12月8日公布Cora，让AI在编辑器处理整个项目并保留可修改设计；公告一致确认Free与Pro可用。",
+        "highlights": [
+          "可结合Brand Kit与已连接的Slack、Gmail及Zoom等背景。",
+          "同一设计可包含多种格式，并提供Standard、Premium、Ultra三个能力层级。"
+        ],
+        "why": "编辑推论：AI输出保留设计对象，改变企划到修稿的交接；创意团队应以能否逐项修改品牌元素作验收，并先核对账户方案与连接权限。",
+        "next_step": "选一个不含机密数据的brief，检查社交图与简报是否可逐项修改，并查明账户可用层级。",
+        "detail": "Cora直接使用Canva设计格式，与只输出平面图片的工作方式有所不同。供应商列出整个活动的示例，并未证明其他团队有相同交付时间或成效。公告前段与末段对Business方案描述不一致，因此这里只采用两处都支持的Free及Pro范围；其他方案应向Canva确认，再规划组织层面的导入。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-14T07:13:06+08:00",
+      "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+    },
+    {
+      "url": "https://docs.bfl.ml/release-notes",
+      "title_zh_hant": "FLUX 3.1 Video正式提供，單次混合最多八項圖像影音參考",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“混合参考、视频、音轨、分辨率”。八项为所有类型合计，不是各八项；视频与旧图像版分开，不将临时折扣写成长期单价或保证角色完全一致。",
+      "simplified_copy": {
+        "title": "FLUX 3.1 Video正式提供，单次混合最多八项图像音视频参考",
+        "summary": "Black Forest Labs于12月9日正式提供FLUX 3.1 Video，可生成音画同步的视频，亦可把既有片段作参考进行修改。",
+        "highlights": [
+          "单次共1至8项参考，可混合图像、视频及音轨。",
+          "quality与fast模式分开；费用按输出秒数、流程及分辨率计算。"
+        ],
+        "why": "编辑推论：同一请求可容纳产品、动作与音频参考，改变短片版本制作；创意制作人应先规定参考素材与模式，再按可接受修改量估算成本。",
+        "next_step": "用已获授权的产品图、片段及音轨测一组版本，逐镜核对产品、声音与字幕一致性。",
+        "detail": "这是视频版本的新发布，与12月3日的图像版不同；共同机制是参考素材控制。混合参考提供同时约束画面与声音的方式，实际输出是否符合品牌仍须检查，尤其是产品形状、人物声音及文字。供应商同时列出临时推广折扣，长期预算宜依标准计费逻辑及重做次数估算，不能只看一次生成的最低价格。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-14T07:13:10+08:00",
+      "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "title_zh_hant": "Gemini Transcribe新增長錄音及詞表控制，八人分離有限制",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“批量转录、逐词时间戳、说话人分离”。八小时与八人不合并成一个无限制能力，保留少于15分钟条件；词表不保证专名全对，也不推断粤语表现。",
+      "simplified_copy": {
+        "title": "Gemini Transcribe新增长录音及词表控制，八人分离有限制",
+        "summary": "Google于12月10日公布Gemini Transcribe Live 1及Transcribe 1，分别处理串流及批次音频，API与AI Studio已提供。",
+        "highlights": [
+          "两者可传入最多1,000个自定义词；批次模型支持最长8小时录音及逐词时间戳。",
+          "最多8人说话者分离只适用于少于15分钟录音。"
+        ],
+        "why": "编辑推论：长录音与专名词表改变采访及客服内容处理；团队应按说话者分离限制切分素材，再以品牌名称及数字抽查转录。",
+        "next_step": "建立品牌与产品词表，以短多人录音及长单人录音分别验证时间戳和说话者标记。",
+        "detail": "实时与批次模型针对不同输入流程，不能把两者限制混为一谈。词表可提供专业用语背景，不等于所有专有名词或账户数字都必然正确。涉及引语、客户承诺或字幕的内容，仍应回听关键片段；长录音可一次处理的上限，也不代表整段都支持相同人数的说话者分离。应按实际素材分开测试。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-14T07:13:13+08:00",
+      "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "title_zh_hant": "Qwen-SVG公開研究文件，以程式碼統一圖像、文字與音訊",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“研究文档、路径、可编辑文本、音频解码”。日期取官方README首次提交，不称权重已开源；文字元素与轮廓路径可编辑性不同，示例不是生产质量或产品实测。",
+      "simplified_copy": {
+        "title": "Qwen-SVG公开研究文件，以代码统一图像、文字与音频",
+        "summary": "Qwen团队于12月8日首次提交Qwen-SVG官方说明文件，提出以同一代码表示视觉、文字及音频；目前属研究展示。",
+        "highlights": [
+          "图像可按对象分组，动画使用时间变换，音频以JavaScript解码。",
+          "可编辑文字与字形轮廓是不同表示；官方库未提供模型权重。"
+        ],
+        "why": "编辑推论：显式对象与文字结构可能改变生成素材的本地化交接；设计技术团队可先研究格式，采购及量产决策仍需等可用模型与实测。",
+        "next_step": "查看研究文件中的文字元素与路径差异，列出品牌修改及浏览器音频播放需验证的条件。",
+        "detail": "这项研究的价值在于把不同媒体的结构表达出来，而不是公布一个已可直接投产的创意工具。可修改文字元素与以路径描绘字形有不同限制，动态及音频亦涉及浏览器与解码方式。团队可据此制定未来素材格式要求，仍不能由展示推断生成品质、中文字体完整性或现有设计软件的导入兼容程度。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-14T07:14:27+08:00",
+      "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+    },
+    {
+      "url": "https://zoominfotechnologiesinc.gcs-web.com/news-releases/news-release-details/zoominfo-acquires-lavender-so-its-gtm-ai-agents-know-what-earns",
+      "title_zh_hant": "ZoomInfo收購Lavender，計劃把AI電郵智能接進買方圖譜",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "source_dates",
+        "risk_qualifiers",
+        "ai_relevance",
+        "substitution_test"
+      ],
+      "simplified_editorial_note": "简体用“收购、电邮智能、外联、整合计划”。交易完成与功能待整合分开，不把供应商回信相关性写成因果提升；不推断交易金额、交付日期或现有订阅自动权益。",
+      "simplified_copy": {
+        "title": "ZoomInfo收购Lavender，计划把AI电子邮件智能接进买方图谱",
+        "summary": "ZoomInfo于12月10日宣布已收购AI电子邮件智能公司Lavender，团队加入代理平台部门；产品整合仍按计划推进。",
+        "highlights": [
+          "计划连接GTM Context Graph、GTM One及GTM.ai的销售与代理流程。",
+          "交易条款未披露；公告未证明整合后的普遍回信或收入提升。"
+        ],
+        "why": "编辑推论：买方背景与消息评分拟接成同一流程，会改变外联工具组合；运营主管应先核对既有Lavender订阅迁移与实际开放能力，再决定整合。",
+        "next_step": "向供应商确认现有Lavender账户安排、GTM整合可用时间，以及每客户回应数据的使用边界。",
+        "detail": "收购是这次的实质新进展，并不代表所有规划中的功能已在客户账户启用。ZoomInfo把电子邮件回应背景与买方数据连接，描述的是未来产品方向；供应商自身的消息评分比较亦不能证明合并后会带来同等效果。团队宜保留目前流程的基准，等授权、数据安排及功能交付确认后，再评估工具整合。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-14T07:14:31+08:00",
+      "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+    }
+  ],
+  "reviewed_at_hkt": "2026-12-14T07:15:11+08:00"
+}
