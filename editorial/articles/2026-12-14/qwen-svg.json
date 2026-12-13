@@ -1,0 +1,204 @@
+{
+  "edition_date_hkt": "2026-12-14",
+  "state": "APPROVED",
+  "article": {
+    "title": "Qwen-SVG公開研究文件，以程式碼統一圖像、文字與音訊",
+    "title_en": "Qwen-SVG publishes research on code-based visuals, text and audio",
+    "summary": "Qwen團隊於12月8日首次提交Qwen-SVG官方說明文件，提出以同一程式碼表示視覺、文字及音訊；目前屬研究展示。",
+    "summary_en": "The Qwen team first committed its official Qwen-SVG README on December 8, presenting a shared code representation for visuals, text and audio as a research demonstration.",
+    "highlights": [
+      "圖像可按物件分組，動畫使用時間變換，音訊以JavaScript解碼。",
+      "可編輯文字與字形輪廓是不同表示；官方庫未提供模型權重。"
+    ],
+    "highlights_en": [
+      "Objects are grouped, animation uses timed transforms, and JavaScript decodes audio.",
+      "Editable text and outlined letterforms differ; the official repository does not provide model weights."
+    ],
+    "why": "編輯推論：顯式物件與文字結構可能改變生成素材的本地化交接；設計技術團隊可先研究格式，採購及量產決策仍需等可用模型與實測。",
+    "why_en": "Editorial inference: explicit objects and text could change localization handoffs. Design-technology teams can study the format while deferring production decisions until models and tests are available.",
+    "next_step": "檢視研究文件中的文字元素與路徑差異，列出品牌修改及瀏覽器音訊播放需驗證的條件。",
+    "next_step_en": "Inspect text elements versus paths and list requirements for brand edits and browser audio rendering.",
+    "detail": "這項研究的價值在於把不同媒體的結構表達出來，而不是公布一個已可直接投產的創意工具。可修改文字元素與以路徑描繪字形有不同限制，動態及音訊亦涉及瀏覽器與解碼方式。團隊可據此制定未來素材格式要求，仍不能由展示推斷生成品質、中文字體完整性或現有設計軟件的匯入相容程度。",
+    "detail_en": "The research exposes media structure rather than announcing a production-ready creative tool. Text elements and outlined glyphs have different editing constraints, while animation and audio depend on rendering and decoding. Teams can use this to frame future format requirements without inferring generation quality, Chinese-font completeness or compatibility with existing design software.",
+    "section": "創意生產工具",
+    "region": "中國",
+    "action": "要留意",
+    "action_en": "Watch",
+    "source": "Qwen team / GitHub",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "time": "12月8日",
+    "source_kind": "official",
+    "editorial_slug": "qwen-svg"
+  },
+  "evidence": {
+    "story_id": "2026-12-14-qwen-svg",
+    "title_zh": "Qwen-SVG公開研究文件，以程式碼統一圖像、文字與音訊",
+    "source_story_url": "https://github.com/QwenLM/Qwen-SVG",
+    "published_article_url": "https://github.com/QwenLM/Qwen-SVG",
+    "source_date_display": "12月8日",
+    "event_date": "2026-12-08",
+    "first_published_date": "2026-12-08",
+    "source_documents": [
+      {
+        "url": "https://github.com/QwenLM/Qwen-SVG",
+        "publisher": "Qwen team / GitHub",
+        "evidence_locator": "README L182–200 shared code/path/text/audio; repo file list L164–168; initial README commit4eb7735 December8 15:30UTC",
+        "source_publication_date": "2026-12-08",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-14T07:14:10+08:00",
+        "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+        "limitations": "Research documentation and examples, not released model weights or production API. Initial README commit dates artifact; repo and blog give no product availability. No rendering/product test performed."
+      },
+      {
+        "url": "https://github.com/QwenLM/Qwen-SVG/commit/4eb77353a098c43066a0969dde02e136a8b13632",
+        "publisher": "Qwen team / GitHub",
+        "source_publication_date": "2026-12-08",
+        "evidence_locator": "GitHub REST commits history: root commit Add the Qwen-SVG README,2026-12-08T15:30:11Z",
+        "limitations": "Artifact timestamp establishes README availability, not model weight release.",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-14T07:14:10+08:00",
+        "access_method": "Original supporting source inspected"
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "官方庫12月8日首次提交Qwen-SVG README。",
+        "evidence_locator": "Root README commit4eb77353a098c43066a0969dde02e136a8b13632",
+        "support_url": "https://github.com/QwenLM/Qwen-SVG/commit/4eb77353a098c43066a0969dde02e136a8b13632",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Research documentation and examples, not released model weights or production API. Initial README commit dates artifact; repo and blog give no product availability. No rendering/product test performed."
+      },
+      {
+        "claim_zh": "研究以程式碼表示圖像、動態、文字與音訊，音訊使用JavaScript解碼。",
+        "evidence_locator": "README L182–187",
+        "support_url": "https://github.com/QwenLM/Qwen-SVG",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Research documentation and examples, not released model weights or production API. Initial README commit dates artifact; repo and blog give no product availability. No rendering/product test performed."
+      },
+      {
+        "claim_zh": "文字可為可編輯text元素或字形path；庫提供研究報告及說明文件。",
+        "evidence_locator": "L164–168,198–200",
+        "support_url": "https://github.com/QwenLM/Qwen-SVG",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Research documentation and examples, not released model weights or production API. Initial README commit dates artifact; repo and blog give no product availability. No rendering/product test performed."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "官方庫12月8日首次提交Qwen-SVG README。",
+        "evidence_locator": "Root README commit4eb77353a098c43066a0969dde02e136a8b13632",
+        "support_url": "https://github.com/QwenLM/Qwen-SVG/commit/4eb77353a098c43066a0969dde02e136a8b13632",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Research documentation and examples, not released model weights or production API. Initial README commit dates artifact; repo and blog give no product availability. No rendering/product test performed."
+      },
+      {
+        "claim_zh": "研究以程式碼表示圖像、動態、文字與音訊，音訊使用JavaScript解碼。",
+        "evidence_locator": "README L182–187",
+        "support_url": "https://github.com/QwenLM/Qwen-SVG",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Research documentation and examples, not released model weights or production API. Initial README commit dates artifact; repo and blog give no product availability. No rendering/product test performed."
+      },
+      {
+        "claim_zh": "文字可為可編輯text元素或字形path；庫提供研究報告及說明文件。",
+        "evidence_locator": "L164–168,198–200",
+        "support_url": "https://github.com/QwenLM/Qwen-SVG",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Research documentation and examples, not released model weights or production API. Initial README commit dates artifact; repo and blog give no product availability. No rendering/product test performed."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-14T07:14:10+08:00",
+    "independent_review": {
+      "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+      "second_pass_accessed_at_hkt": "2026-12-14T07:14:10+08:00",
+      "source_reopen_reference": [
+        "turn601828628view3",
+        "turn455790317view2"
+      ],
+      "finding": "Reopened original README and inspected official repository commit history. Initial README December8 15:30UTC=23:30HKT. Current tree has report/readmes, no model weights. Editable text differs from outlined paths; no product launch asserted."
+    },
+    "review_notes": "Reopened original README and inspected official repository commit history. Initial README December8 15:30UTC=23:30HKT. Current tree has report/readmes, no model weights. Editable text differs from outlined paths; no product launch asserted.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 26,
+      "business_impact": 22,
+      "actionability": 17,
+      "market_relevance": 13,
+      "novelty": 9,
+      "total": 87
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "Multimodal generation research represents vision, language and sound as explicit code.",
+      "source_locator": "README L182–200 shared code/path/text/audio; repo file list L164–168; initial README commit4eb7735 December8 15:30UTC",
+      "source_url": "https://github.com/QwenLM/Qwen-SVG",
+      "event_change": "Public Qwen-SVG research artifact proposes shared code representation.",
+      "affected_workflow": "Future editable asset and localized text handoffs.",
+      "specific_decision": "檢視研究文件中的文字元素與路徑差異，列出品牌修改及瀏覽器音訊播放需驗證的條件。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "Text elements versus outlined paths and JavaScript audio decoding change editability and rendering requirements.",
+      "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+      "reviewed_at_hkt": "2026-12-14T07:14:10+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Monitor"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "Multimodal generation research represents vision, language and sound as explicit code.",
+    "source_locator": "README L182–200 shared code/path/text/audio; repo file list L164–168; initial README commit4eb7735 December8 15:30UTC",
+    "source_url": "https://github.com/QwenLM/Qwen-SVG",
+    "event_change": "Public Qwen-SVG research artifact proposes shared code representation.",
+    "affected_workflow": "Future editable asset and localized text handoffs.",
+    "specific_decision": "檢視研究文件中的文字元素與路徑差異，列出品牌修改及瀏覽器音訊播放需驗證的條件。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "Text elements versus outlined paths and JavaScript audio decoding change editability and rendering requirements.",
+    "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+    "reviewed_at_hkt": "2026-12-14T07:14:10+08:00"
+  },
+  "localization_review": {
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "title_zh_hant": "Qwen-SVG公開研究文件，以程式碼統一圖像、文字與音訊",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "source_dates",
+      "risk_qualifiers",
+      "ai_relevance",
+      "substitution_test"
+    ],
+    "simplified_editorial_note": "简体用“研究文档、路径、可编辑文本、音频解码”。日期取官方README首次提交，不称权重已开源；文字元素与轮廓路径可编辑性不同，示例不是生产质量或产品实测。",
+    "simplified_copy": {
+      "title": "Qwen-SVG公开研究文件，以代码统一图像、文字与音频",
+      "summary": "Qwen团队于12月8日首次提交Qwen-SVG官方说明文件，提出以同一代码表示视觉、文字及音频；目前属研究展示。",
+      "highlights": [
+        "图像可按对象分组，动画使用时间变换，音频以JavaScript解码。",
+        "可编辑文字与字形轮廓是不同表示；官方库未提供模型权重。"
+      ],
+      "why": "编辑推论：显式对象与文字结构可能改变生成素材的本地化交接；设计技术团队可先研究格式，采购及量产决策仍需等可用模型与实测。",
+      "next_step": "查看研究文件中的文字元素与路径差异，列出品牌修改及浏览器音频播放需验证的条件。",
+      "detail": "这项研究的价值在于把不同媒体的结构表达出来，而不是公布一个已可直接投产的创意工具。可修改文字元素与以路径描绘字形有不同限制，动态及音频亦涉及浏览器与解码方式。团队可据此制定未来素材格式要求，仍不能由展示推断生成品质、中文字体完整性或现有设计软件的导入兼容程度。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "reviewed_at_hkt": "2026-12-14T07:14:27+08:00",
+    "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-12-14T07:14:27+08:00",
+    "decision": "PASS",
+    "finding": "Compared three-language factual parity, attribution, availability and story-specific implications; retained original source review time."
+  }
+}
