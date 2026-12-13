@@ -1,0 +1,193 @@
+{
+  "edition_date_hkt": "2026-12-14",
+  "state": "APPROVED",
+  "article": {
+    "title": "Claude Tag在Slack正式提供，團隊須先設定搜尋與用量邊界",
+    "title_en": "Claude Tag reaches Slack GA with search and usage controls to configure",
+    "summary": "Anthropic於12月8日宣布Claude Tag在Slack正式提供，Team及Enterprise可用；新增個人連接器、群組對話及管理控制。",
+    "summary_en": "Anthropic announced Claude Tag's Slack general availability on December 8 for Team and Enterprise, with personal connectors, group conversations and administration controls.",
+    "highlights": [
+      "頻道可設只回應@提及；Owner可限制預設公開頻道搜尋。",
+      "頻道與群組按用量計費；不支援資料駐留，部分資料保護設定不適用。"
+    ],
+    "highlights_en": [
+      "Channels can require @mentions, and Owners can restrict default public-channel search.",
+      "Channel and group work bills by usage; data residency and some protected configurations are unsupported."
+    ],
+    "why": "編輯推論：共享代理把Slack討論接到外部工具，改變請求分流與交接；行銷營運應先按頻道限制搜尋、連接器及費用，再開放主動處理。",
+    "why_en": "Editorial inference: a shared agent connects discussion to external tools. Marketing operations should scope search, connectors and spending by channel before enabling proactive work.",
+    "next_step": "先選一個低敏感度頻道，設@提及模式、用量上限，核對服務帳戶與個人操作的稽核身份。",
+    "next_step_en": "Start with one low-sensitivity channel, mention-only behavior and a spend limit; verify service and member audit identities.",
+    "detail": "正式提供與早期beta是不同開放階段，管理API仍為beta。連接器權限及搜尋範圍會影響代理取得甚麼背景資料，不能只按是否加入頻道判斷。公告列明零資料保留、客戶自管金鑰及特定醫療設定等限制；需要這些條件的組織應先確認相容性。供應商描述的個別使用案例，不構成任何團隊都會得到相同效率的證據。",
+    "detail_en": "General availability is a new stage after beta, while the management API remains beta. Connector permissions and search scope determine accessible context, beyond channel membership alone. Organizations requiring zero data retention, customer-managed keys or the specified healthcare configuration must check compatibility. Supplier examples do not demonstrate that every team will achieve the same efficiency.",
+    "section": "廣告平台 & 行銷科技",
+    "region": "國際",
+    "action": "可即用",
+    "action_en": "Ready to Use",
+    "source": "Anthropic",
+    "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+    "time": "12月8日",
+    "source_kind": "official",
+    "editorial_slug": "claude-tag"
+  },
+  "evidence": {
+    "story_id": "2026-12-14-claude-tag",
+    "title_zh": "Claude Tag在Slack正式提供，團隊須先設定搜尋與用量邊界",
+    "source_story_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+    "published_article_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+    "source_date_display": "12月8日",
+    "event_date": "2026-12-08",
+    "first_published_date": "2026-12-08",
+    "source_documents": [
+      {
+        "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+        "publisher": "Anthropic",
+        "evidence_locator": "Article L29–45 GA/new controls; L48,59–69 permissions, billing, restrictions",
+        "source_publication_date": "2026-12-08",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-14T07:12:35+08:00",
+        "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+        "limitations": "Supplier announcement. Team/Enterprise only; Tag API beta. No data residency; incompatible with ZDR/customer-managed keys/HIPAA configuration. No claimed customer performance reproduced."
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "12月8日宣布Claude Tag在Slack正式提供，Team及Enterprise可用。",
+        "evidence_locator": "Original source lines L29,42,68",
+        "support_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier announcement. Team/Enterprise only; Tag API beta. No data residency; incompatible with ZDR/customer-managed keys/HIPAA configuration. No claimed customer performance reproduced."
+      },
+      {
+        "claim_zh": "可設為只在@提及時回應，預設可搜尋未加入的公開頻道且Owner可限制。",
+        "evidence_locator": "Original source lines L48,61",
+        "support_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier announcement. Team/Enterprise only; Tag API beta. No data residency; incompatible with ZDR/customer-managed keys/HIPAA configuration. No claimed customer performance reproduced."
+      },
+      {
+        "claim_zh": "頻道／群組按用量計費；不支援資料駐留及特定受規管設定。",
+        "evidence_locator": "Original source lines L63,69",
+        "support_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier announcement. Team/Enterprise only; Tag API beta. No data residency; incompatible with ZDR/customer-managed keys/HIPAA configuration. No claimed customer performance reproduced."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "12月8日宣布Claude Tag在Slack正式提供，Team及Enterprise可用。",
+        "evidence_locator": "Original source lines L29,42,68",
+        "support_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier announcement. Team/Enterprise only; Tag API beta. No data residency; incompatible with ZDR/customer-managed keys/HIPAA configuration. No claimed customer performance reproduced."
+      },
+      {
+        "claim_zh": "可設為只在@提及時回應，預設可搜尋未加入的公開頻道且Owner可限制。",
+        "evidence_locator": "Original source lines L48,61",
+        "support_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier announcement. Team/Enterprise only; Tag API beta. No data residency; incompatible with ZDR/customer-managed keys/HIPAA configuration. No claimed customer performance reproduced."
+      },
+      {
+        "claim_zh": "頻道／群組按用量計費；不支援資料駐留及特定受規管設定。",
+        "evidence_locator": "Original source lines L63,69",
+        "support_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier announcement. Team/Enterprise only; Tag API beta. No data residency; incompatible with ZDR/customer-managed keys/HIPAA configuration. No claimed customer performance reproduced."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-14T07:12:35+08:00",
+    "independent_review": {
+      "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+      "second_pass_accessed_at_hkt": "2026-12-14T07:12:35+08:00",
+      "source_reopen_reference": [
+        "turn601828628view0",
+        "turn455790317view3"
+      ],
+      "finding": "Reopened admin and access paragraphs. GA is new stage from June beta. Public-channel search default and usage billing require explicit controls; API remains beta and regulated configurations excluded."
+    },
+    "review_notes": "Reopened admin and access paragraphs. GA is new stage from June beta. Public-channel search default and usage billing require explicit controls; API remains beta and regulated configurations excluded.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 26,
+      "business_impact": 22,
+      "actionability": 18,
+      "market_relevance": 13,
+      "novelty": 9,
+      "total": 88
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "Shared Slack agent acts on channel context and connected business tools.",
+      "source_locator": "Article L29–45 GA/new controls; L48,59–69 permissions, billing, restrictions",
+      "source_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "event_change": "Claude Tag GA adds connectors, group DMs and admin controls.",
+      "affected_workflow": "Collaborative request triage, campaign/support handoffs in Slack.",
+      "specific_decision": "先選一個低敏感度頻道，設@提及模式、用量上限，核對服務帳戶與個人操作的稽核身份。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "Mention-only mode, public-channel search and service/member audit identities determine safe shared workflow scope.",
+      "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+      "reviewed_at_hkt": "2026-12-14T07:12:35+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Test"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "Shared Slack agent acts on channel context and connected business tools.",
+    "source_locator": "Article L29–45 GA/new controls; L48,59–69 permissions, billing, restrictions",
+    "source_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+    "event_change": "Claude Tag GA adds connectors, group DMs and admin controls.",
+    "affected_workflow": "Collaborative request triage, campaign/support handoffs in Slack.",
+    "specific_decision": "先選一個低敏感度頻道，設@提及模式、用量上限，核對服務帳戶與個人操作的稽核身份。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "Mention-only mode, public-channel search and service/member audit identities determine safe shared workflow scope.",
+    "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+    "reviewed_at_hkt": "2026-12-14T07:12:35+08:00"
+  },
+  "localization_review": {
+    "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+    "title_zh_hant": "Claude Tag在Slack正式提供，團隊須先設定搜尋與用量邊界",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "source_dates",
+      "risk_qualifiers",
+      "ai_relevance",
+      "substitution_test"
+    ],
+    "simplified_editorial_note": "简体用“频道、群聊、连接器、数据驻留”。GA与API beta分清，默认公开频道搜索及用量计费不能略去；不将供应商案例百分比当一般团队效果。",
+    "simplified_copy": {
+      "title": "Claude Tag在Slack正式提供，团队须先设置搜索与用量边界",
+      "summary": "Anthropic于12月8日宣布Claude Tag在Slack正式提供，Team及Enterprise可用；新增个人连接器、群组对话及管理控制。",
+      "highlights": [
+        "频道可设只回应@提及；Owner可限制默认公开频道搜索。",
+        "频道与群组按用量计费；不支持数据驻留，部分数据保护设置不适用。"
+      ],
+      "why": "编辑推论：共享代理把Slack讨论接到外部工具，改变请求分流与交接；营销运营应先按频道限制搜索、连接器及费用，再开放主动处理。",
+      "next_step": "先选一个低敏感度频道，设@提及模式、用量上限，核对服务账户与个人操作的审计身份。",
+      "detail": "正式提供与早期beta是不同开放阶段，管理API仍为beta。连接器权限及搜索范围会影响代理取得什么背景数据，不能只按是否加入频道判断。公告列明零数据保留、客户自管密钥及特定医疗设置等限制；需要这些条件的组织应先确认兼容性。供应商描述的个别使用案例，不构成任何团队都会得到相同效率的证据。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "reviewed_at_hkt": "2026-12-14T07:12:59+08:00",
+    "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-12-14T07:12:59+08:00",
+    "decision": "PASS",
+    "finding": "Compared three-language factual parity, attribution, availability and story-specific implications; retained original source review time."
+  }
+}

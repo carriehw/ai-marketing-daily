@@ -1,0 +1,193 @@
+{
+  "edition_date_hkt": "2026-12-14",
+  "state": "APPROVED",
+  "article": {
+    "title": "Gemini Transcribe新增長錄音及詞表控制，八人分離有限制",
+    "title_en": "Gemini Transcribe adds long-audio and glossary controls with a diarization limit",
+    "summary": "Google於12月10日公布Gemini Transcribe Live 1及Transcribe 1，分別處理串流及批次音訊，API與AI Studio已提供。",
+    "summary_en": "Google announced Gemini Transcribe Live 1 and Transcribe 1 on December 10 for streaming and batch audio, available through the API and AI Studio.",
+    "highlights": [
+      "兩者可傳入最多1,000個自訂詞；批次模型支援最長8小時錄音及逐詞時間戳。",
+      "最多8人說話者分離只適用於少於15分鐘錄音。"
+    ],
+    "highlights_en": [
+      "Both accept up to 1,000 custom terms; the batch model supports eight-hour recordings and word timestamps.",
+      "Up to eight-speaker diarization applies only to recordings under 15 minutes."
+    ],
+    "why": "編輯推論：長錄音與專名詞表改變訪問及客服內容處理；團隊應按說話者分離限制切分素材，再以品牌名稱及數字抽查轉錄。",
+    "why_en": "Editorial inference: long audio and glossaries change interview and support-content processing. Segment material around diarization limits and check brand names and numbers.",
+    "next_step": "建立品牌與產品詞表，以短多人錄音及長單人錄音分別驗證時間戳和說話者標記。",
+    "next_step_en": "Build a brand/product glossary and separately test timestamps and speaker labels on short multi-speaker and long single-speaker audio.",
+    "detail": "即時與批次模型針對不同輸入流程，不能把兩者限制混為一談。詞表可提供專業用語背景，不等於所有專有名詞或帳戶數字都必然正確。涉及引語、客戶承諾或字幕的內容，仍應回聽關鍵片段；長錄音可一次處理的上限，也不代表整段都支援相同人數的說話者分離。應按實際素材分開測試。",
+    "detail_en": "Streaming and batch models address different input workflows. A glossary supplies context without guaranteeing every name or account number is correct. Review critical quotations, customer commitments and subtitles against the recording. The maximum continuous input duration does not imply that the same speaker-separation capacity applies throughout that file. Test the workflows separately on representative material.",
+    "section": "創意生產工具",
+    "region": "國際",
+    "action": "可即用",
+    "action_en": "Ready to Use",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "time": "12月10日",
+    "source_kind": "official",
+    "editorial_slug": "google-transcribe"
+  },
+  "evidence": {
+    "story_id": "2026-12-14-google-transcribe",
+    "title_zh": "Gemini Transcribe新增長錄音及詞表控制，八人分離有限制",
+    "source_story_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "published_article_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "source_date_display": "12月10日",
+    "event_date": "2026-12-10",
+    "first_published_date": "2026-12-10",
+    "source_documents": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "publisher": "Google",
+        "evidence_locator": "Article L218,253–255: date, streaming/batch, duration; L285–300 glossary/speakers/access",
+        "source_publication_date": "2026-12-10",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-14T07:12:36+08:00",
+        "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+        "limitations": "Supplier announcement/benchmarks; no independent accent/noise test. Eight-speaker separation applies only to recordings under15 minutes, not all8-hour files. No assumed Cantonese or regulatory compliance."
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "12月10日公布Live與batch兩個模型，可從API與AI Studio使用。",
+        "evidence_locator": "L218,253–255,299",
+        "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier announcement/benchmarks; no independent accent/noise test. Eight-speaker separation applies only to recordings under15 minutes, not all8-hour files. No assumed Cantonese or regulatory compliance."
+      },
+      {
+        "claim_zh": "batch可處理最長8小時音訊及逐詞時間戳。",
+        "evidence_locator": "Original source lines L255,281",
+        "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier announcement/benchmarks; no independent accent/noise test. Eight-speaker separation applies only to recordings under15 minutes, not all8-hour files. No assumed Cantonese or regulatory compliance."
+      },
+      {
+        "claim_zh": "兩者最多1000個自訂詞；batch八人辨識限少於15分鐘錄音。",
+        "evidence_locator": "Original source lines L285,289",
+        "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier announcement/benchmarks; no independent accent/noise test. Eight-speaker separation applies only to recordings under15 minutes, not all8-hour files. No assumed Cantonese or regulatory compliance."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "12月10日公布Live與batch兩個模型，可從API與AI Studio使用。",
+        "evidence_locator": "L218,253–255,299",
+        "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier announcement/benchmarks; no independent accent/noise test. Eight-speaker separation applies only to recordings under15 minutes, not all8-hour files. No assumed Cantonese or regulatory compliance."
+      },
+      {
+        "claim_zh": "batch可處理最長8小時音訊及逐詞時間戳。",
+        "evidence_locator": "Original source lines L255,281",
+        "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier announcement/benchmarks; no independent accent/noise test. Eight-speaker separation applies only to recordings under15 minutes, not all8-hour files. No assumed Cantonese or regulatory compliance."
+      },
+      {
+        "claim_zh": "兩者最多1000個自訂詞；batch八人辨識限少於15分鐘錄音。",
+        "evidence_locator": "Original source lines L285,289",
+        "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier announcement/benchmarks; no independent accent/noise test. Eight-speaker separation applies only to recordings under15 minutes, not all8-hour files. No assumed Cantonese or regulatory compliance."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-14T07:12:36+08:00",
+    "independent_review": {
+      "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+      "second_pass_accessed_at_hkt": "2026-12-14T07:12:36+08:00",
+      "source_reopen_reference": [
+        "turn679855799view0",
+        "turn602905551view3"
+      ],
+      "finding": "Reopened numeric scope: batch8 hours but8speaker diarization under15min only. Both support up1000 custom terms; API/Studio available. Omit benchmark ranking and general accuracy guarantees."
+    },
+    "review_notes": "Reopened numeric scope: batch8 hours but8speaker diarization under15min only. Both support up1000 custom terms; API/Studio available. Omit benchmark ranking and general accuracy guarantees.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 27,
+      "business_impact": 22,
+      "actionability": 18,
+      "market_relevance": 13,
+      "novelty": 9,
+      "total": 89
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "New streaming and batch speech-recognition models.",
+      "source_locator": "Article L218,253–255: date, streaming/batch, duration; L285–300 glossary/speakers/access",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "event_change": "Transcribe Live1 and Transcribe1 add glossary and timestamp workflows.",
+      "affected_workflow": "Call capture, long-form content transcription and subtitle alignment.",
+      "specific_decision": "建立品牌與產品詞表，以短多人錄音及長單人錄音分別驗證時間戳和說話者標記。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "Under15minute speaker cap versus8hour input and glossary biasing change chunking and evaluation.",
+      "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+      "reviewed_at_hkt": "2026-12-14T07:12:36+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Test"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "New streaming and batch speech-recognition models.",
+    "source_locator": "Article L218,253–255: date, streaming/batch, duration; L285–300 glossary/speakers/access",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "event_change": "Transcribe Live1 and Transcribe1 add glossary and timestamp workflows.",
+    "affected_workflow": "Call capture, long-form content transcription and subtitle alignment.",
+    "specific_decision": "建立品牌與產品詞表，以短多人錄音及長單人錄音分別驗證時間戳和說話者標記。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "Under15minute speaker cap versus8hour input and glossary biasing change chunking and evaluation.",
+    "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+    "reviewed_at_hkt": "2026-12-14T07:12:36+08:00"
+  },
+  "localization_review": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "title_zh_hant": "Gemini Transcribe新增長錄音及詞表控制，八人分離有限制",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "source_dates",
+      "risk_qualifiers",
+      "ai_relevance",
+      "substitution_test"
+    ],
+    "simplified_editorial_note": "简体用“批量转录、逐词时间戳、说话人分离”。八小时与八人不合并成一个无限制能力，保留少于15分钟条件；词表不保证专名全对，也不推断粤语表现。",
+    "simplified_copy": {
+      "title": "Gemini Transcribe新增长录音及词表控制，八人分离有限制",
+      "summary": "Google于12月10日公布Gemini Transcribe Live 1及Transcribe 1，分别处理串流及批次音频，API与AI Studio已提供。",
+      "highlights": [
+        "两者可传入最多1,000个自定义词；批次模型支持最长8小时录音及逐词时间戳。",
+        "最多8人说话者分离只适用于少于15分钟录音。"
+      ],
+      "why": "编辑推论：长录音与专名词表改变采访及客服内容处理；团队应按说话者分离限制切分素材，再以品牌名称及数字抽查转录。",
+      "next_step": "建立品牌与产品词表，以短多人录音及长单人录音分别验证时间戳和说话者标记。",
+      "detail": "实时与批次模型针对不同输入流程，不能把两者限制混为一谈。词表可提供专业用语背景，不等于所有专有名词或账户数字都必然正确。涉及引语、客户承诺或字幕的内容，仍应回听关键片段；长录音可一次处理的上限，也不代表整段都支持相同人数的说话者分离。应按实际素材分开测试。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "reviewed_at_hkt": "2026-12-14T07:13:13+08:00",
+    "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-12-14T07:13:13+08:00",
+    "decision": "PASS",
+    "finding": "Compared three-language factual parity, attribution, availability and story-specific implications; retained original source review time."
+  }
+}

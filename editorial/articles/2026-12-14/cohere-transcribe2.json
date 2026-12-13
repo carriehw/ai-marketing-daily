@@ -1,0 +1,194 @@
+{
+  "edition_date_hkt": "2026-12-14",
+  "state": "APPROVED",
+  "article": {
+    "title": "Cohere Transcribe 2與Nano加入逐詞時間戳及逐字／整理模式",
+    "title_en": "Cohere Transcribe 2 and Nano add word timestamps and transcript modes",
+    "summary": "Cohere於12月7日發布Transcribe 2與Nano，採Apache 2.0開放權重，新增逐詞時間戳、自動語言辨識及兩種轉錄模式。",
+    "summary_en": "Cohere released Transcribe 2 and Nano on December 7 with Apache 2.0 weights, word timestamps, automatic language detection and two transcript modes.",
+    "highlights": [
+      "14種支援語言包括普通話，不能直接延伸為粵語支援。",
+      "可下載自建，亦提供Cohere API與Model Vault等託管入口。"
+    ],
+    "highlights_en": [
+      "The 14-language list includes Mandarin; it does not establish Cantonese support.",
+      "Weights can be self-hosted, with managed routes including Cohere API and Model Vault."
+    ],
+    "why": "編輯推論：逐詞時間與稿件模式影響字幕及引語整理；內容團隊應先分清需要原話保留或整理成文，再選模式及語言。",
+    "why_en": "Editorial inference: word alignment and transcript modes change subtitling and quotation workflows. Choose whether exact speech or edited prose is needed before selecting a mode.",
+    "next_step": "用一段普通話訪問對照逐字與整理稿，抽查專有名詞及字幕時間點。",
+    "next_step_en": "Compare verbatim and clean outputs on a Mandarin interview, checking names and subtitle alignment.",
+    "detail": "較小的Nano與主模型同時發布，前者主打較輕量部署，選擇仍須配合準確度要求。時間戳可協助找回錄音片段，整理模式亦可能改動口語表達；涉及受訪者原話時仍需回聽。供應商準確率及吞吐量屬特定評測結果，不能套用到所有口音、噪音或混合語言素材，香港團隊尤其要另驗證粵語與英語夾雜情境。",
+    "detail_en": "Nano and the main model are one release with different deployment tradeoffs. Timestamps help locate recordings, while clean mode can alter spoken phrasing; quotations still need listening checks. Supplier accuracy and throughput results do not cover every accent, noise condition or code-switching pattern. Cantonese-English material needs separate evaluation.",
+    "section": "AI 大模型 & 市場動態",
+    "region": "國際",
+    "action": "可即用",
+    "action_en": "Ready to Use",
+    "source": "Cohere",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "time": "12月7日",
+    "source_kind": "official",
+    "editorial_slug": "cohere-transcribe2"
+  },
+  "evidence": {
+    "story_id": "2026-12-14-cohere-transcribe2",
+    "title_zh": "Cohere Transcribe 2與Nano加入逐詞時間戳及逐字／整理模式",
+    "source_story_url": "https://cohere.com/blog/transcribe-2",
+    "published_article_url": "https://cohere.com/blog/transcribe-2",
+    "source_date_display": "12月7日",
+    "event_date": "2026-12-07",
+    "first_published_date": "2026-12-07",
+    "source_documents": [
+      {
+        "url": "https://cohere.com/blog/transcribe-2",
+        "publisher": "Cohere",
+        "evidence_locator": "Original L159 release date; L191–217 features/licence/languages; L376–388 weights and hosted access",
+        "source_publication_date": "2026-12-07",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-14T07:04:36+08:00",
+        "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+        "limitations": "Supplier announcement and benchmarks, not independent ASR tests. Fourteen listed languages include Mandarin, not a claim of Cantonese support. API trial rate-limited; main and Nano combined as one release event."
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "Transcribe 2與Nano於12月7日一同發布，採Apache 2.0。",
+        "evidence_locator": "Original L159 and L195–199 combined release/licence",
+        "support_url": "https://cohere.com/blog/transcribe-2",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier announcement and benchmarks, not independent ASR tests. Fourteen listed languages include Mandarin, not a claim of Cantonese support. API trial rate-limited; main and Nano combined as one release event."
+      },
+      {
+        "claim_zh": "新增逐詞時間戳、自動語言辨識及逐字／整理模式。",
+        "evidence_locator": "Original L191 and L198 features",
+        "support_url": "https://cohere.com/blog/transcribe-2",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier announcement and benchmarks, not independent ASR tests. Fourteen listed languages include Mandarin, not a claim of Cantonese support. API trial rate-limited; main and Nano combined as one release event."
+      },
+      {
+        "claim_zh": "支援清單為14種語言，其中中文列明Mandarin；可下載或使用託管入口。",
+        "evidence_locator": "Original L211–214 language list; L376–388 access",
+        "support_url": "https://cohere.com/blog/transcribe-2",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier announcement and benchmarks, not independent ASR tests. Fourteen listed languages include Mandarin, not a claim of Cantonese support. API trial rate-limited; main and Nano combined as one release event."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "Transcribe 2與Nano於12月7日一同發布，採Apache 2.0。",
+        "evidence_locator": "Original L159 and L195–199 combined release/licence",
+        "support_url": "https://cohere.com/blog/transcribe-2",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier announcement and benchmarks, not independent ASR tests. Fourteen listed languages include Mandarin, not a claim of Cantonese support. API trial rate-limited; main and Nano combined as one release event."
+      },
+      {
+        "claim_zh": "新增逐詞時間戳、自動語言辨識及逐字／整理模式。",
+        "evidence_locator": "Original L191 and L198 features",
+        "support_url": "https://cohere.com/blog/transcribe-2",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier announcement and benchmarks, not independent ASR tests. Fourteen listed languages include Mandarin, not a claim of Cantonese support. API trial rate-limited; main and Nano combined as one release event."
+      },
+      {
+        "claim_zh": "支援清單為14種語言，其中中文列明Mandarin；可下載或使用託管入口。",
+        "evidence_locator": "Original L211–214 language list; L376–388 access",
+        "support_url": "https://cohere.com/blog/transcribe-2",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier announcement and benchmarks, not independent ASR tests. Fourteen listed languages include Mandarin, not a claim of Cantonese support. API trial rate-limited; main and Nano combined as one release event."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-14T07:04:36+08:00",
+    "independent_review": {
+      "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+      "second_pass_accessed_at_hkt": "2026-12-14T07:04:36+08:00",
+      "source_reopen_reference": [
+        "turn120634743view2",
+        "turn248146485view2",
+        "turn673400686view5"
+      ],
+      "finding": "Confirmed December 7, Apache 2.0 and both sizes. Explicit Mandarin list prevents overstating Cantonese availability. Keep Nano in same story; no best-model or measured speed claim."
+    },
+    "review_notes": "Confirmed December 7, Apache 2.0 and both sizes. Explicit Mandarin list prevents overstating Cantonese availability. Keep Nano in same story; no best-model or measured speed claim.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 26,
+      "business_impact": 21,
+      "actionability": 17,
+      "market_relevance": 13,
+      "novelty": 8,
+      "total": 85
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "Open-weight speech-recognition models add alignment and transcript controls.",
+      "source_locator": "Original L159 release date; L191–217 features/licence/languages; L376–388 weights and hosted access",
+      "source_url": "https://cohere.com/blog/transcribe-2",
+      "event_change": "Transcribe 2 and Nano released with timestamps, language detection and clean/verbatim output.",
+      "affected_workflow": "Transcribing interviews and preparing multilingual content/subtitles.",
+      "specific_decision": "用一段普通話訪問對照逐字與整理稿，抽查專有名詞及字幕時間點。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "Mandarin versus Cantonese and clean versus verbatim modes change whether a transcript can serve as an exact quote.",
+      "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+      "reviewed_at_hkt": "2026-12-14T07:04:36+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Test"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "Open-weight speech-recognition models add alignment and transcript controls.",
+    "source_locator": "Original L159 release date; L191–217 features/licence/languages; L376–388 weights and hosted access",
+    "source_url": "https://cohere.com/blog/transcribe-2",
+    "event_change": "Transcribe 2 and Nano released with timestamps, language detection and clean/verbatim output.",
+    "affected_workflow": "Transcribing interviews and preparing multilingual content/subtitles.",
+    "specific_decision": "用一段普通話訪問對照逐字與整理稿，抽查專有名詞及字幕時間點。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "Mandarin versus Cantonese and clean versus verbatim modes change whether a transcript can serve as an exact quote.",
+    "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+    "reviewed_at_hkt": "2026-12-14T07:04:36+08:00"
+  },
+  "localization_review": {
+    "url": "https://cohere.com/blog/transcribe-2",
+    "title_zh_hant": "Cohere Transcribe 2與Nano加入逐詞時間戳及逐字／整理模式",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "source_dates",
+      "risk_qualifiers",
+      "ai_relevance",
+      "substitution_test"
+    ],
+    "simplified_editorial_note": "简体用“逐词时间戳、逐字稿、整理模式”。14种语言中的中文是普通话，不延伸为粤语；Nano并入同一发布，权重可下载不等于任意硬件准确率已验证。",
+    "simplified_copy": {
+      "title": "Cohere Transcribe 2与Nano加入逐词时间戳及逐字／整理模式",
+      "summary": "Cohere于12月7日发布Transcribe 2与Nano，采用Apache 2.0开放权重，新增逐词时间戳、自动语言辨识及两种转录模式。",
+      "highlights": [
+        "14种支持语言包括普通话，不能直接延伸为粤语支持。",
+        "可下载自建，亦提供Cohere API与Model Vault等托管入口。"
+      ],
+      "why": "编辑推论：逐词时间与稿件模式影响字幕及引语整理；内容团队应先分清需要原话保留或整理成文，再选模式及语言。",
+      "next_step": "用一段普通话采访对照逐字与整理稿，抽查专有名词及字幕时间点。",
+      "detail": "较小的Nano与主模型同时发布，前者主打较轻量部署，选择仍须配合准确度要求。时间戳可协助找回录音片段，整理模式亦可能改动口语表达；涉及受访者原话时仍需回听。供应商准确率及吞吐量属特定评测结果，不能套用到所有口音、噪音或混合语言素材，香港团队尤其要另验证粤语与英语夹杂情境。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "reviewed_at_hkt": "2026-12-14T07:08:35+08:00",
+    "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-12-14T07:08:35+08:00",
+    "decision": "PASS",
+    "finding": "Compared three-language factual parity, attribution, availability and story-specific implications; retained original source review time."
+  }
+}

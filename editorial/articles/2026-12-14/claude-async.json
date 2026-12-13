@@ -1,0 +1,205 @@
+{
+  "edition_date_hkt": "2026-12-14",
+  "state": "APPROVED",
+  "article": {
+    "title": "Claude非同步工具讓代理邊等邊工作，結果依賴仍須處理",
+    "title_en": "Claude async tools let agents work while waiting, with result dependencies intact",
+    "summary": "Anthropic於12月9日推出非同步工具：Messages API已正式提供，Managed Agents以beta支援，工具結果可稍後交回。",
+    "summary_en": "Anthropic launched async tools on December 9: generally available in the Messages API and beta in Managed Agents, allowing tool results to arrive later.",
+    "highlights": [
+      "應用先標示工具運行中，Claude可處理其他獨立工作。",
+      "支援Opus 4.8及更新模型，部分供應平台僅提供Messages API路線。"
+    ],
+    "highlights_en": [
+      "Applications mark a tool as running while Claude handles other independent work.",
+      "Support starts with Opus 4.8 and newer; some providers offer only the Messages API route."
+    ],
+    "why": "編輯推論：資料檢查不必阻塞所有準備工作，會改變代理流程排程；團隊可讓獨立草稿先行，依賴分析結果的決策仍要等待。",
+    "why_en": "Editorial inference: long data checks need not block all preparation. Schedule independent drafting first while holding decisions that depend on pending analysis.",
+    "next_step": "測一次延遲資料查詢，驗證代理會等待真實結果才寫入相關結論。",
+    "next_step_en": "Test a delayed data query and verify that conclusions depending on it wait for the real result.",
+    "detail": "非同步改變的是工具呼叫的回應流程，並非讓工具瞬間完成，也不代表所有步驟都可平行。應用需保留運行狀態、接收稍後結果，並處理錯誤或取消。對活動報告而言，可以先整理不依賴新數據的段落；花費、轉換及受眾結論仍須等資料回來。接入前亦要核對模型及雲端供應商所支援的功能範圍。",
+    "detail_en": "Async support changes tool-response handling rather than making tools finish instantly. Applications must track pending results, errors and cancellation. Campaign reports can prepare independent sections first; spending, conversion and audience conclusions must wait for data. Confirm model and provider support before integrating the lifecycle.",
+    "section": "AI 大模型 & 市場動態",
+    "region": "國際",
+    "action": "可即用",
+    "action_en": "Ready to Use",
+    "source": "Anthropic",
+    "url": "https://claude.com/resources/articles/async-tools",
+    "time": "12月9日",
+    "source_kind": "official",
+    "editorial_slug": "claude-async"
+  },
+  "evidence": {
+    "story_id": "2026-12-14-claude-async",
+    "title_zh": "Claude非同步工具讓代理邊等邊工作，結果依賴仍須處理",
+    "source_story_url": "https://claude.com/resources/articles/async-tools",
+    "published_article_url": "https://claude.com/resources/articles/async-tools",
+    "source_date_display": "12月9日",
+    "event_date": "2026-12-09",
+    "first_published_date": "2026-12-09",
+    "source_documents": [
+      {
+        "url": "https://claude.com/resources/articles/async-tools",
+        "publisher": "Anthropic",
+        "evidence_locator": "Original L27 date; L37–44 async behavior; L47 model/platform availability; platform release notes December 9 L49–53",
+        "source_publication_date": "2026-12-09",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-14T07:02:40+08:00",
+        "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+        "limitations": "Supplier API announcement, not evidence that every workflow runs faster. Messages API GA and Managed Agents beta differ by platform; only independent work can progress while a result is pending."
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/release-notes/overview",
+        "publisher": "Anthropic",
+        "source_publication_date": "2026-12-09",
+        "evidence_locator": "December 9 L49–53 running tool result and Managed Agents beta",
+        "limitations": "Official API release notes; support depends on model and provider.",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-14T07:02:40+08:00",
+        "access_method": "Original supporting source inspected"
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "async tools在Messages API正式提供，Managed Agents仍屬beta。",
+        "evidence_locator": "Original L37 availability",
+        "support_url": "https://claude.com/resources/articles/async-tools",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier API announcement, not evidence that every workflow runs faster. Messages API GA and Managed Agents beta differ by platform; only independent work can progress while a result is pending."
+      },
+      {
+        "claim_zh": "應用可先回覆工具仍運行，稍後才交結果，Claude可做其他工作。",
+        "evidence_locator": "Original L40–44 async lifecycle",
+        "support_url": "https://claude.com/resources/articles/async-tools",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier API announcement, not evidence that every workflow runs faster. Messages API GA and Managed Agents beta differ by platform; only independent work can progress while a result is pending."
+      },
+      {
+        "claim_zh": "支援Opus 4.8及更新模型，部分雲端平台只限Messages API。",
+        "evidence_locator": "Original L47 model/provider boundaries",
+        "support_url": "https://claude.com/resources/articles/async-tools",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier API announcement, not evidence that every workflow runs faster. Messages API GA and Managed Agents beta differ by platform; only independent work can progress while a result is pending."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "async tools在Messages API正式提供，Managed Agents仍屬beta。",
+        "evidence_locator": "Original L37 availability",
+        "support_url": "https://claude.com/resources/articles/async-tools",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier API announcement, not evidence that every workflow runs faster. Messages API GA and Managed Agents beta differ by platform; only independent work can progress while a result is pending."
+      },
+      {
+        "claim_zh": "應用可先回覆工具仍運行，稍後才交結果，Claude可做其他工作。",
+        "evidence_locator": "Original L40–44 async lifecycle",
+        "support_url": "https://claude.com/resources/articles/async-tools",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier API announcement, not evidence that every workflow runs faster. Messages API GA and Managed Agents beta differ by platform; only independent work can progress while a result is pending."
+      },
+      {
+        "claim_zh": "支援Opus 4.8及更新模型，部分雲端平台只限Messages API。",
+        "evidence_locator": "Original L47 model/provider boundaries",
+        "support_url": "https://claude.com/resources/articles/async-tools",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Supplier API announcement, not evidence that every workflow runs faster. Messages API GA and Managed Agents beta differ by platform; only independent work can progress while a result is pending."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-14T07:02:40+08:00",
+    "independent_review": {
+      "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+      "second_pass_accessed_at_hkt": "2026-12-14T07:02:40+08:00",
+      "source_reopen_reference": [
+        "turn665163598view0",
+        "turn760229915view2",
+        "turn665163598view1"
+      ],
+      "finding": "Preserve Opus 4.8+ and provider-specific Messages-only routes. Slow result is pending, not complete; no implication that dependent tasks may use missing data."
+    },
+    "review_notes": "Preserve Opus 4.8+ and provider-specific Messages-only routes. Slow result is pending, not complete; no implication that dependent tasks may use missing data.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 26,
+      "business_impact": 22,
+      "actionability": 17,
+      "market_relevance": 13,
+      "novelty": 9,
+      "total": 87
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "Agent tools can return running state and supply results later.",
+      "source_locator": "Original L27 date; L37–44 async behavior; L47 model/platform availability; platform release notes December 9 L49–53",
+      "source_url": "https://claude.com/resources/articles/async-tools",
+      "event_change": "Async tool support generally available in Messages API, beta in Managed Agents.",
+      "affected_workflow": "Long-running dataset checks while drafting independent campaign notes.",
+      "specific_decision": "測一次延遲資料查詢，驗證代理會等待真實結果才寫入相關結論。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "Running-state handling, late result arrival and dependent-step blocking are specific integration acceptance cases.",
+      "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+      "reviewed_at_hkt": "2026-12-14T07:02:40+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Test"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "Agent tools can return running state and supply results later.",
+    "source_locator": "Original L27 date; L37–44 async behavior; L47 model/platform availability; platform release notes December 9 L49–53",
+    "source_url": "https://claude.com/resources/articles/async-tools",
+    "event_change": "Async tool support generally available in Messages API, beta in Managed Agents.",
+    "affected_workflow": "Long-running dataset checks while drafting independent campaign notes.",
+    "specific_decision": "測一次延遲資料查詢，驗證代理會等待真實結果才寫入相關結論。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "Running-state handling, late result arrival and dependent-step blocking are specific integration acceptance cases.",
+    "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+    "reviewed_at_hkt": "2026-12-14T07:02:40+08:00"
+  },
+  "localization_review": {
+    "url": "https://claude.com/resources/articles/async-tools",
+    "title_zh_hant": "Claude非同步工具讓代理邊等邊工作，結果依賴仍須處理",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "source_dates",
+      "risk_qualifiers",
+      "ai_relevance",
+      "substitution_test"
+    ],
+    "simplified_editorial_note": "简体用“异步工具、运行中、依赖步骤”。区分Messages API正式提供与Managed Agents beta；运行中不译成已完成，保留平台及模型范围，不能承诺所有任务提速。",
+    "simplified_copy": {
+      "title": "Claude异步工具让代理边等边工作，结果依赖仍须处理",
+      "summary": "Anthropic于12月9日推出异步工具：Messages API已正式提供，Managed Agents以beta支持，工具结果可稍后交回。",
+      "highlights": [
+        "应用先标示工具运行中，Claude可处理其他独立工作。",
+        "支持Opus 4.8及更新模型，部分供应平台仅提供Messages API路线。"
+      ],
+      "why": "编辑推论：数据检查不必阻塞所有准备工作，会改变代理流程调度；团队可让独立草稿先行，依赖分析结果的决策仍要等待。",
+      "next_step": "测一次延迟数据查询，验证代理会等待真实结果才写入相关结论。",
+      "detail": "异步改变的是工具调用的回应流程，并非让工具瞬间完成，也不代表所有步骤都可并行。应用需保留运行状态、接收稍后结果，并处理错误或取消。对活动报告而言，可以先整理不依赖新数据的段落；花费、转化及受众结论仍须等数据回来。接入前亦要核对模型及云端供应商所支持的功能范围。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "reviewed_at_hkt": "2026-12-14T07:03:29+08:00",
+    "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-12-14T07:03:29+08:00",
+    "decision": "PASS",
+    "finding": "Compared three-language factual parity, attribution, availability and story-specific implications; retained original source review time."
+  }
+}
