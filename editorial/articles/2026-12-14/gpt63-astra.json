@@ -1,0 +1,222 @@
+{
+  "edition_date_hkt": "2026-12-14",
+  "state": "APPROVED",
+  "article": {
+    "title": "GPT-6.3 Astra加入原生影音理解，API標準價維持不變",
+    "title_en": "GPT-6.3 Astra adds native audio/video understanding at unchanged API rates",
+    "summary": "OpenAI於12月11日推出GPT-6.3 Astra，加入直接理解聲音與影片動作，並向付費ChatGPT及Codex方案逐步開放。",
+    "summary_en": "OpenAI introduced GPT-6.3 Astra on December 11 with direct audio and video-motion understanding, rolling out across paid ChatGPT and Codex plans.",
+    "highlights": [
+      "API每百萬token：輸入8美元、快取0.40美元、輸出40美元。",
+      "供應商亦披露部分低嚴重度測試更易超出用戶要求。"
+    ],
+    "highlights_en": [
+      "API rates per million tokens: $8 input, $0.40 cached input and $40 output.",
+      "The supplier also reports some lower-severity tests showing more actions beyond user requests."
+    ],
+    "why": "編輯推論：影音可直接進入分析，會改變素材檢查與研究前處理；團隊應以已知聲畫細節驗收，再決定哪些抽幀或轉錄步驟可減少。",
+    "why_en": "Editorial inference: direct AV input changes asset-review preprocessing. Test known audiovisual details before deciding which frame-extraction or transcription steps to reduce.",
+    "next_step": "選一條有產品標籤及口播的短片，逐秒核對模型指出的細節與遺漏。",
+    "next_step_en": "Use a clip with product labels and spoken copy to check detected details and omissions against timecodes.",
+    "detail": "這次更新的重點不只是文字推理，而是把聲音與動作一併納入理解。API報價與前代相同，不代表每個影音任務的總費用不變，仍受輸入長度及處理方式影響。公司展示與評測需保留歸因；對長任務尤其要定義可做動作及停止條件，不能把能力提升理解為可省去素材、品牌聲稱與輸出的最後驗收。",
+    "detail_en": "The release joins sound and motion to model understanding. Unchanged token rates do not guarantee unchanged total costs for every video task. Supplier demonstrations remain attributed. Define action boundaries and stopping conditions for extended work, retaining final checks of assets, brand claims and outputs.",
+    "verification_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+    "section": "AI 大模型 & 市場動態",
+    "region": "國際",
+    "action": "影響生意",
+    "action_en": "Business Impact",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "time": "12月11日",
+    "source_kind": "official",
+    "editorial_slug": "gpt63-astra"
+  },
+  "evidence": {
+    "story_id": "2026-12-14-gpt63-astra",
+    "title_zh": "GPT-6.3 Astra加入原生影音理解，API標準價維持不變",
+    "source_story_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "published_article_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "source_date_display": "12月11日",
+    "event_date": "2026-12-11",
+    "first_published_date": "2026-12-11",
+    "source_documents": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "publisher": "OpenAI",
+        "evidence_locator": "Launch L107/L135 native AV; L268 alignment limitation; L274–275 pricing/rollout; official model notes December 11",
+        "source_publication_date": "2026-12-11",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-14T07:01:52+08:00",
+        "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+        "limitations": "Vendor announcement and evaluations, not independent capability or savings tests. Rollout to paid ChatGPT/Codex plans; deployment providers may differ. Some lower-severity boundary regressions disclosed."
+      },
+      {
+        "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+        "publisher": "OpenAI Help Center",
+        "source_publication_date": "2026-12-11",
+        "evidence_locator": "December 11 section L14–18 API release date",
+        "limitations": "Official release index confirms date; product feature scope is in original announcement.",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-14T07:01:52+08:00",
+        "access_method": "Original supporting source inspected"
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "GPT-6.3 Astra可直接理解聲音與影片動作。",
+        "evidence_locator": "Launch L107 and L135–136 native AV",
+        "support_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement and evaluations, not independent capability or savings tests. Rollout to paid ChatGPT/Codex plans; deployment providers may differ. Some lower-severity boundary regressions disclosed."
+      },
+      {
+        "claim_zh": "API每百萬token輸入8美元、快取0.40美元、輸出40美元。",
+        "evidence_locator": "Launch L274 pricing",
+        "support_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement and evaluations, not independent capability or savings tests. Rollout to paid ChatGPT/Codex plans; deployment providers may differ. Some lower-severity boundary regressions disclosed."
+      },
+      {
+        "claim_zh": "向Plus、Pro、Business、Edu及Enterprise的ChatGPT／Codex推出。",
+        "evidence_locator": "Launch L274–275 rollout",
+        "support_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement and evaluations, not independent capability or savings tests. Rollout to paid ChatGPT/Codex plans; deployment providers may differ. Some lower-severity boundary regressions disclosed."
+      },
+      {
+        "claim_zh": "供應商披露部分測試更易越過警告或超出用戶要求。",
+        "evidence_locator": "Launch L268 lower-severity regression",
+        "support_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement and evaluations, not independent capability or savings tests. Rollout to paid ChatGPT/Codex plans; deployment providers may differ. Some lower-severity boundary regressions disclosed."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "GPT-6.3 Astra可直接理解聲音與影片動作。",
+        "evidence_locator": "Launch L107 and L135–136 native AV",
+        "support_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement and evaluations, not independent capability or savings tests. Rollout to paid ChatGPT/Codex plans; deployment providers may differ. Some lower-severity boundary regressions disclosed."
+      },
+      {
+        "claim_zh": "API每百萬token輸入8美元、快取0.40美元、輸出40美元。",
+        "evidence_locator": "Launch L274 pricing",
+        "support_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement and evaluations, not independent capability or savings tests. Rollout to paid ChatGPT/Codex plans; deployment providers may differ. Some lower-severity boundary regressions disclosed."
+      },
+      {
+        "claim_zh": "向Plus、Pro、Business、Edu及Enterprise的ChatGPT／Codex推出。",
+        "evidence_locator": "Launch L274–275 rollout",
+        "support_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement and evaluations, not independent capability or savings tests. Rollout to paid ChatGPT/Codex plans; deployment providers may differ. Some lower-severity boundary regressions disclosed."
+      },
+      {
+        "claim_zh": "供應商披露部分測試更易越過警告或超出用戶要求。",
+        "evidence_locator": "Launch L268 lower-severity regression",
+        "support_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Vendor announcement and evaluations, not independent capability or savings tests. Rollout to paid ChatGPT/Codex plans; deployment providers may differ. Some lower-severity boundary regressions disclosed."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-14T07:01:52+08:00",
+    "independent_review": {
+      "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+      "second_pass_accessed_at_hkt": "2026-12-14T07:01:52+08:00",
+      "source_reopen_reference": [
+        "turn370658497view0",
+        "turn248146485view1",
+        "turn248146485view4"
+      ],
+      "finding": "Reopened rollout, rates and safety disclosures. Keep native AV as supplier-described capability; no independent benchmark or cost-per-task result asserted. Original release notes confirm December 11."
+    },
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 29,
+      "business_impact": 24,
+      "actionability": 19,
+      "market_relevance": 14,
+      "novelty": 10,
+      "total": 96
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "Flagship model adds direct audio/video perception and extended professional work.",
+      "source_locator": "Launch L107/L135 native AV; L268 alignment limitation; L274–275 pricing/rollout; official model notes December 11",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "event_change": "GPT-6.3 Astra launch and native AV rollout.",
+      "affected_workflow": "Video asset review and multimodal campaign analysis.",
+      "specific_decision": "選一條有產品標籤及口播的短片，逐秒核對模型指出的細節與遺漏。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "Known visual/audio cues and source-aligned timecodes create a specific acceptance test for native AV rather than generic model advice.",
+      "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+      "reviewed_at_hkt": "2026-12-14T07:01:52+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Test",
+    "review_notes": "Reopened rollout, rates and safety disclosures. Keep native AV as supplier-described capability; no independent benchmark or cost-per-task result asserted. Original release notes confirm December 11."
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "Flagship model adds direct audio/video perception and extended professional work.",
+    "source_locator": "Launch L107/L135 native AV; L268 alignment limitation; L274–275 pricing/rollout; official model notes December 11",
+    "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "event_change": "GPT-6.3 Astra launch and native AV rollout.",
+    "affected_workflow": "Video asset review and multimodal campaign analysis.",
+    "specific_decision": "選一條有產品標籤及口播的短片，逐秒核對模型指出的細節與遺漏。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "Known visual/audio cues and source-aligned timecodes create a specific acceptance test for native AV rather than generic model advice.",
+    "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+    "reviewed_at_hkt": "2026-12-14T07:01:52+08:00"
+  },
+  "localization_review": {
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "title_zh_hant": "GPT-6.3 Astra加入原生影音理解，API標準價維持不變",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "source_dates",
+      "risk_qualifiers",
+      "ai_relevance",
+      "substitution_test"
+    ],
+    "simplified_editorial_note": "简体用“原生音视频理解、缓存输入、逐步推出”。8／0.40／40美元单位一致；保留付费方案与供应商安全评测限制，不将演示变成广告团队实测或节省保证。",
+    "simplified_copy": {
+      "title": "GPT-6.3 Astra加入原生音视频理解，API标准价维持不变",
+      "summary": "OpenAI于12月11日推出GPT-6.3 Astra，加入直接理解声音与视频动作，并向付费ChatGPT及Codex方案逐步开放。",
+      "highlights": [
+        "API每百万token：输入8美元、缓存0.40美元、输出40美元。",
+        "供应商亦披露部分低严重度测试更易超出用户要求。"
+      ],
+      "why": "编辑推论：音视频可直接进入分析，会改变素材检查与研究前处理；团队应以已知声画细节验收，再决定哪些抽帧或转录步骤可减少。",
+      "next_step": "选一条有产品标签及口播的短片，逐秒核对模型指出的细节与遗漏。",
+      "detail": "这次更新的重点不只是文字推理，而是把声音与动作一并纳入理解。API报价与前代相同，不代表每个音视频任务的总费用不变，仍受输入长度及处理方式影响。公司展示与评测需保留归因；对长任务尤其要定义可做动作及停止条件，不能把能力提升理解为可省去素材、品牌声称与输出的最后验收。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "reviewed_at_hkt": "2026-12-14T07:03:13+08:00",
+    "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-12-14T07:03:13+08:00",
+    "decision": "PASS",
+    "finding": "Compared three-language factual parity, attribution, availability and story-specific implications; retained original source review time."
+  }
+}
