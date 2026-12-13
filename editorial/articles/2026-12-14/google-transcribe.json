@@ -18,8 +18,8 @@
     "why_en": "Editorial inference: long audio and glossaries change interview and support-content processing. Segment material around diarization limits and check brand names and numbers.",
     "next_step": "建立品牌與產品詞表，以短多人錄音及長單人錄音分別驗證時間戳和說話者標記。",
     "next_step_en": "Build a brand/product glossary and separately test timestamps and speaker labels on short multi-speaker and long single-speaker audio.",
-    "detail": "即時與批次模型針對不同輸入流程，不能把兩者限制混為一談。詞表可提供專業用語背景，不等於所有專有名詞或帳戶數字都必然正確。涉及引語、客戶承諾或字幕的內容，仍應回聽關鍵片段；長錄音可一次處理的上限，也不代表整段都支援相同人數的說話者分離。",
-    "detail_en": "Streaming and batch models address different input workflows. A glossary supplies context without guaranteeing every name or account number is correct. Review critical quotations, customer commitments and subtitles against the recording. The maximum continuous input duration does not imply that the same speaker-separation capacity applies throughout that file.",
+    "detail": "即時與批次模型針對不同輸入流程，不能把兩者限制混為一談。詞表可提供專業用語背景，不等於所有專有名詞或帳戶數字都必然正確。涉及引語、客戶承諾或字幕的內容，仍應回聽關鍵片段；長錄音可一次處理的上限，也不代表整段都支援相同人數的說話者分離。應按實際素材分開測試。",
+    "detail_en": "Streaming and batch models address different input workflows. A glossary supplies context without guaranteeing every name or account number is correct. Review critical quotations, customer commitments and subtitles against the recording. The maximum continuous input duration does not imply that the same speaker-separation capacity applies throughout that file. Test the workflows separately on representative material.",
     "section": "創意生產工具",
     "region": "國際",
     "action": "可即用",
@@ -62,7 +62,7 @@
       },
       {
         "claim_zh": "batch可處理最長8小時音訊及逐詞時間戳。",
-        "evidence_locator": "L255,281",
+        "evidence_locator": "Original source lines L255,281",
         "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
         "status": "attributed",
         "second_pass_checked": true,
@@ -70,7 +70,7 @@
       },
       {
         "claim_zh": "兩者最多1000個自訂詞；batch八人辨識限少於15分鐘錄音。",
-        "evidence_locator": "L285,289",
+        "evidence_locator": "Original source lines L285,289",
         "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
         "status": "attributed",
         "second_pass_checked": true,
@@ -88,7 +88,7 @@
       },
       {
         "claim_zh": "batch可處理最長8小時音訊及逐詞時間戳。",
-        "evidence_locator": "L255,281",
+        "evidence_locator": "Original source lines L255,281",
         "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
         "status": "attributed",
         "second_pass_checked": true,
@@ -96,7 +96,7 @@
       },
       {
         "claim_zh": "兩者最多1000個自訂詞；batch八人辨識限少於15分鐘錄音。",
-        "evidence_locator": "L285,289",
+        "evidence_locator": "Original source lines L285,289",
         "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
         "status": "attributed",
         "second_pass_checked": true,
@@ -179,7 +179,7 @@
       ],
       "why": "编辑推论：长录音与专名词表改变采访及客服内容处理；团队应按说话者分离限制切分素材，再以品牌名称及数字抽查转录。",
       "next_step": "建立品牌与产品词表，以短多人录音及长单人录音分别验证时间戳和说话者标记。",
-      "detail": "实时与批次模型针对不同输入流程，不能把两者限制混为一谈。词表可提供专业用语背景，不等于所有专有名词或账户数字都必然正确。涉及引语、客户承诺或字幕的内容，仍应回听关键片段；长录音可一次处理的上限，也不代表整段都支持相同人数的说话者分离。"
+      "detail": "实时与批次模型针对不同输入流程，不能把两者限制混为一谈。词表可提供专业用语背景，不等于所有专有名词或账户数字都必然正确。涉及引语、客户承诺或字幕的内容，仍应回听关键片段；长录音可一次处理的上限，也不代表整段都支持相同人数的说话者分离。应按实际素材分开测试。"
     },
     "decision": "approved_for_ai_assisted_localization",
     "reviewed_at_hkt": "2026-12-14T07:13:13+08:00",
