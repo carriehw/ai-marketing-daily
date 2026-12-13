@@ -1,0 +1,205 @@
+{
+  "edition_date_hkt": "2026-12-14",
+  "state": "APPROVED",
+  "article": {
+    "title": "Ling-3.2-flash發布MIT權重，部署需求須與API分開評估",
+    "title_en": "Ling-3.2-flash publishes MIT weights with separate hosting requirements",
+    "summary": "inclusionAI於12月7日把Ling-3.2-flash權重上載Hugging Face，採MIT授權，支援文字、圖片與影片輸入。",
+    "summary_en": "inclusionAI uploaded Ling-3.2-flash weights to Hugging Face on December 7 under MIT, supporting text, image and video input.",
+    "highlights": [
+      "新進展是權重發布，並非首次提供託管API。",
+      "百萬上下文範例採多GPU與YaRN延伸設定。"
+    ],
+    "highlights_en": [
+      "The new development is weights publication, not first hosted API access.",
+      "The million-context example uses multiple GPUs and YaRN extension settings."
+    ],
+    "why": "編輯推論：權重可下載後，客戶素材處理增加自建選項；採購需把授權及運算需求列清，再比較託管與自建的完整成本。",
+    "why_en": "Editorial inference: downloadable weights add a self-hosting option for client assets. Compare licensing and compute requirements with managed-service costs.",
+    "next_step": "請技術團隊按模型卡估算目標上下文的硬體配置，再安排有標準答案的素材測試。",
+    "next_step_en": "Estimate hardware for the target context from the model card, then test assets with known reference answers.",
+    "detail": "模型卡列出推理框架及部署指令，亦有供應商自評的程式與文件表現。這些內容說明可評估的能力，不能當成行銷流程已通過驗收。權重發布日期與較早的API供應是兩件事；百萬上下文範例還涉及延伸設定與大型運算配置。團隊需要另核對記憶體、維護及資料處理責任，不應只憑模型名稱判斷部署成本。",
+    "detail_en": "The card supplies runtime instructions and supplier coding/document benchmarks, which do not certify a marketing workflow. Weights publication is distinct from earlier API availability. The million-context example involves extension settings and large compute configurations. Evaluate memory, maintenance and data-processing responsibility before estimating hosting costs.",
+    "section": "AI 大模型 & 市場動態",
+    "region": "中國",
+    "action": "可即用",
+    "action_en": "Ready to Use",
+    "source": "inclusionAI / Hugging Face",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+    "time": "12月7日",
+    "source_kind": "official",
+    "editorial_slug": "ling32-weights"
+  },
+  "evidence": {
+    "story_id": "2026-12-14-ling32-weights",
+    "title_zh": "Ling-3.2-flash發布MIT權重，部署需求須與API分開評估",
+    "source_story_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+    "published_article_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+    "source_date_display": "12月7日",
+    "event_date": "2026-12-07",
+    "first_published_date": "2026-12-07",
+    "source_documents": [
+      {
+        "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+        "publisher": "inclusionAI / Hugging Face",
+        "evidence_locator": "Model card L55 MIT, L76 modalities/context, L114 deployment; official commit history December 7 upload L187–205",
+        "source_publication_date": "2026-12-07",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-14T07:01:53+08:00",
+        "access_method": "Original read and separate source reopening; timestamp records completion of factual review",
+        "limitations": "Model card contains supplier benchmarks; not independent tests. December 7 refers to newly published weights, not first hosted API launch. Parameter metadata differs, so omit total count. Deployment needs substantial compute."
+      },
+      {
+        "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/commits/main",
+        "publisher": "inclusionAI / Hugging Face",
+        "source_publication_date": "2026-12-07",
+        "evidence_locator": "December 7 L187–205 upload and initial commit",
+        "limitations": "Repository history dates the artifact publication; not the earlier hosted API's launch.",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-14T07:01:53+08:00",
+        "access_method": "Original supporting source inspected"
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "Ling-3.2-flash權重庫採MIT授權。",
+        "evidence_locator": "Model card L55 licence; commit history L189 upload",
+        "support_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Model card contains supplier benchmarks; not independent tests. December 7 refers to newly published weights, not first hosted API launch. Parameter metadata differs, so omit total count. Deployment needs substantial compute."
+      },
+      {
+        "claim_zh": "支援文字、圖片及影片輸入。",
+        "evidence_locator": "Model card L76 modalities",
+        "support_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Model card contains supplier benchmarks; not independent tests. December 7 refers to newly published weights, not first hosted API launch. Parameter metadata differs, so omit total count. Deployment needs substantial compute."
+      },
+      {
+        "claim_zh": "100萬上下文部署範例使用多GPU及YaRN設定。",
+        "evidence_locator": "Model card L114–125 deployment recipe",
+        "support_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Model card contains supplier benchmarks; not independent tests. December 7 refers to newly published weights, not first hosted API launch. Parameter metadata differs, so omit total count. Deployment needs substantial compute."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "Ling-3.2-flash權重庫採MIT授權。",
+        "evidence_locator": "Model card L55 licence; commit history L189 upload",
+        "support_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Model card contains supplier benchmarks; not independent tests. December 7 refers to newly published weights, not first hosted API launch. Parameter metadata differs, so omit total count. Deployment needs substantial compute."
+      },
+      {
+        "claim_zh": "支援文字、圖片及影片輸入。",
+        "evidence_locator": "Model card L76 modalities",
+        "support_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Model card contains supplier benchmarks; not independent tests. December 7 refers to newly published weights, not first hosted API launch. Parameter metadata differs, so omit total count. Deployment needs substantial compute."
+      },
+      {
+        "claim_zh": "100萬上下文部署範例使用多GPU及YaRN設定。",
+        "evidence_locator": "Model card L114–125 deployment recipe",
+        "support_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Model card contains supplier benchmarks; not independent tests. December 7 refers to newly published weights, not first hosted API launch. Parameter metadata differs, so omit total count. Deployment needs substantial compute."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-14T07:01:53+08:00",
+    "independent_review": {
+      "method": "Same assistant separately reopened sources and challenged factual scope. No independent human reviewer or product trial claimed.",
+      "second_pass_accessed_at_hkt": "2026-12-14T07:01:53+08:00",
+      "source_reopen_reference": [
+        "turn120634743view1",
+        "turn760229915view1",
+        "turn248146485view3"
+      ],
+      "finding": "Confirmed MIT weights and dated December 7 repository upload. Hosted API existed earlier, so headline is weights publication. One-million-context recipe uses YaRN; do not call it native context or laptop-sized."
+    },
+    "review_notes": "Confirmed MIT weights and dated December 7 repository upload. Hosted API existed earlier, so headline is weights publication. One-million-context recipe uses YaRN; do not call it native context or laptop-sized.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 27,
+      "business_impact": 22,
+      "actionability": 18,
+      "market_relevance": 13,
+      "novelty": 9,
+      "total": 89
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "New downloadable multimodal model weights under MIT.",
+      "source_locator": "Model card L55 MIT, L76 modalities/context, L114 deployment; official commit history December 7 upload L187–205",
+      "source_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "event_change": "Ling-3.2-flash weights published after earlier hosted access.",
+      "affected_workflow": "Self-hosted processing of client documents and visual assets.",
+      "specific_decision": "請技術團隊按模型卡估算目標上下文的硬體配置，再安排有標準答案的素材測試。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "MIT licence, multimodal inputs and multi-GPU context recipe define hosting feasibility.",
+      "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+      "reviewed_at_hkt": "2026-12-14T07:01:53+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Test"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "New downloadable multimodal model weights under MIT.",
+    "source_locator": "Model card L55 MIT, L76 modalities/context, L114 deployment; official commit history December 7 upload L187–205",
+    "source_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+    "event_change": "Ling-3.2-flash weights published after earlier hosted access.",
+    "affected_workflow": "Self-hosted processing of client documents and visual assets.",
+    "specific_decision": "請技術團隊按模型卡估算目標上下文的硬體配置，再安排有標準答案的素材測試。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "MIT licence, multimodal inputs and multi-GPU context recipe define hosting feasibility.",
+    "inference_label": "why and next_step are editorial implications, not measured outcomes.",
+    "reviewed_at_hkt": "2026-12-14T07:01:53+08:00"
+  },
+  "localization_review": {
+    "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+    "title_zh_hant": "Ling-3.2-flash發布MIT權重，部署需求須與API分開評估",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "source_dates",
+      "risk_qualifiers",
+      "ai_relevance",
+      "substitution_test"
+    ],
+    "simplified_editorial_note": "简体用“开放权重、部署、内存、推理”。12月7日指权重发布，不能改写为首次API上线；百万上下文依配置，不写成原生上下文或普通电脑即可运行。",
+    "simplified_copy": {
+      "title": "Ling-3.2-flash发布MIT权重，部署需求须与API分开评估",
+      "summary": "inclusionAI于12月7日把Ling-3.2-flash权重上传Hugging Face，采用MIT授权，支持文字、图片与视频输入。",
+      "highlights": [
+        "新进展是权重发布，并非首次提供托管API。",
+        "百万上下文示例采用多GPU与YaRN延伸设置。"
+      ],
+      "why": "编辑推论：权重可下载后，客户素材处理增加自建选项；采购需把授权及运算需求列清，再比较托管与自建的完整成本。",
+      "next_step": "请技术团队按模型卡估算目标上下文的硬件配置，再安排有标准答案的素材测试。",
+      "detail": "模型卡列出推理框架及部署指令，亦有供应商自评的程序与文件表现。这些内容说明可评估的能力，不能当成营销流程已通过验收。权重发布日期与较早的API供应是两件事；百万上下文范例还涉及延伸设置与大型运算配置。团队需要另核对内存、维护及数据处理责任，不应只凭模型名称判断部署成本。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "reviewed_at_hkt": "2026-12-14T07:03:21+08:00",
+    "method": "Same assistant compared actual Simplified output against Traditional Chinese and English dates, numbers, scope and risks; Mainland terminology edited. No independent human proofreader."
+  },
+  "wording_review": {
+    "reviewed_at_hkt": "2026-12-14T07:03:21+08:00",
+    "decision": "PASS",
+    "finding": "Compared three-language factual parity, attribution, availability and story-specific implications; retained original source review time."
+  }
+}
