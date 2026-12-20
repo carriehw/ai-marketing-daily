@@ -31,5 +31,39 @@
   "approved_count": 15,
   "first_section_count": 7,
   "brand_case_count": 0,
-  "selection_reason": "Fifteen fully reviewed distinct stories completed. Remaining candidates retained as unverified reserves rather than filler. China represented by DeepSeek; no unsupported Hong Kong brand case added."
+  "selection_reason": "Fifteen fully reviewed distinct stories completed. Remaining candidates retained as unverified reserves rather than filler. China represented by DeepSeek; no unsupported Hong Kong brand case added.",
+  "duplicate_check": {
+    "archive_latest_date": "2026-12-14",
+    "archive_story_count": 1878,
+    "selected_url_overlaps": 0,
+    "event_review": "Same-event Windows expansion merged into Skydive; paired Muse and Gemini Live models merged. Salesforce GA distinct from prior Gemini partnership; portfolio story covers separate product release."
+  },
+  "validation": {
+    "packet": "PASS15",
+    "article_packets": "PASS15",
+    "chronology": "PASS47",
+    "tests": "PASS69",
+    "locales": "PASS conversion and render",
+    "newsletter": "PASS15full and six highlights",
+    "previous_ci_failure": "Missing supporting link fixed by adding actual read/reopened official source; no thresholds changed.",
+    "current_run_id": 50692889828,
+    "workflow_conclusion": "success",
+    "live_status": "PUBLISHED & VERIFIED",
+    "actual_language_article_counts": {
+      "en": 15,
+      "zh-hant": 15,
+      "zh-hans": 15
+    },
+    "newsletter_full_story_count": 15,
+    "source_evidence_hashes_match": true,
+    "live_assets_byte_matched": 25,
+    "verified_at_hkt": "2026-12-21T07:10:57+08:00",
+    "workflow_url": "https://github.com/carriehw/ai-marketing-daily/actions/runs/50692889828"
+  },
+  "policy_followup": {
+    "stage": "Supplemental coverage check after live acceptance; not added to story count",
+    "source": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+    "publication_date": "2026-12-15",
+    "disposition": "Unapproved reserve; company advocacy for proposed2027laws, not enacted regulation. Full claim-specific second pass/localization not completed; no publication approval."
+  }
 }
