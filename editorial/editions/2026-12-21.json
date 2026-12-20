@@ -58,7 +58,8 @@
         "action": "可即用",
         "action_en": "Ready to Use",
         "source_kind": "official",
-        "editorial_slug": "deepseek1214"
+        "editorial_slug": "deepseek1214",
+        "verification_url": "https://api-docs.deepseek.com/news/news261214/"
       },
       {
         "title": "Gemini Decision 2以機率回答固定問題，企業入口仍為預覽",
@@ -587,6 +588,16 @@
             "access_state": "accessible",
             "accessed_at_hkt": "2026-12-21T07:01:25.000+08:00",
             "limitations": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
+          },
+          {
+            "url": "https://api-docs.deepseek.com/news/news261214/",
+            "publisher": "DeepSeek",
+            "source_publication_date": "2026-12-14",
+            "source_class": "A",
+            "access_state": "accessible",
+            "accessed_at_hkt": "2026-12-21T07:09:35.000+08:00",
+            "evidence_locator": "Official dated release L34–35 availability/parallel calls; L45–47 required harness and permission",
+            "limitations": "Same-issuer supporting detail, not independent performance evidence."
           }
         ],
         "claims": [
@@ -647,12 +658,14 @@
           "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
           "source_reopen_reference": [
             "turn976388217view1",
-            "turn289514207view1"
+            "turn289514207view1",
+            "turn235261119view0",
+            "turn157260378view0"
           ],
           "second_pass_accessed_at_hkt": "2026-12-21T07:01:25.000+08:00",
           "finding": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
         },
-        "review_notes": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred.",
+        "review_notes": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred. Supporting dated release separately read/reopened at 2026-12-21T07:09:35.000+08:00; no factual copy changed.",
         "editorial_decision": "approved",
         "needs_human_review": false,
         "editorial_relevance_score": {
