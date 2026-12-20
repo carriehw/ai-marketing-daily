@@ -1,0 +1,456 @@
+{
+  "edition_date": "2026-12-21",
+  "scope": "AI-assisted Simplified Chinese editorial localization review, not independent human proofreading or product testing",
+  "method": "Per-story Chinese/English fact and caveat parity reviewed; existing OpenCC and marketing glossary build produces Simplified Chinese, with per-story lexical and risk review notes. No independent human proofreader.",
+  "quality_policy": {
+    "mandatory_languages": [
+      "en",
+      "zh-Hant",
+      "zh-Hans"
+    ],
+    "no_added_factual_claims": true,
+    "keep_original_links_and_dates": true,
+    "do_not_erase_uncertainty": true,
+    "do_not_silently_translate_urls_or_identifiers": true,
+    "legacy_archives": "Original historic snapshots, not retrospectively re-factchecked",
+    "human_editorial_review": "No human approval claimed"
+  },
+  "items": [
+    {
+      "url": "https://api-docs.deepseek.com/updates/",
+      "title_zh_hant": "DeepSeek更新Flash-1214，保留API名稱與價格",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体保留模型版本1214与API名称，区分网页、应用和API更新；电脑操作需要框架及权限，不把供应商基准转换为投放回报或所有任务提速保证。",
+      "simplified_copy": {
+        "title": "DeepSeek更新Flash-1214，保留API名称与价格",
+        "summary": "DeepSeek于12月14日更新V4.1-Flash-1214，网页、应用及API均已提供，仍以deepseek-flash调用。",
+        "highlights": [
+          "API调用方式及价格不变，工具可并行调用。",
+          "电脑操作需配合代理框架、清晰指示及相应权限。"
+        ],
+        "why": "编辑推论：同一API名称指向新版本，会改变既有自动化的实际行为；运营团队应重跑已保存任务，确认并行查询及写入次序。",
+        "next_step": "用既有报告流程做回归检查，逐项比对数据查询、画面操作及最终输出。",
+        "detail": "价格与名称沿用并不代表行为完全相同，长流程尤其需要检查依赖关系。可以并行取得的数据，与必须按次序完成的修改应分开处理。供应商评测采用特定框架与测试集，不能直接推算代理商的交付时间；实际采用时宜保存任务输入、工具记录及结果，确认更新没有改变重要报告的含义。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+      "method": "Same-assistant complete Traditional/English factual parity and Simplified vocabulary/risk review; no independent human proofreading."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "title_zh_hant": "Gemini Decision 2以機率回答固定問題，企業入口仍為預覽",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“决策模型、概率、公开预览”。零输出费用不等于整个流程免费，企业入口保留preview，概率分数不是实际转化率；不复用未经核对的排行榜数字。",
+      "simplified_copy": {
+        "title": "Gemini Decision 2以概率回答固定问题，企业入口仍为预览",
+        "summary": "Google于12月15日推出Gemini Decision 2，针对指定问题回传各选项概率，通过Decisions API提供。",
+        "highlights": [
+          "输入可包括文字、图像、音频、视频及PDF。",
+          "每百万输入token为0.10美元，输出不收费；Gemini for business属公开预览。"
+        ],
+        "why": "编辑推论：固定问题可直接评分，改变素材分类与查询路由；团队应先定义可接受错判率，再决定哪些低风险判断可自动完成。",
+        "next_step": "以已有人手标签的素材测试分类，另设低信心分数的复核门槛。",
+        "detail": "这种模型适合从明确选项作判断，不能用分数取代问题设计。营销团队需要先界定素材是否符合某项条件，再比较模型与既有标签的差异；涉及合规或重要品牌判断时，仍应保留复核。输入计费及预览资格亦要放进成本估算，不能把没有生成文字的费用理解为整套分类服务完全免费。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+      "method": "Same-assistant complete Traditional/English factual parity and Simplified vocabulary/risk review; no independent human proofreading."
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "title_zh_hant": "NVIDIA推出開放Nemotron決策模型，兩種模式處理固定選項",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“状态、选项、概率、微调”。开放模型不延伸为任意硬件效果已证实；fast及accurate两模式分清，不把合作伙伴不同指标拼成统一准确率。",
+      "simplified_copy": {
+        "title": "NVIDIA推出开放Nemotron决策模型，两种模式处理固定选项",
+        "summary": "NVIDIA于12月15日推出Nemotron 3.5 Decision，这款可定制的8B模型以概率回复固定选项。",
+        "highlights": [
+          "输入由状态、问题及选项组成，不需生成解释段落。",
+          "提供fast及accurate模式，权重可下载并支持自建部署。"
+        ],
+        "why": "编辑推论：可自行部署的判断模型增加路由选择，改变名单分级系统；数据团队应比较两种模式在自有标签上的错判与延迟。",
+        "next_step": "选一项固定名单分级问题，测试两模式与既有规则的差异，保留低信心转交人工。",
+        "detail": "fast模式可在同一输入上一次处理多个问题，accurate模式则把问题与背景一起重新读取。两种方式的取舍须在实际数据上检查，不能只看模型大小或供应商示范。合作伙伴使用不同任务与衡量标准，结果并不可直接互比；自行部署还需估算运行与维护责任，再判断是否适合现有名单分级流程。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+      "method": "Same-assistant complete Traditional/English factual parity and Simplified vocabulary/risk review; no independent human proofreading."
+    },
+    {
+      "url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+      "title_zh_hant": "Claude帳戶可登入支援插件，功能仍屬beta",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“登录、注册、支持插件”。登录身份不等于数据权限、订阅权益或付费服务已包含，保留beta与支持名单范围，未上线伙伴不写成可用。",
+      "simplified_copy": {
+        "title": "Claude账户可登录支持插件，功能仍属beta",
+        "summary": "Anthropic于12月16日推出Sign in with Claude beta，用户可用Claude账户注册或登录支持插件。",
+        "highlights": [
+          "适用Free、Pro、Max、Ultra及Team方案，仅处理注册与登录。",
+          "开发者可在Claude Console建立应用；HubSpot及Plaud列为待推出。"
+        ],
+        "why": "编辑推论：插件登录步骤减少，改变工具试用入口；营销运营应分开核对身份登录与数据授权，避免把账户连上视为全部权限已批准。",
+        "next_step": "在一个支持插件检查登录、数据授权及付费步骤，记录取消连接后的账户处理方式。",
+        "detail": "这项更新处理的是账户入口，并未表示插件的所有功能都包含在Claude订阅内。对需要管理多个营销工具的团队，采用时应分清谁建立账户、哪个工作区持有数据，以及后续由谁管理授权。beta及合作伙伴名单亦有边界，实际导入宜从已支持服务开始，不宜按待推出项目制定交付承诺。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+      "method": "Same-assistant complete Traditional/English factual parity and Simplified vocabulary/risk review; no independent human proofreading."
+    },
+    {
+      "url": "https://openai.com/index/meet-skydive/",
+      "title_zh_hant": "Skydive把文字與語音變成桌面操作，沿用既有使用額度",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“桌面操作、鼠标、使用额度”。保留Pro地区排除及Business Premium资格，Windows为同事件后续；不把不保存屏幕影像扩大成不保留任何记录。",
+      "simplified_copy": {
+        "title": "Skydive把文字与语音变成桌面操作，沿用既有使用额度",
+        "summary": "OpenAI于12月14日推出Skydive，从ChatGPT桌面应用读取画面及操作软件，首发于macOS。",
+        "highlights": [
+          "公告更新已加入Windows；用户可用文字或语音指示并随时中断。",
+          "首发Pro有部分欧洲地区排除，Business Premium全球提供，操作沿用ChatGPT及Codex额度。"
+        ],
+        "why": "编辑推论：桌面操作跨越没有API的步骤，改变素材整理与工具教学；团队应先验证人工接管和耗额，再评估可重复任务。",
+        "next_step": "用测试文件夹演练素材分类，观察中断、软件延迟与使用额度消耗。",
+        "detail": "这种互动方式可协助执行画面上的操作，仍受软件加载与网站反应速度限制。对活动素材管理，应先测试分类及搬移等可恢复步骤，再考虑更重要的写入工作。用户可通过鼠标或停止操作接管，团队验收时亦应确认实际行为，而非只采用供应商速度示范。地区资格、方案及既有额度均会影响可用时间。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-21T07:03:42.000+08:00",
+      "method": "Same-assistant complete Traditional/English factual parity and Simplified vocabulary/risk review; no independent human proofreading."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "title_zh_hant": "Gemini Live雙模型分工：多語代理與英語優先全雙工",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“全双工、实时、多语言”。Live1与Duplex1的语言优化和移动端入口分清，不把70多语言自动套到Duplex；排行榜不是客服转化成效。",
+      "simplified_copy": {
+        "title": "Gemini Live双模型分工：多语代理与英语优先全双工",
+        "summary": "Google于12月16日公布Gemini Live 1与Live Duplex 1，分别面向大规模语音代理及同步音视频对话。",
+        "highlights": [
+          "Live 1涵盖70多种语言；Duplex 1主要针对英语优化。",
+          "两者可在AI Studio及Live Interactions API使用，手机端公告指向Live 1。"
+        ],
+        "why": "编辑推论：对话模式与语言能力分开，改变多语客服选型；香港团队应先决定需要同步插话还是多语任务，再分别验证。",
+        "next_step": "以英语插话及粤英混合任务分开测试，记录错听、工具交接及中断情况。",
+        "detail": "同步聆听、观看与说话是互动设计的新选择，不等于所有语言都有相同品质。把两个模型合看成一张能力清单，容易把手机可用范围或多语支持读错。客服试点宜保留原来的转人工路径，针对门店噪音、产品名称及自然插话检查任务是否完成，不能单靠声音自然度或供应商排名选型。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-21T07:03:42.000+08:00",
+      "method": "Same-assistant complete Traditional/English factual parity and Simplified vocabulary/risk review; no independent human proofreading."
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "title_zh_hant": "GPT-Live-1.2加入同步影音，手機視訊限指定付費方案",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体保留付费移动视频与Free/Go Quip的区别，摄像头由用户开启；不把看见画面等同已确认步骤完成，也不将ChatGPT声线数量套用API。",
+      "simplified_copy": {
+        "title": "GPT-Live-1.2加入同步音视频，手机视频限指定付费方案",
+        "summary": "OpenAI于12月18日推出GPT-Live-1.2，可同步聆听、说话及观看；开发者亦可经API使用。",
+        "highlights": [
+          "iOS及Android的实时视频与画面分享提供给Plus、Pro、Business及Enterprise。",
+          "Free与Go默认为Quip；模型仍可能看错细字、漏掉快速动作或误判步骤完成。"
+        ],
+        "why": "编辑推论：画面能加入语音指导，改变产品示范与远端支持；品牌应先测试文字及步骤辨识，再决定哪些指示可交给视频代理。",
+        "next_step": "用非敏感产品示范测试包装细字及漏做步骤，核对代理会否错称完成。",
+        "detail": "相机只有在用户开启视频时使用，分享的画面仍需控制客户及个人数据。对零售教学而言，说得流畅并不能证明模型已看清产品或动作；应以具体步骤及错误类型作验收。供应商亦明列误读及漏看限制，因此重要承诺与完成确认仍需另行核对，不能把示范中的成功经验推广到所有商品与环境。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-21T07:03:42.000+08:00",
+      "method": "Same-assistant complete Traditional/English factual parity and Simplified vocabulary/risk review; no independent human proofreading."
+    },
+    {
+      "url": "https://openai.com/index/market-beyond-your-means/",
+      "title_zh_hant": "ChatGPT推出Marketing插件，把品牌背景接入活動流程",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体使用“营销插件、品牌指南、工作区”。保留套餐、地区及权限限制，合作插件需另行连接；不把客户证言或演示速度写成所有团队可实现的成效。",
+      "simplified_copy": {
+        "title": "ChatGPT推出Marketing插件，把品牌背景接入活动流程",
+        "summary": "OpenAI于12月18日公布ChatGPT for Marketing，以Marketing插件连接团队工具及既有品牌数据。",
+        "highlights": [
+          "合作插件涵盖研究、设计、视频及成效分析等流程。",
+          "使用范围按方案、地区及工作区设置而异，需连接相应工具。"
+        ],
+        "why": "编辑推论：品牌背景跨工具重用，改变brief到素材的交接；团队应先确认每步使用哪个批准版本，再测试整条活动流程。",
+        "next_step": "以一个旧活动brief测试品牌指南引用与素材修改，核对各合作插件的权限和费用。",
+        "detail": "团队可把指南、模板与历史活动整理成可重用背景，连接设计与衡量工具时仍要核对实际数据来源。对代理商而言，最适合先测试的是跨工具交接是否保留客户批准版本，而非直接把自动生成结果投入正式活动。公告中的客户证言及示范各有特定环境，并未证明其他组织有相同节省时间或投放回报。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-21T07:01:24.000+08:00",
+      "method": "Same-assistant complete Traditional/English factual parity and Simplified vocabulary/risk review; no independent human proofreading."
+    },
+    {
+      "url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+      "title_zh_hant": "Adobe新增個人代理流量與交易工具，商戶控制可售商品",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“个人AI代理、流量、商家授权”。公告功能不写成所有客户已全面启用，识别访问和发现摩擦不是增量销售证明；商家与用户同意及商品价格控制保留。",
+      "simplified_copy": {
+        "title": "Adobe新增个人代理流量与交易工具，商户控制可售商品",
+        "summary": "Adobe于12月16日公布CX Enterprise新功能，协助品牌观察个人AI代理的探索、网站互动及交易。",
+        "highlights": [
+          "Personal Agent Optimization显示代理流量及寻找内容，Sites Optimizer找出任务阻力。",
+          "Commerce Business Agent让商户控制商品、价格及可授权操作，交易保留同意要求。"
+        ],
+        "why": "编辑推论：代理访客可独立观察，改变电商漏斗诊断；品牌应先找出验证及结账阻力，再决定哪些代理可获哪些商品与操作。",
+        "next_step": "盘点代理访客的搜索与结账路径，向供应商确认账户可用功能及商品／价格控制。",
+        "detail": "品牌过往可能把代理与其他自动流量混在一起，新工具的重点是观察任务而非只累计访问。实际导入仍需确认识别方式与商户允许的交易范围，避免把显示商品理解为同意自动成交。供应商的流量趋势及相关转化比较不等于工具带来增量回报，预算应按可观察任务与可验证摩擦改善安排。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-21T07:05:25.000+08:00",
+      "method": "Same-assistant complete Traditional/English factual parity and Simplified vocabulary/risk review; no independent human proofreading."
+    },
+    {
+      "url": "https://www.invoca.com/press-release/invoca-empowers-marketers-to-build-lead-converting-ai-agents-that-win-the-speed-to-lead-race",
+      "title_zh_hant": "Invoca Agent Studio加入模擬買家測試，代理須經發布才上線",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“模拟买家、语音角色、发布”。50次为最多模拟对话，不是成功成交或真实客户；客户包含功能不译成所有用户免费，保留发布批准门槛。",
+      "simplified_copy": {
+        "title": "Invoca Agent Studio加入模拟买家测试，代理须经发布才上线",
+        "summary": "Invoca于12月15日更新Agent Studio，加入协助建立及测试电话、短讯与网页名单代理的工具。",
+        "highlights": [
+          "Scout可建立代理草稿，一次可执行最多50次模拟对话。",
+          "语音角色及护栏可预先审阅，代理须由营销人员发布才上线。"
+        ],
+        "why": "编辑推论：名单代理可先接受模拟压力测试，改变付费流量交付前验收；团队应把产品承诺及转人工情境加入测试，再接真实名单。",
+        "next_step": "建立缺货、无法报价与客户要求真人三种情境，检查代理是否正确限制承诺。",
+        "detail": "模拟测试让团队在接触真实客户前观察代理回应，仍不能取代正式流量中的监测。语音与护栏设置亦需由负责品牌及产品信息的人审阅，尤其涉及价格、服务范围与转交真人。最多模拟次数属工具容量，不是已证明的转化结果；试点应保留既有流程作比较，再决定是否扩大接入名单。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-21T07:05:25.000+08:00",
+      "method": "Same-assistant complete Traditional/English factual parity and Simplified vocabulary/risk review; no independent human proofreading."
+    },
+    {
+      "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+      "title_zh_hant": "Salesforce in Claude正式提供，擴展至行銷、營收與商務技能",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体区分“正式提供”与Agent Tracing beta，技能要有相应Salesforce许可；不是上期Google合作重发，不把已有合同容量写成无限或全套免费。",
+      "simplified_copy": {
+        "title": "Salesforce in Claude正式提供，扩展至营销、营收与商务技能",
+        "summary": "Salesforce于12月15日宣布其Claude插件正式提供，从销售扩展至营销、营收及商务团队。",
+        "highlights": [
+          "活动、报价及B2B采购技能沿用Salesforce权限与业务规则。",
+          "须Claude Team或Enterprise及相应Salesforce产品授权；Agent Tracing仍为beta。"
+        ],
+        "why": "编辑推论：CRM写入可在Claude完成，改变活动与报价交接；运营主管应按技能逐项核对产品授权及负责人，再扩大代理权限。",
+        "next_step": "先用一个测试活动验证既有权限、代理身份与改动批准，确认追踪beta可见范围。",
+        "detail": "正式提供及新增业务技能是这次公告的进展，不能与其他AI平台合作视为同一个入口。营销与商务操作涉及不同产品授权及既有规则，连接成功仍不足以确认所有功能可用。团队宜先列出谁能建立受众、修改活动或批准价格，并保留改动记录，再按可见的实际功能安排跨部门交付。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-21T07:05:25.000+08:00",
+      "method": "Same-assistant complete Traditional/English factual parity and Simplified vocabulary/risk review; no independent human proofreading."
+    },
+    {
+      "url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+      "title_zh_hant": "Marketing Cloud擴展AI探索與研究，Campaign Agent正式提供",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“组合、客户研究、目标细分”。逐项保留GA、beta和规划状态，不把案例数字当统一成效；与Claude插件文章分别覆盖产品组合和操作入口，不重复计同一宣布。",
+      "simplified_copy": {
+        "title": "Marketing Cloud扩展AI探索与研究，Campaign Agent正式提供",
+        "summary": "Salesforce于12月16日扩展Marketing Cloud组合，加入AI品牌探索、客户研究及按目标运作的活动代理。",
+        "highlights": [
+          "Palmata及Listen Labs已提供，Campaign Agent在Marketing Cloud Next正式提供。",
+          "ChatGPT插件的15项营销技能仍为beta，其他连接及细分能力部分属规划。"
+        ],
+        "why": "编辑推论：AI探索、研究与活动执行进入同一组合，改变采购边界；CMO应分清现有可用流程与路线图，先确认要解决哪个决策缺口。",
+        "next_step": "把AI品牌观测、客户访谈及活动执行列成三项需求，逐项核对授权、输入数据及开放阶段。",
+        "detail": "组合扩展并不表示每项功能有相同推出时间或都在现有合同内。品牌观测与客户研究产生的信号，亦不能直接当成活动带来的增量收入。团队可先选一个明确问题比较新旧流程，确认数据如何进入活动决策，再考虑扩大采购；公告中的个别客户成效未构成对其他公司的回报保证。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-21T07:05:25.000+08:00",
+      "method": "Same-assistant complete Traditional/English factual parity and Simplified vocabulary/risk review; no independent human proofreading."
+    },
+    {
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "title_zh_hant": "Muse Image 2與Video 2同時推出，30秒片段可延伸與拼接",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“单段视频、拼接、时间点编辑”。30秒为单段，不把多场景成片当单次时长；API与应用功能不同，不称广告入口全面开放或权重已开源。",
+      "simplified_copy": {
+        "title": "Muse Image 2与Video 2同时推出，30秒片段可延伸与拼接",
+        "summary": "Meta于12月16日公布Muse Image 2与Video 2，整合图像编辑及音画同步的视频生成。",
+        "highlights": [
+          "Video 2单段最长30秒，可延伸片段或以多场景组成较长故事。",
+          "可用参考图或视频及指定时间点修改；开发入口为Meta Model API与Muse Code。"
+        ],
+        "why": "编辑推论：参考素材与时间点修改改变广告修片方式；制作人可先测同一产品跨镜头是否一致，再评估多场景版本成本。",
+        "next_step": "用一套已授权产品参考生成两个镜头，检查延伸后的标签、声音及外形。",
+        "detail": "单段生成、延伸及多场景拼接是不同制作步骤，不能只以最后成片长度判断模型能力。Meta描述了多个应用入口，功能亦按产品分开；广告团队导入前应确认实际账户可见范围。品牌外形与声音一致性仍需逐镜验收，供应商展示的叙事作品不代表所有商品包装或中文字都能准确保留。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-21T07:03:42.000+08:00",
+      "method": "Same-assistant complete Traditional/English factual parity and Simplified vocabulary/risk review; no independent human proofreading."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "title_zh_hant": "Lyria 4加入分軌及旋律保留修詞，配樂可局部改寫",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“分轨、音频参考、歌词改写”。人声上传有地区限制，水印不代表商业授权；保留原旋律的目标不保证译词韵律或品牌发音全部准确。",
+      "simplified_copy": {
+        "title": "Lyria 4加入分轨及旋律保留修词，配乐可局部改写",
+        "summary": "Google于12月15日在Flow Music推出Lyria 4，支持音频参考及不重做全曲的局部修改。",
+        "highlights": [
+          "可隔离或替换乐器与人声分轨，改写特定歌词或段落。",
+          "输出带SynthID音频水印；人声上传可用范围按地区而异。"
+        ],
+        "why": "编辑推论：局部配乐修订减少全曲重做的需要，改变多市场版本交接；音乐制作人应先验证品牌发音及原旋律保留程度。",
+        "next_step": "用已获授权旋律测一段不同语言歌词，检查发音、节奏及分轨导出需求。",
+        "detail": "分轨与局部修改提供更细的创作控制，并不等于可以任意使用第三方歌曲或人声。广告制作宜先确认参考录音及旋律的使用权，再检查生成段落是否符合品牌语气与市场用语。音频水印有助标示来源，仍不能取代授权及品质验收；人声上传亦须依实际地区与账户所开放功能安排。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-21T07:03:43.000+08:00",
+      "method": "Same-assistant complete Traditional/English factual parity and Simplified vocabulary/risk review; no independent human proofreading."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "title_zh_hant": "Google Flow代理預覽可組裝60秒多鏡頭影片，生成仍扣點數",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“多镜头成片、旁白、早期体验”。60秒为组装序列，不是单次模型片段；Ultra桌面及成年资格保留，规划免费不延伸为素材生成无限免费。",
+      "simplified_copy": {
+        "title": "Google Flow代理预览可组装60秒多镜头视频，生成仍扣点数",
+        "summary": "Google于12月15日开放重设Flow代理的早期体验，在同一对话规划、生成及修改多镜头视频。",
+        "highlights": [
+          "成片最长60秒，可局部换镜、修改文字及旁白时间。",
+          "限合资格18岁以上Ultra桌面用户；预览规划不额外收费，生成素材仍用标准点数。"
+        ],
+        "why": "编辑推论：分镜到剪辑留在同一对话，改变产品短片制作交接；团队应先验证局部修改与点数成本，再估算正式版本预算。",
+        "next_step": "以已批准分镜测一条多镜头短片，记录每次换镜与改旁白是否重生其他素材及扣点。",
+        "detail": "代理处理的是整个制作项目，单段视频能力与最后成片长度需要分开理解。品牌标志、旁白与镜头可分别修订，团队仍须检查修改是否影响其他片段。预览期间的规划费用与实际生成素材费用亦不同；先记录重做次数和点数，再判断这条流程是否适合现有短片交付及客户审批方式。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "reviewed_at_hkt": "2026-12-21T07:05:24.000+08:00",
+      "method": "Same-assistant complete Traditional/English factual parity and Simplified vocabulary/risk review; no independent human proofreading."
+    }
+  ],
+  "reviewed_at_hkt": "2026-12-21T07:07:19.000+08:00"
+}

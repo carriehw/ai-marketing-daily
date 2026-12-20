@@ -1,0 +1,1731 @@
+{
+  "schema_version": "1.0",
+  "edition_date_hkt": "2026-12-21",
+  "coverage_floor": 15,
+  "coverage_target": 20,
+  "verified_at_hkt": "2026-12-21T07:07:19.000+08:00",
+  "status": "approved",
+  "editorial_owner": "Carrie Hui",
+  "release_status": "pending_live_validation",
+  "audit_status": "same_assistant_original_source_and_reopen_review_completed",
+  "review_provenance": "Codex same-assistant original-source review, separate source reopening and factual challenge, then bilingual copy and Simplified localization risk review. No independent human approval or product trial claimed.",
+  "corrections": [
+    {
+      "finding": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
+    },
+    {
+      "finding": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation."
+    },
+    {
+      "finding": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded."
+    },
+    {
+      "finding": "Reopened beta scope: login/account creation only; not permission to access all data or waive partner fees. Free/Pro/Max/Ultra/Team listed; HubSpot and Plaud coming soon."
+    },
+    {
+      "finding": "Reopened limits and update. Original December14 Mac launch; same-event December18 Windows expansion consolidated. Pro excludes EEA/UK/Switzerland at launch, Business Premium global. Existing usage limits and app response delays remain; no speed benchmark reproduced."
+    },
+    {
+      "finding": "Reopened model separation:70+languages belongs Live1, Duplex primarily optimized English. Both Studio/API, mobile announcement names Live1. No comparable multilingual Duplex or independent benchmark claim."
+    },
+    {
+      "finding": "Reopened availability and limitations. Paid Plus/Pro/Business/Enterprise mobile video vs Free/Go Quip; API available. Small text, quick movements and missed steps remain error modes. App41voices/API40 differ; counts omitted."
+    },
+    {
+      "finding": "Reopened availability and setup. Plan, region and workspace settings vary; illustrative partner workflows and testimonials do not establish general ROI or all tools bundled."
+    },
+    {
+      "finding": "Reopened mechanisms and controls. Introducing suite not universal GA guarantee; merchant/user consent and authorized product/offer/action scope retained. Traffic correlations and forecast omitted, no incremental sales claim."
+    },
+    {
+      "finding": "Reopened publication control. Up50 simulated conversations not50real customers or success evidence. No agent live until marketer publishes; included controls for existing AgentStudio customers not free universal access. Speed/79%survey claims omitted."
+    },
+    {
+      "finding": "Reopened licensing and scope. GA expands August sales preview to marketing/revenue/commerce. Team/Enterprise plus respective Salesforce licences required, not allpaid/free. AgentTracing remainsbeta. Omit customer adoption/efficiency as generalized results."
+    },
+    {
+      "finding": "Reopened availability table. CampaignAgentGA in MarketingCloudNext;15ChatGPTskillsbeta. Contentful connector planned; goal segmentation/activation futurebeta. No case-study pipeline/5x/17%causation reproduced; portfolio launch one event."
+    },
+    {
+      "finding": "Reopened launch.30sec is single clip, longer stories stitched, not unlimited single generation. Hosted ModelAPI/MuseCode, no weight release claimed. Advantage+future phrasing not universal ads availability."
+    },
+    {
+      "finding": "Reopened control and rights scope. Audio references/stem edits in FlowMusic; vocal uploads vary by region. SynthID marks outputs but does not grant rights or indemnify advertising use. No partner performance claimed."
+    },
+    {
+      "finding": "Reopened footnote and workflow.60seconds is multi-shot assembled sequence. Eligible18+Ultra desktop early access, not all users. Planning/code no extra during preview but generated media uses normal credits."
+    }
+  ],
+  "stories": [
+    {
+      "story_id": "2026-12-21-deepseek1214",
+      "title_zh": "DeepSeek更新Flash-1214，保留API名稱與價格",
+      "source_story_url": "https://api-docs.deepseek.com/updates/",
+      "published_article_url": "https://api-docs.deepseek.com/updates/",
+      "source_date_display": "12月14日",
+      "event_date": "2026-12-14",
+      "first_published_date": "2026-12-14",
+      "source_documents": [
+        {
+          "url": "https://api-docs.deepseek.com/updates/",
+          "publisher": "DeepSeek",
+          "evidence_locator": "Change log December14 L14–17 release and access; Original L28 parallel tool calls; Original L30–32 computer-use harness and permissions",
+          "source_publication_date": "2026-12-14",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+          "limitations": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
+        },
+        {
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "publisher": "DeepSeek",
+          "source_publication_date": "2026-12-14",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-21T07:09:35.000+08:00",
+          "evidence_locator": "Official dated release L34–35 availability/parallel calls; L45–47 required harness and permission",
+          "limitations": "Same-issuer supporting detail, not independent performance evidence."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "DeepSeek於12月14日更新V4.1-Flash-1214，網頁、應用及API均已提供，仍以deepseek-flash呼叫。",
+          "evidence_locator": "Change log December14 L14–17 release and access",
+          "support_url": "https://api-docs.deepseek.com/updates/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
+        },
+        {
+          "claim_zh": "API呼叫方式及價格不變，工具可平行呼叫。",
+          "evidence_locator": "Original L28 parallel tool calls",
+          "support_url": "https://api-docs.deepseek.com/updates/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
+        },
+        {
+          "claim_zh": "電腦操作需配合代理框架、清晰指示及相應權限。",
+          "evidence_locator": "Original L30–32 computer-use harness and permissions",
+          "support_url": "https://api-docs.deepseek.com/updates/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "DeepSeek於12月14日更新V4.1-Flash-1214，網頁、應用及API均已提供，仍以deepseek-flash呼叫。",
+          "evidence_locator": "Change log December14 L14–17 release and access",
+          "support_url": "https://api-docs.deepseek.com/updates/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
+        },
+        {
+          "claim_zh": "API呼叫方式及價格不變，工具可平行呼叫。",
+          "evidence_locator": "Original L28 parallel tool calls",
+          "support_url": "https://api-docs.deepseek.com/updates/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
+        },
+        {
+          "claim_zh": "電腦操作需配合代理框架、清晰指示及相應權限。",
+          "evidence_locator": "Original L30–32 computer-use harness and permissions",
+          "support_url": "https://api-docs.deepseek.com/updates/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+      "independent_review": {
+        "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
+        "source_reopen_reference": [
+          "turn976388217view1",
+          "turn289514207view1",
+          "turn235261119view0",
+          "turn157260378view0"
+        ],
+        "second_pass_accessed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+        "finding": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
+      },
+      "review_notes": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred. Supporting dated release separately read/reopened at 2026-12-21T07:09:35.000+08:00; no factual copy changed.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 24,
+        "business_impact": 22,
+        "actionability": 17,
+        "market_relevance": 15,
+        "novelty": 9,
+        "total": 87
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "DeepSeek於12月14日更新V4.1-Flash-1214，網頁、應用及API均已提供，仍以deepseek-flash呼叫。",
+        "source_locator": "Change log December14 L14–17 release and access; Original L28 parallel tool calls; Original L30–32 computer-use harness and permissions",
+        "source_url": "https://api-docs.deepseek.com/updates/",
+        "event_change": "DeepSeek於12月14日更新V4.1-Flash-1214，網頁、應用及API均已提供，仍以deepseek-flash呼叫。",
+        "affected_workflow": "編輯推論：同一API名稱指向新版本，會改變既有自動化的實際行為；營運團隊應重跑已保存任務，確認平行查詢及寫入次序。",
+        "specific_decision": "用既有報告流程做回歸檢查，逐項比對資料查詢、畫面操作及最終輸出。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "用既有報告流程做回歸檢查，逐項比對資料查詢、畫面操作及最終輸出。",
+        "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+        "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-21-gemini-decision2",
+      "title_zh": "Gemini Decision 2以機率回答固定問題，企業入口仍為預覽",
+      "source_story_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "published_article_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source_date_display": "12月15日",
+      "event_date": "2026-12-15",
+      "first_published_date": "2026-12-15",
+      "source_documents": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "publisher": "Google",
+          "evidence_locator": "Original L218,241–242 release and probability output; Original L242 multimodal fixed questions; Original L326–329 input pricing and business public preview",
+          "source_publication_date": "2026-12-15",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+          "limitations": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Google於12月15日推出Gemini Decision 2，針對指定問題回傳各選項機率，透過Decisions API提供。",
+          "evidence_locator": "Original L218,241–242 release and probability output",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation."
+        },
+        {
+          "claim_zh": "輸入可包括文字、圖像、音訊、影片及PDF。",
+          "evidence_locator": "Original L242 multimodal fixed questions",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation."
+        },
+        {
+          "claim_zh": "每百萬輸入token為0.10美元，輸出不收費；Gemini for business屬公開預覽。",
+          "evidence_locator": "Original L326–329 input pricing and business public preview",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Google於12月15日推出Gemini Decision 2，針對指定問題回傳各選項機率，透過Decisions API提供。",
+          "evidence_locator": "Original L218,241–242 release and probability output",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation."
+        },
+        {
+          "claim_zh": "輸入可包括文字、圖像、音訊、影片及PDF。",
+          "evidence_locator": "Original L242 multimodal fixed questions",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation."
+        },
+        {
+          "claim_zh": "每百萬輸入token為0.10美元，輸出不收費；Gemini for business屬公開預覽。",
+          "evidence_locator": "Original L326–329 input pricing and business public preview",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+      "independent_review": {
+        "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
+        "source_reopen_reference": [
+          "turn726205896view4",
+          "turn289514207view2"
+        ],
+        "second_pass_accessed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+        "finding": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation."
+      },
+      "review_notes": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 24,
+        "business_impact": 22,
+        "actionability": 17,
+        "market_relevance": 12,
+        "novelty": 9,
+        "total": 84
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Google於12月15日推出Gemini Decision 2，針對指定問題回傳各選項機率，透過Decisions API提供。",
+        "source_locator": "Original L218,241–242 release and probability output; Original L242 multimodal fixed questions; Original L326–329 input pricing and business public preview",
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "event_change": "Google於12月15日推出Gemini Decision 2，針對指定問題回傳各選項機率，透過Decisions API提供。",
+        "affected_workflow": "編輯推論：固定問題可直接評分，改變素材分類與查詢路由；團隊應先定義可接受錯判率，再決定哪些低風險判斷可自動完成。",
+        "specific_decision": "以已有人手標籤的素材測試分類，另設低信心分數的覆核門檻。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "以已有人手標籤的素材測試分類，另設低信心分數的覆核門檻。",
+        "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+        "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-21-nemotron-decision",
+      "title_zh": "NVIDIA推出開放Nemotron決策模型，兩種模式處理固定選項",
+      "source_story_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "published_article_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "source_date_display": "12月15日",
+      "event_date": "2026-12-15",
+      "first_published_date": "2026-12-15",
+      "source_documents": [
+        {
+          "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          "publisher": "NVIDIA",
+          "evidence_locator": "Original L13,22 model release8B; Original L32–37 state/question/options and probabilities; Original L40–41 two modes; L75–81 download/deploy",
+          "source_publication_date": "2026-12-15",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+          "limitations": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "NVIDIA於12月15日推出Nemotron 3.5 Decision，這款可定制的8B模型以機率回覆固定選項。",
+          "evidence_locator": "Original L13,22 model release8B",
+          "support_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded."
+        },
+        {
+          "claim_zh": "輸入由狀態、問題及選項組成，不需生成解釋段落。",
+          "evidence_locator": "Original L32–37 state/question/options and probabilities",
+          "support_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded."
+        },
+        {
+          "claim_zh": "提供fast及accurate模式，權重可下載並支援自建部署。",
+          "evidence_locator": "Original L40–41 two modes; L75–81 download/deploy",
+          "support_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "NVIDIA於12月15日推出Nemotron 3.5 Decision，這款可定制的8B模型以機率回覆固定選項。",
+          "evidence_locator": "Original L13,22 model release8B",
+          "support_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded."
+        },
+        {
+          "claim_zh": "輸入由狀態、問題及選項組成，不需生成解釋段落。",
+          "evidence_locator": "Original L32–37 state/question/options and probabilities",
+          "support_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded."
+        },
+        {
+          "claim_zh": "提供fast及accurate模式，權重可下載並支援自建部署。",
+          "evidence_locator": "Original L40–41 two modes; L75–81 download/deploy",
+          "support_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+      "independent_review": {
+        "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
+        "source_reopen_reference": [
+          "turn260466946view1",
+          "turn289514207view3",
+          "turn129740930view4"
+        ],
+        "second_pass_accessed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+        "finding": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded."
+      },
+      "review_notes": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 24,
+        "business_impact": 22,
+        "actionability": 17,
+        "market_relevance": 12,
+        "novelty": 9,
+        "total": 84
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "NVIDIA於12月15日推出Nemotron 3.5 Decision，這款可定制的8B模型以機率回覆固定選項。",
+        "source_locator": "Original L13,22 model release8B; Original L32–37 state/question/options and probabilities; Original L40–41 two modes; L75–81 download/deploy",
+        "source_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+        "event_change": "NVIDIA於12月15日推出Nemotron 3.5 Decision，這款可定制的8B模型以機率回覆固定選項。",
+        "affected_workflow": "編輯推論：可自行部署的判斷模型增加路由選擇，改變名單分級系統；資料團隊應比較兩種模式在自有標籤上的錯判與延遲。",
+        "specific_decision": "選一項固定名單分級問題，測試兩模式與既有規則的差異，保留低信心轉交人工。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "選一項固定名單分級問題，測試兩模式與既有規則的差異，保留低信心轉交人工。",
+        "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+        "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-21-sign-in-claude",
+      "title_zh": "Claude帳戶可登入支援插件，功能仍屬beta",
+      "source_story_url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+      "published_article_url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+      "source_date_display": "12月16日",
+      "event_date": "2026-12-16",
+      "first_published_date": "2026-12-16",
+      "source_documents": [
+        {
+          "url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+          "publisher": "Anthropic",
+          "evidence_locator": "Changelog L14–17 December16 beta; Original L32–34 login/account creation only and eligible plans; Original L35–37 supported partners and developer console",
+          "source_publication_date": "2026-12-16",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+          "limitations": "Reopened beta scope: login/account creation only; not permission to access all data or waive partner fees. Free/Pro/Max/Ultra/Team listed; HubSpot and Plaud coming soon."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Anthropic於12月16日推出Sign in with Claude beta，用戶可用Claude帳戶註冊或登入支援插件。",
+          "evidence_locator": "Changelog L14–17 December16 beta",
+          "support_url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened beta scope: login/account creation only; not permission to access all data or waive partner fees. Free/Pro/Max/Ultra/Team listed; HubSpot and Plaud coming soon."
+        },
+        {
+          "claim_zh": "適用Free、Pro、Max、Ultra及Team方案，僅處理註冊與登入。",
+          "evidence_locator": "Original L32–34 login/account creation only and eligible plans",
+          "support_url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened beta scope: login/account creation only; not permission to access all data or waive partner fees. Free/Pro/Max/Ultra/Team listed; HubSpot and Plaud coming soon."
+        },
+        {
+          "claim_zh": "開發者可在Claude Console建立應用；HubSpot及Plaud列為待推出。",
+          "evidence_locator": "Original L35–37 supported partners and developer console",
+          "support_url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened beta scope: login/account creation only; not permission to access all data or waive partner fees. Free/Pro/Max/Ultra/Team listed; HubSpot and Plaud coming soon."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Anthropic於12月16日推出Sign in with Claude beta，用戶可用Claude帳戶註冊或登入支援插件。",
+          "evidence_locator": "Changelog L14–17 December16 beta",
+          "support_url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened beta scope: login/account creation only; not permission to access all data or waive partner fees. Free/Pro/Max/Ultra/Team listed; HubSpot and Plaud coming soon."
+        },
+        {
+          "claim_zh": "適用Free、Pro、Max、Ultra及Team方案，僅處理註冊與登入。",
+          "evidence_locator": "Original L32–34 login/account creation only and eligible plans",
+          "support_url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened beta scope: login/account creation only; not permission to access all data or waive partner fees. Free/Pro/Max/Ultra/Team listed; HubSpot and Plaud coming soon."
+        },
+        {
+          "claim_zh": "開發者可在Claude Console建立應用；HubSpot及Plaud列為待推出。",
+          "evidence_locator": "Original L35–37 supported partners and developer console",
+          "support_url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened beta scope: login/account creation only; not permission to access all data or waive partner fees. Free/Pro/Max/Ultra/Team listed; HubSpot and Plaud coming soon."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+      "independent_review": {
+        "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
+        "source_reopen_reference": [
+          "turn260466946view3",
+          "turn289514207view5"
+        ],
+        "second_pass_accessed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+        "finding": "Reopened beta scope: login/account creation only; not permission to access all data or waive partner fees. Free/Pro/Max/Ultra/Team listed; HubSpot and Plaud coming soon."
+      },
+      "review_notes": "Reopened beta scope: login/account creation only; not permission to access all data or waive partner fees. Free/Pro/Max/Ultra/Team listed; HubSpot and Plaud coming soon.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 24,
+        "business_impact": 22,
+        "actionability": 17,
+        "market_relevance": 12,
+        "novelty": 9,
+        "total": 84
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Anthropic於12月16日推出Sign in with Claude beta，用戶可用Claude帳戶註冊或登入支援插件。",
+        "source_locator": "Changelog L14–17 December16 beta; Original L32–34 login/account creation only and eligible plans; Original L35–37 supported partners and developer console",
+        "source_url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+        "event_change": "Anthropic於12月16日推出Sign in with Claude beta，用戶可用Claude帳戶註冊或登入支援插件。",
+        "affected_workflow": "編輯推論：插件登入步驟減少，改變工具試用入口；行銷營運應分開核對身份登入與資料授權，避免把帳戶連上視為全部權限已批准。",
+        "specific_decision": "在一個支援插件檢查登入、資料授權及付費步驟，記錄取消連接後的帳戶處理方式。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "在一個支援插件檢查登入、資料授權及付費步驟，記錄取消連接後的帳戶處理方式。",
+        "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+        "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-21-skydive",
+      "title_zh": "Skydive把文字與語音變成桌面操作，沿用既有使用額度",
+      "source_story_url": "https://openai.com/index/meet-skydive/",
+      "published_article_url": "https://openai.com/index/meet-skydive/",
+      "source_date_display": "12月14日",
+      "event_date": "2026-12-14",
+      "first_published_date": "2026-12-14",
+      "source_documents": [
+        {
+          "url": "https://openai.com/index/meet-skydive/",
+          "publisher": "OpenAI",
+          "evidence_locator": "Original L13,39–43 December14 Mac launch and eligibility; Original L36 Windows update; L51–55 input/interrupt/usage; Original L83–94 retention caveats and deployment limits",
+          "source_publication_date": "2026-12-14",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-21T07:03:42.000+08:00",
+          "limitations": "Reopened limits and update. Original December14 Mac launch; same-event December18 Windows expansion consolidated. Pro excludes EEA/UK/Switzerland at launch, Business Premium global. Existing usage limits and app response delays remain; no speed benchmark reproduced."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "OpenAI於12月14日推出Skydive，從ChatGPT桌面應用讀取畫面及操作軟件，首發於macOS。",
+          "evidence_locator": "Original L13,39–43 December14 Mac launch and eligibility",
+          "support_url": "https://openai.com/index/meet-skydive/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened limits and update. Original December14 Mac launch; same-event December18 Windows expansion consolidated. Pro excludes EEA/UK/Switzerland at launch, Business Premium global. Existing usage limits and app response delays remain; no speed benchmark reproduced."
+        },
+        {
+          "claim_zh": "公告更新已加入Windows；用戶可用文字或語音指示並隨時中斷。",
+          "evidence_locator": "Original L36 Windows update; L51–55 input/interrupt/usage",
+          "support_url": "https://openai.com/index/meet-skydive/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened limits and update. Original December14 Mac launch; same-event December18 Windows expansion consolidated. Pro excludes EEA/UK/Switzerland at launch, Business Premium global. Existing usage limits and app response delays remain; no speed benchmark reproduced."
+        },
+        {
+          "claim_zh": "首發Pro有部分歐洲地區排除，Business Premium全球提供，操作沿用ChatGPT及Codex額度。",
+          "evidence_locator": "Original L83–94 retention caveats and deployment limits",
+          "support_url": "https://openai.com/index/meet-skydive/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened limits and update. Original December14 Mac launch; same-event December18 Windows expansion consolidated. Pro excludes EEA/UK/Switzerland at launch, Business Premium global. Existing usage limits and app response delays remain; no speed benchmark reproduced."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "OpenAI於12月14日推出Skydive，從ChatGPT桌面應用讀取畫面及操作軟件，首發於macOS。",
+          "evidence_locator": "Original L13,39–43 December14 Mac launch and eligibility",
+          "support_url": "https://openai.com/index/meet-skydive/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened limits and update. Original December14 Mac launch; same-event December18 Windows expansion consolidated. Pro excludes EEA/UK/Switzerland at launch, Business Premium global. Existing usage limits and app response delays remain; no speed benchmark reproduced."
+        },
+        {
+          "claim_zh": "公告更新已加入Windows；用戶可用文字或語音指示並隨時中斷。",
+          "evidence_locator": "Original L36 Windows update; L51–55 input/interrupt/usage",
+          "support_url": "https://openai.com/index/meet-skydive/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened limits and update. Original December14 Mac launch; same-event December18 Windows expansion consolidated. Pro excludes EEA/UK/Switzerland at launch, Business Premium global. Existing usage limits and app response delays remain; no speed benchmark reproduced."
+        },
+        {
+          "claim_zh": "首發Pro有部分歐洲地區排除，Business Premium全球提供，操作沿用ChatGPT及Codex額度。",
+          "evidence_locator": "Original L83–94 retention caveats and deployment limits",
+          "support_url": "https://openai.com/index/meet-skydive/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened limits and update. Original December14 Mac launch; same-event December18 Windows expansion consolidated. Pro excludes EEA/UK/Switzerland at launch, Business Premium global. Existing usage limits and app response delays remain; no speed benchmark reproduced."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-21T07:03:42.000+08:00",
+      "independent_review": {
+        "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
+        "source_reopen_reference": [
+          "turn260466946view2",
+          "turn289514207view4"
+        ],
+        "second_pass_accessed_at_hkt": "2026-12-21T07:03:42.000+08:00",
+        "finding": "Reopened limits and update. Original December14 Mac launch; same-event December18 Windows expansion consolidated. Pro excludes EEA/UK/Switzerland at launch, Business Premium global. Existing usage limits and app response delays remain; no speed benchmark reproduced."
+      },
+      "review_notes": "Reopened limits and update. Original December14 Mac launch; same-event December18 Windows expansion consolidated. Pro excludes EEA/UK/Switzerland at launch, Business Premium global. Existing usage limits and app response delays remain; no speed benchmark reproduced.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 24,
+        "business_impact": 22,
+        "actionability": 17,
+        "market_relevance": 12,
+        "novelty": 9,
+        "total": 84
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "OpenAI於12月14日推出Skydive，從ChatGPT桌面應用讀取畫面及操作軟件，首發於macOS。",
+        "source_locator": "Original L13,39–43 December14 Mac launch and eligibility; Original L36 Windows update; L51–55 input/interrupt/usage; Original L83–94 retention caveats and deployment limits",
+        "source_url": "https://openai.com/index/meet-skydive/",
+        "event_change": "OpenAI於12月14日推出Skydive，從ChatGPT桌面應用讀取畫面及操作軟件，首發於macOS。",
+        "affected_workflow": "編輯推論：桌面操作跨越沒有API的步驟，改變素材整理與工具教學；團隊應先驗證人工接管和耗額，再評估可重複任務。",
+        "specific_decision": "用測試資料夾演練素材分類，觀察中斷、軟件延遲與使用額度消耗。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "用測試資料夾演練素材分類，觀察中斷、軟件延遲與使用額度消耗。",
+        "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+        "reviewed_at_hkt": "2026-12-21T07:03:42.000+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-21-gemini-live",
+      "title_zh": "Gemini Live雙模型分工：多語代理與英語優先全雙工",
+      "source_story_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "published_article_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source_date_display": "12月16日",
+      "event_date": "2026-12-16",
+      "first_published_date": "2026-12-16",
+      "source_documents": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "publisher": "Google",
+          "evidence_locator": "Original L218,249–250 December16 two-model release; Original L251–252 Live multilingual versus Duplex English focus; Original L253 AIStudio/API and mobile distinction",
+          "source_publication_date": "2026-12-16",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-21T07:03:42.000+08:00",
+          "limitations": "Reopened model separation:70+languages belongs Live1, Duplex primarily optimized English. Both Studio/API, mobile announcement names Live1. No comparable multilingual Duplex or independent benchmark claim."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Google於12月16日公布Gemini Live 1與Live Duplex 1，分別面向大規模語音代理及同步影音對話。",
+          "evidence_locator": "Original L218,249–250 December16 two-model release",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened model separation:70+languages belongs Live1, Duplex primarily optimized English. Both Studio/API, mobile announcement names Live1. No comparable multilingual Duplex or independent benchmark claim."
+        },
+        {
+          "claim_zh": "Live 1涵蓋70多種語言；Duplex 1主要針對英語優化。",
+          "evidence_locator": "Original L251–252 Live multilingual versus Duplex English focus",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened model separation:70+languages belongs Live1, Duplex primarily optimized English. Both Studio/API, mobile announcement names Live1. No comparable multilingual Duplex or independent benchmark claim."
+        },
+        {
+          "claim_zh": "兩者可在AI Studio及Live Interactions API使用，手機端公告指向Live 1。",
+          "evidence_locator": "Original L253 AIStudio/API and mobile distinction",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened model separation:70+languages belongs Live1, Duplex primarily optimized English. Both Studio/API, mobile announcement names Live1. No comparable multilingual Duplex or independent benchmark claim."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Google於12月16日公布Gemini Live 1與Live Duplex 1，分別面向大規模語音代理及同步影音對話。",
+          "evidence_locator": "Original L218,249–250 December16 two-model release",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened model separation:70+languages belongs Live1, Duplex primarily optimized English. Both Studio/API, mobile announcement names Live1. No comparable multilingual Duplex or independent benchmark claim."
+        },
+        {
+          "claim_zh": "Live 1涵蓋70多種語言；Duplex 1主要針對英語優化。",
+          "evidence_locator": "Original L251–252 Live multilingual versus Duplex English focus",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened model separation:70+languages belongs Live1, Duplex primarily optimized English. Both Studio/API, mobile announcement names Live1. No comparable multilingual Duplex or independent benchmark claim."
+        },
+        {
+          "claim_zh": "兩者可在AI Studio及Live Interactions API使用，手機端公告指向Live 1。",
+          "evidence_locator": "Original L253 AIStudio/API and mobile distinction",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened model separation:70+languages belongs Live1, Duplex primarily optimized English. Both Studio/API, mobile announcement names Live1. No comparable multilingual Duplex or independent benchmark claim."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-21T07:03:42.000+08:00",
+      "independent_review": {
+        "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
+        "source_reopen_reference": [
+          "turn949138320view0",
+          "turn289514207view6"
+        ],
+        "second_pass_accessed_at_hkt": "2026-12-21T07:03:42.000+08:00",
+        "finding": "Reopened model separation:70+languages belongs Live1, Duplex primarily optimized English. Both Studio/API, mobile announcement names Live1. No comparable multilingual Duplex or independent benchmark claim."
+      },
+      "review_notes": "Reopened model separation:70+languages belongs Live1, Duplex primarily optimized English. Both Studio/API, mobile announcement names Live1. No comparable multilingual Duplex or independent benchmark claim.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 24,
+        "business_impact": 22,
+        "actionability": 17,
+        "market_relevance": 12,
+        "novelty": 9,
+        "total": 84
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Google於12月16日公布Gemini Live 1與Live Duplex 1，分別面向大規模語音代理及同步影音對話。",
+        "source_locator": "Original L218,249–250 December16 two-model release; Original L251–252 Live multilingual versus Duplex English focus; Original L253 AIStudio/API and mobile distinction",
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "event_change": "Google於12月16日公布Gemini Live 1與Live Duplex 1，分別面向大規模語音代理及同步影音對話。",
+        "affected_workflow": "編輯推論：對話模式與語言能力分開，改變多語客服選型；香港團隊應先決定需要同步插話還是多語任務，再分別驗證。",
+        "specific_decision": "以英語插話及粵英混合任務分開測試，記錄錯聽、工具交接及中斷情況。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "以英語插話及粵英混合任務分開測試，記錄錯聽、工具交接及中斷情況。",
+        "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+        "reviewed_at_hkt": "2026-12-21T07:03:42.000+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-21-gpt-live1-2",
+      "title_zh": "GPT-Live-1.2加入同步影音，手機視訊限指定付費方案",
+      "source_story_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "published_article_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source_date_display": "12月18日",
+      "event_date": "2026-12-18",
+      "first_published_date": "2026-12-18",
+      "source_documents": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "publisher": "OpenAI",
+          "evidence_locator": "Original L13,39–44 date and full-duplex video; Original L128–130 paid plans/mobile vsQuip; Original L131–133 API and small-text/motion errors",
+          "source_publication_date": "2026-12-18",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-21T07:03:42.000+08:00",
+          "limitations": "Reopened availability and limitations. Paid Plus/Pro/Business/Enterprise mobile video vs Free/Go Quip; API available. Small text, quick movements and missed steps remain error modes. App41voices/API40 differ; counts omitted."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "OpenAI於12月18日推出GPT-Live-1.2，可同步聆聽、說話及觀看；開發者亦可經API使用。",
+          "evidence_locator": "Original L13,39–44 date and full-duplex video",
+          "support_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened availability and limitations. Paid Plus/Pro/Business/Enterprise mobile video vs Free/Go Quip; API available. Small text, quick movements and missed steps remain error modes. App41voices/API40 differ; counts omitted."
+        },
+        {
+          "claim_zh": "iOS及Android的即時視訊與畫面分享提供予Plus、Pro、Business及Enterprise。",
+          "evidence_locator": "Original L128–130 paid plans/mobile vsQuip",
+          "support_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened availability and limitations. Paid Plus/Pro/Business/Enterprise mobile video vs Free/Go Quip; API available. Small text, quick movements and missed steps remain error modes. App41voices/API40 differ; counts omitted."
+        },
+        {
+          "claim_zh": "Free與Go預設為Quip；模型仍可能看錯細字、漏掉快速動作或誤判步驟完成。",
+          "evidence_locator": "Original L131–133 API and small-text/motion errors",
+          "support_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened availability and limitations. Paid Plus/Pro/Business/Enterprise mobile video vs Free/Go Quip; API available. Small text, quick movements and missed steps remain error modes. App41voices/API40 differ; counts omitted."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "OpenAI於12月18日推出GPT-Live-1.2，可同步聆聽、說話及觀看；開發者亦可經API使用。",
+          "evidence_locator": "Original L13,39–44 date and full-duplex video",
+          "support_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened availability and limitations. Paid Plus/Pro/Business/Enterprise mobile video vs Free/Go Quip; API available. Small text, quick movements and missed steps remain error modes. App41voices/API40 differ; counts omitted."
+        },
+        {
+          "claim_zh": "iOS及Android的即時視訊與畫面分享提供予Plus、Pro、Business及Enterprise。",
+          "evidence_locator": "Original L128–130 paid plans/mobile vsQuip",
+          "support_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened availability and limitations. Paid Plus/Pro/Business/Enterprise mobile video vs Free/Go Quip; API available. Small text, quick movements and missed steps remain error modes. App41voices/API40 differ; counts omitted."
+        },
+        {
+          "claim_zh": "Free與Go預設為Quip；模型仍可能看錯細字、漏掉快速動作或誤判步驟完成。",
+          "evidence_locator": "Original L131–133 API and small-text/motion errors",
+          "support_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened availability and limitations. Paid Plus/Pro/Business/Enterprise mobile video vs Free/Go Quip; API available. Small text, quick movements and missed steps remain error modes. App41voices/API40 differ; counts omitted."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-21T07:03:42.000+08:00",
+      "independent_review": {
+        "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
+        "source_reopen_reference": [
+          "turn129740930view1",
+          "turn973031735view1"
+        ],
+        "second_pass_accessed_at_hkt": "2026-12-21T07:03:42.000+08:00",
+        "finding": "Reopened availability and limitations. Paid Plus/Pro/Business/Enterprise mobile video vs Free/Go Quip; API available. Small text, quick movements and missed steps remain error modes. App41voices/API40 differ; counts omitted."
+      },
+      "review_notes": "Reopened availability and limitations. Paid Plus/Pro/Business/Enterprise mobile video vs Free/Go Quip; API available. Small text, quick movements and missed steps remain error modes. App41voices/API40 differ; counts omitted.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 24,
+        "business_impact": 22,
+        "actionability": 17,
+        "market_relevance": 12,
+        "novelty": 9,
+        "total": 84
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "OpenAI於12月18日推出GPT-Live-1.2，可同步聆聽、說話及觀看；開發者亦可經API使用。",
+        "source_locator": "Original L13,39–44 date and full-duplex video; Original L128–130 paid plans/mobile vsQuip; Original L131–133 API and small-text/motion errors",
+        "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "event_change": "OpenAI於12月18日推出GPT-Live-1.2，可同步聆聽、說話及觀看；開發者亦可經API使用。",
+        "affected_workflow": "編輯推論：畫面能加入語音指導，改變產品示範與遠端支援；品牌應先測試文字及步驟辨識，再決定哪些指示可交給視訊代理。",
+        "specific_decision": "用非敏感產品示範測試包裝細字及漏做步驟，核對代理會否錯稱完成。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "用非敏感產品示範測試包裝細字及漏做步驟，核對代理會否錯稱完成。",
+        "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+        "reviewed_at_hkt": "2026-12-21T07:03:42.000+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-21-chatgpt-marketing",
+      "title_zh": "ChatGPT推出Marketing插件，把品牌背景接入活動流程",
+      "source_story_url": "https://openai.com/index/market-beyond-your-means/",
+      "published_article_url": "https://openai.com/index/market-beyond-your-means/",
+      "source_date_display": "12月18日",
+      "event_date": "2026-12-18",
+      "first_published_date": "2026-12-18",
+      "source_documents": [
+        {
+          "url": "https://openai.com/index/market-beyond-your-means/",
+          "publisher": "OpenAI",
+          "evidence_locator": "Original L14–27 launch date and contextual plugin; Original L44–53 connected research/design/measurement workflows; Original L94–96 setup and availability qualifiers",
+          "source_publication_date": "2026-12-18",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-21T07:01:24.000+08:00",
+          "limitations": "Reopened availability and setup. Plan, region and workspace settings vary; illustrative partner workflows and testimonials do not establish general ROI or all tools bundled."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "OpenAI於12月18日公布ChatGPT for Marketing，以Marketing插件連接團隊工具及既有品牌資料。",
+          "evidence_locator": "Original L14–27 launch date and contextual plugin",
+          "support_url": "https://openai.com/index/market-beyond-your-means/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened availability and setup. Plan, region and workspace settings vary; illustrative partner workflows and testimonials do not establish general ROI or all tools bundled."
+        },
+        {
+          "claim_zh": "合作插件涵蓋研究、設計、影片及成效分析等流程。",
+          "evidence_locator": "Original L44–53 connected research/design/measurement workflows",
+          "support_url": "https://openai.com/index/market-beyond-your-means/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened availability and setup. Plan, region and workspace settings vary; illustrative partner workflows and testimonials do not establish general ROI or all tools bundled."
+        },
+        {
+          "claim_zh": "使用範圍按方案、地區及工作區設定而異，需連接相應工具。",
+          "evidence_locator": "Original L94–96 setup and availability qualifiers",
+          "support_url": "https://openai.com/index/market-beyond-your-means/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened availability and setup. Plan, region and workspace settings vary; illustrative partner workflows and testimonials do not establish general ROI or all tools bundled."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "OpenAI於12月18日公布ChatGPT for Marketing，以Marketing插件連接團隊工具及既有品牌資料。",
+          "evidence_locator": "Original L14–27 launch date and contextual plugin",
+          "support_url": "https://openai.com/index/market-beyond-your-means/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened availability and setup. Plan, region and workspace settings vary; illustrative partner workflows and testimonials do not establish general ROI or all tools bundled."
+        },
+        {
+          "claim_zh": "合作插件涵蓋研究、設計、影片及成效分析等流程。",
+          "evidence_locator": "Original L44–53 connected research/design/measurement workflows",
+          "support_url": "https://openai.com/index/market-beyond-your-means/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened availability and setup. Plan, region and workspace settings vary; illustrative partner workflows and testimonials do not establish general ROI or all tools bundled."
+        },
+        {
+          "claim_zh": "使用範圍按方案、地區及工作區設定而異，需連接相應工具。",
+          "evidence_locator": "Original L94–96 setup and availability qualifiers",
+          "support_url": "https://openai.com/index/market-beyond-your-means/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened availability and setup. Plan, region and workspace settings vary; illustrative partner workflows and testimonials do not establish general ROI or all tools bundled."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-21T07:01:24.000+08:00",
+      "independent_review": {
+        "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
+        "source_reopen_reference": [
+          "turn976388217view0",
+          "turn289514207view0"
+        ],
+        "second_pass_accessed_at_hkt": "2026-12-21T07:01:24.000+08:00",
+        "finding": "Reopened availability and setup. Plan, region and workspace settings vary; illustrative partner workflows and testimonials do not establish general ROI or all tools bundled."
+      },
+      "review_notes": "Reopened availability and setup. Plan, region and workspace settings vary; illustrative partner workflows and testimonials do not establish general ROI or all tools bundled.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 28,
+        "business_impact": 22,
+        "actionability": 17,
+        "market_relevance": 12,
+        "novelty": 9,
+        "total": 88
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "OpenAI於12月18日公布ChatGPT for Marketing，以Marketing插件連接團隊工具及既有品牌資料。",
+        "source_locator": "Original L14–27 launch date and contextual plugin; Original L44–53 connected research/design/measurement workflows; Original L94–96 setup and availability qualifiers",
+        "source_url": "https://openai.com/index/market-beyond-your-means/",
+        "event_change": "OpenAI於12月18日公布ChatGPT for Marketing，以Marketing插件連接團隊工具及既有品牌資料。",
+        "affected_workflow": "編輯推論：品牌背景跨工具重用，改變brief到素材的交接；團隊應先確認每步使用哪個批准版本，再測試整條活動流程。",
+        "specific_decision": "以一個舊活動brief測試品牌指南引用與素材修改，核對各合作插件的權限和費用。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "以一個舊活動brief測試品牌指南引用與素材修改，核對各合作插件的權限和費用。",
+        "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+        "reviewed_at_hkt": "2026-12-21T07:01:24.000+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-21-adobe-agent-optimization",
+      "title_zh": "Adobe新增個人代理流量與交易工具，商戶控制可售商品",
+      "source_story_url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+      "published_article_url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+      "source_date_display": "12月16日",
+      "event_date": "2026-12-16",
+      "first_published_date": "2026-12-16",
+      "source_documents": [
+        {
+          "url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+          "publisher": "Adobe",
+          "evidence_locator": "Original L3,11 date/newCX capabilities; Original L23–25 agent traffic/friction/PAP; Original L28–30 CommerceBusinessAgent and merchant controls",
+          "source_publication_date": "2026-12-16",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-21T07:05:25.000+08:00",
+          "limitations": "Reopened mechanisms and controls. Introducing suite not universal GA guarantee; merchant/user consent and authorized product/offer/action scope retained. Traffic correlations and forecast omitted, no incremental sales claim."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Adobe於12月16日公布CX Enterprise新功能，協助品牌觀察個人AI代理的探索、網站互動及交易。",
+          "evidence_locator": "Original L3,11 date/newCX capabilities",
+          "support_url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened mechanisms and controls. Introducing suite not universal GA guarantee; merchant/user consent and authorized product/offer/action scope retained. Traffic correlations and forecast omitted, no incremental sales claim."
+        },
+        {
+          "claim_zh": "Personal Agent Optimization顯示代理流量及尋找內容，Sites Optimizer找出任務阻力。",
+          "evidence_locator": "Original L23–25 agent traffic/friction/PAP",
+          "support_url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened mechanisms and controls. Introducing suite not universal GA guarantee; merchant/user consent and authorized product/offer/action scope retained. Traffic correlations and forecast omitted, no incremental sales claim."
+        },
+        {
+          "claim_zh": "Commerce Business Agent讓商戶控制商品、價格及可授權操作，交易保留同意要求。",
+          "evidence_locator": "Original L28–30 CommerceBusinessAgent and merchant controls",
+          "support_url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened mechanisms and controls. Introducing suite not universal GA guarantee; merchant/user consent and authorized product/offer/action scope retained. Traffic correlations and forecast omitted, no incremental sales claim."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Adobe於12月16日公布CX Enterprise新功能，協助品牌觀察個人AI代理的探索、網站互動及交易。",
+          "evidence_locator": "Original L3,11 date/newCX capabilities",
+          "support_url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened mechanisms and controls. Introducing suite not universal GA guarantee; merchant/user consent and authorized product/offer/action scope retained. Traffic correlations and forecast omitted, no incremental sales claim."
+        },
+        {
+          "claim_zh": "Personal Agent Optimization顯示代理流量及尋找內容，Sites Optimizer找出任務阻力。",
+          "evidence_locator": "Original L23–25 agent traffic/friction/PAP",
+          "support_url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened mechanisms and controls. Introducing suite not universal GA guarantee; merchant/user consent and authorized product/offer/action scope retained. Traffic correlations and forecast omitted, no incremental sales claim."
+        },
+        {
+          "claim_zh": "Commerce Business Agent讓商戶控制商品、價格及可授權操作，交易保留同意要求。",
+          "evidence_locator": "Original L28–30 CommerceBusinessAgent and merchant controls",
+          "support_url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened mechanisms and controls. Introducing suite not universal GA guarantee; merchant/user consent and authorized product/offer/action scope retained. Traffic correlations and forecast omitted, no incremental sales claim."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-21T07:05:25.000+08:00",
+      "independent_review": {
+        "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
+        "source_reopen_reference": [
+          "turn726205896view3",
+          "turn973031735view2"
+        ],
+        "second_pass_accessed_at_hkt": "2026-12-21T07:05:25.000+08:00",
+        "finding": "Reopened mechanisms and controls. Introducing suite not universal GA guarantee; merchant/user consent and authorized product/offer/action scope retained. Traffic correlations and forecast omitted, no incremental sales claim."
+      },
+      "review_notes": "Reopened mechanisms and controls. Introducing suite not universal GA guarantee; merchant/user consent and authorized product/offer/action scope retained. Traffic correlations and forecast omitted, no incremental sales claim.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 28,
+        "business_impact": 22,
+        "actionability": 17,
+        "market_relevance": 12,
+        "novelty": 9,
+        "total": 88
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Adobe於12月16日公布CX Enterprise新功能，協助品牌觀察個人AI代理的探索、網站互動及交易。",
+        "source_locator": "Original L3,11 date/newCX capabilities; Original L23–25 agent traffic/friction/PAP; Original L28–30 CommerceBusinessAgent and merchant controls",
+        "source_url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+        "event_change": "Adobe於12月16日公布CX Enterprise新功能，協助品牌觀察個人AI代理的探索、網站互動及交易。",
+        "affected_workflow": "編輯推論：代理訪客可獨立觀察，改變電商漏斗診斷；品牌應先找出驗證及結帳阻力，再決定哪些代理可獲哪些商品與操作。",
+        "specific_decision": "盤點代理訪客的搜尋與結帳路徑，向供應商確認帳戶可用功能及商品／價格控制。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "盤點代理訪客的搜尋與結帳路徑，向供應商確認帳戶可用功能及商品／價格控制。",
+        "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+        "reviewed_at_hkt": "2026-12-21T07:05:25.000+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-21-invoca-agent-studio",
+      "title_zh": "Invoca Agent Studio加入模擬買家測試，代理須經發布才上線",
+      "source_story_url": "https://www.invoca.com/press-release/invoca-empowers-marketers-to-build-lead-converting-ai-agents-that-win-the-speed-to-lead-race",
+      "published_article_url": "https://www.invoca.com/press-release/invoca-empowers-marketers-to-build-lead-converting-ai-agents-that-win-the-speed-to-lead-race",
+      "source_date_display": "12月15日",
+      "event_date": "2026-12-15",
+      "first_published_date": "2026-12-15",
+      "source_documents": [
+        {
+          "url": "https://www.invoca.com/press-release/invoca-empowers-marketers-to-build-lead-converting-ai-agents-that-win-the-speed-to-lead-race",
+          "publisher": "Invoca",
+          "evidence_locator": "Original L4 December15 AgentStudio updates; Original L9–10 Scout drafts and up50simulated conversations; Original L11–12 publish gate and included controls",
+          "source_publication_date": "2026-12-15",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-21T07:05:25.000+08:00",
+          "limitations": "Reopened publication control. Up50 simulated conversations not50real customers or success evidence. No agent live until marketer publishes; included controls for existing AgentStudio customers not free universal access. Speed/79%survey claims omitted."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Invoca於12月15日更新Agent Studio，加入協助建立及測試電話、短訊與網頁名單代理的工具。",
+          "evidence_locator": "Original L4 December15 AgentStudio updates",
+          "support_url": "https://www.invoca.com/press-release/invoca-empowers-marketers-to-build-lead-converting-ai-agents-that-win-the-speed-to-lead-race",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened publication control. Up50 simulated conversations not50real customers or success evidence. No agent live until marketer publishes; included controls for existing AgentStudio customers not free universal access. Speed/79%survey claims omitted."
+        },
+        {
+          "claim_zh": "Scout可建立代理草稿，一次可執行最多50次模擬對話。",
+          "evidence_locator": "Original L9–10 Scout drafts and up50simulated conversations",
+          "support_url": "https://www.invoca.com/press-release/invoca-empowers-marketers-to-build-lead-converting-ai-agents-that-win-the-speed-to-lead-race",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened publication control. Up50 simulated conversations not50real customers or success evidence. No agent live until marketer publishes; included controls for existing AgentStudio customers not free universal access. Speed/79%survey claims omitted."
+        },
+        {
+          "claim_zh": "語音角色及護欄可預先審閱，代理須由行銷人員發布才上線。",
+          "evidence_locator": "Original L11–12 publish gate and included controls",
+          "support_url": "https://www.invoca.com/press-release/invoca-empowers-marketers-to-build-lead-converting-ai-agents-that-win-the-speed-to-lead-race",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened publication control. Up50 simulated conversations not50real customers or success evidence. No agent live until marketer publishes; included controls for existing AgentStudio customers not free universal access. Speed/79%survey claims omitted."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Invoca於12月15日更新Agent Studio，加入協助建立及測試電話、短訊與網頁名單代理的工具。",
+          "evidence_locator": "Original L4 December15 AgentStudio updates",
+          "support_url": "https://www.invoca.com/press-release/invoca-empowers-marketers-to-build-lead-converting-ai-agents-that-win-the-speed-to-lead-race",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened publication control. Up50 simulated conversations not50real customers or success evidence. No agent live until marketer publishes; included controls for existing AgentStudio customers not free universal access. Speed/79%survey claims omitted."
+        },
+        {
+          "claim_zh": "Scout可建立代理草稿，一次可執行最多50次模擬對話。",
+          "evidence_locator": "Original L9–10 Scout drafts and up50simulated conversations",
+          "support_url": "https://www.invoca.com/press-release/invoca-empowers-marketers-to-build-lead-converting-ai-agents-that-win-the-speed-to-lead-race",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened publication control. Up50 simulated conversations not50real customers or success evidence. No agent live until marketer publishes; included controls for existing AgentStudio customers not free universal access. Speed/79%survey claims omitted."
+        },
+        {
+          "claim_zh": "語音角色及護欄可預先審閱，代理須由行銷人員發布才上線。",
+          "evidence_locator": "Original L11–12 publish gate and included controls",
+          "support_url": "https://www.invoca.com/press-release/invoca-empowers-marketers-to-build-lead-converting-ai-agents-that-win-the-speed-to-lead-race",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened publication control. Up50 simulated conversations not50real customers or success evidence. No agent live until marketer publishes; included controls for existing AgentStudio customers not free universal access. Speed/79%survey claims omitted."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-21T07:05:25.000+08:00",
+      "independent_review": {
+        "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
+        "source_reopen_reference": [
+          "turn726205896view2",
+          "turn973031735view3"
+        ],
+        "second_pass_accessed_at_hkt": "2026-12-21T07:05:25.000+08:00",
+        "finding": "Reopened publication control. Up50 simulated conversations not50real customers or success evidence. No agent live until marketer publishes; included controls for existing AgentStudio customers not free universal access. Speed/79%survey claims omitted."
+      },
+      "review_notes": "Reopened publication control. Up50 simulated conversations not50real customers or success evidence. No agent live until marketer publishes; included controls for existing AgentStudio customers not free universal access. Speed/79%survey claims omitted.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 28,
+        "business_impact": 22,
+        "actionability": 17,
+        "market_relevance": 12,
+        "novelty": 9,
+        "total": 88
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Invoca於12月15日更新Agent Studio，加入協助建立及測試電話、短訊與網頁名單代理的工具。",
+        "source_locator": "Original L4 December15 AgentStudio updates; Original L9–10 Scout drafts and up50simulated conversations; Original L11–12 publish gate and included controls",
+        "source_url": "https://www.invoca.com/press-release/invoca-empowers-marketers-to-build-lead-converting-ai-agents-that-win-the-speed-to-lead-race",
+        "event_change": "Invoca於12月15日更新Agent Studio，加入協助建立及測試電話、短訊與網頁名單代理的工具。",
+        "affected_workflow": "編輯推論：名單代理可先接受模擬壓力測試，改變付費流量交付前驗收；團隊應把產品承諾及轉人工情境加入測試，再接真實名單。",
+        "specific_decision": "建立缺貨、無法報價與客戶要求真人三種情境，檢查代理是否正確限制承諾。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "建立缺貨、無法報價與客戶要求真人三種情境，檢查代理是否正確限制承諾。",
+        "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+        "reviewed_at_hkt": "2026-12-21T07:05:25.000+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-21-salesforce-claude-ga",
+      "title_zh": "Salesforce in Claude正式提供，擴展至行銷、營收與商務技能",
+      "source_story_url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+      "published_article_url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+      "source_date_display": "12月15日",
+      "event_date": "2026-12-15",
+      "first_published_date": "2026-12-15",
+      "source_documents": [
+        {
+          "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+          "publisher": "Salesforce",
+          "evidence_locator": "Original L11–14 December15 GA/expanded functions; Original L18–21 marketing/revenue/commerce and agent identity; Original L39–41 TeamEnterprise/licences/region; L21TracingBeta",
+          "source_publication_date": "2026-12-15",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-21T07:05:25.000+08:00",
+          "limitations": "Reopened licensing and scope. GA expands August sales preview to marketing/revenue/commerce. Team/Enterprise plus respective Salesforce licences required, not allpaid/free. AgentTracing remainsbeta. Omit customer adoption/efficiency as generalized results."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Salesforce於12月15日宣布其Claude插件正式提供，從銷售擴展至行銷、營收及商務團隊。",
+          "evidence_locator": "Original L11–14 December15 GA/expanded functions",
+          "support_url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened licensing and scope. GA expands August sales preview to marketing/revenue/commerce. Team/Enterprise plus respective Salesforce licences required, not allpaid/free. AgentTracing remainsbeta. Omit customer adoption/efficiency as generalized results."
+        },
+        {
+          "claim_zh": "活動、報價及B2B採購技能沿用Salesforce權限與業務規則。",
+          "evidence_locator": "Original L18–21 marketing/revenue/commerce and agent identity",
+          "support_url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened licensing and scope. GA expands August sales preview to marketing/revenue/commerce. Team/Enterprise plus respective Salesforce licences required, not allpaid/free. AgentTracing remainsbeta. Omit customer adoption/efficiency as generalized results."
+        },
+        {
+          "claim_zh": "須Claude Team或Enterprise及相應Salesforce產品授權；Agent Tracing仍為beta。",
+          "evidence_locator": "Original L39–41 TeamEnterprise/licences/region; L21TracingBeta",
+          "support_url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened licensing and scope. GA expands August sales preview to marketing/revenue/commerce. Team/Enterprise plus respective Salesforce licences required, not allpaid/free. AgentTracing remainsbeta. Omit customer adoption/efficiency as generalized results."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Salesforce於12月15日宣布其Claude插件正式提供，從銷售擴展至行銷、營收及商務團隊。",
+          "evidence_locator": "Original L11–14 December15 GA/expanded functions",
+          "support_url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened licensing and scope. GA expands August sales preview to marketing/revenue/commerce. Team/Enterprise plus respective Salesforce licences required, not allpaid/free. AgentTracing remainsbeta. Omit customer adoption/efficiency as generalized results."
+        },
+        {
+          "claim_zh": "活動、報價及B2B採購技能沿用Salesforce權限與業務規則。",
+          "evidence_locator": "Original L18–21 marketing/revenue/commerce and agent identity",
+          "support_url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened licensing and scope. GA expands August sales preview to marketing/revenue/commerce. Team/Enterprise plus respective Salesforce licences required, not allpaid/free. AgentTracing remainsbeta. Omit customer adoption/efficiency as generalized results."
+        },
+        {
+          "claim_zh": "須Claude Team或Enterprise及相應Salesforce產品授權；Agent Tracing仍為beta。",
+          "evidence_locator": "Original L39–41 TeamEnterprise/licences/region; L21TracingBeta",
+          "support_url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened licensing and scope. GA expands August sales preview to marketing/revenue/commerce. Team/Enterprise plus respective Salesforce licences required, not allpaid/free. AgentTracing remainsbeta. Omit customer adoption/efficiency as generalized results."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-21T07:05:25.000+08:00",
+      "independent_review": {
+        "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
+        "source_reopen_reference": [
+          "turn726205896view0",
+          "turn949138320view4",
+          "turn973031735view4"
+        ],
+        "second_pass_accessed_at_hkt": "2026-12-21T07:05:25.000+08:00",
+        "finding": "Reopened licensing and scope. GA expands August sales preview to marketing/revenue/commerce. Team/Enterprise plus respective Salesforce licences required, not allpaid/free. AgentTracing remainsbeta. Omit customer adoption/efficiency as generalized results."
+      },
+      "review_notes": "Reopened licensing and scope. GA expands August sales preview to marketing/revenue/commerce. Team/Enterprise plus respective Salesforce licences required, not allpaid/free. AgentTracing remainsbeta. Omit customer adoption/efficiency as generalized results.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 28,
+        "business_impact": 22,
+        "actionability": 17,
+        "market_relevance": 12,
+        "novelty": 9,
+        "total": 88
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Salesforce於12月15日宣布其Claude插件正式提供，從銷售擴展至行銷、營收及商務團隊。",
+        "source_locator": "Original L11–14 December15 GA/expanded functions; Original L18–21 marketing/revenue/commerce and agent identity; Original L39–41 TeamEnterprise/licences/region; L21TracingBeta",
+        "source_url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+        "event_change": "Salesforce於12月15日宣布其Claude插件正式提供，從銷售擴展至行銷、營收及商務團隊。",
+        "affected_workflow": "編輯推論：CRM寫入可在Claude完成，改變活動與報價交接；營運主管應按技能逐項核對產品授權及負責人，再擴大代理權限。",
+        "specific_decision": "先用一個測試活動驗證既有權限、代理身份與改動批准，確認追蹤beta可見範圍。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "先用一個測試活動驗證既有權限、代理身份與改動批准，確認追蹤beta可見範圍。",
+        "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+        "reviewed_at_hkt": "2026-12-21T07:05:25.000+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-21-salesforce-marketing-cloud",
+      "title_zh": "Marketing Cloud擴展AI探索與研究，Campaign Agent正式提供",
+      "source_story_url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+      "published_article_url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+      "source_date_display": "12月16日",
+      "event_date": "2026-12-16",
+      "first_published_date": "2026-12-16",
+      "source_documents": [
+        {
+          "url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+          "publisher": "Salesforce",
+          "evidence_locator": "Original L9,22–26 AI discovery/customer research portfolio; Original L43–47 available services and CampaignAgentGA; Original L48–53 roadmap,15ChatGPTskillsbeta and CAPI",
+          "source_publication_date": "2026-12-16",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-21T07:05:25.000+08:00",
+          "limitations": "Reopened availability table. CampaignAgentGA in MarketingCloudNext;15ChatGPTskillsbeta. Contentful connector planned; goal segmentation/activation futurebeta. No case-study pipeline/5x/17%causation reproduced; portfolio launch one event."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Salesforce於12月16日擴展Marketing Cloud組合，加入AI品牌探索、客戶研究及按目標運作的活動代理。",
+          "evidence_locator": "Original L9,22–26 AI discovery/customer research portfolio",
+          "support_url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened availability table. CampaignAgentGA in MarketingCloudNext;15ChatGPTskillsbeta. Contentful connector planned; goal segmentation/activation futurebeta. No case-study pipeline/5x/17%causation reproduced; portfolio launch one event."
+        },
+        {
+          "claim_zh": "Palmata及Listen Labs已提供，Campaign Agent在Marketing Cloud Next正式提供。",
+          "evidence_locator": "Original L43–47 available services and CampaignAgentGA",
+          "support_url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened availability table. CampaignAgentGA in MarketingCloudNext;15ChatGPTskillsbeta. Contentful connector planned; goal segmentation/activation futurebeta. No case-study pipeline/5x/17%causation reproduced; portfolio launch one event."
+        },
+        {
+          "claim_zh": "ChatGPT插件的15項行銷技能仍為beta，其他連接及細分能力部分屬規劃。",
+          "evidence_locator": "Original L48–53 roadmap,15ChatGPTskillsbeta and CAPI",
+          "support_url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened availability table. CampaignAgentGA in MarketingCloudNext;15ChatGPTskillsbeta. Contentful connector planned; goal segmentation/activation futurebeta. No case-study pipeline/5x/17%causation reproduced; portfolio launch one event."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Salesforce於12月16日擴展Marketing Cloud組合，加入AI品牌探索、客戶研究及按目標運作的活動代理。",
+          "evidence_locator": "Original L9,22–26 AI discovery/customer research portfolio",
+          "support_url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened availability table. CampaignAgentGA in MarketingCloudNext;15ChatGPTskillsbeta. Contentful connector planned; goal segmentation/activation futurebeta. No case-study pipeline/5x/17%causation reproduced; portfolio launch one event."
+        },
+        {
+          "claim_zh": "Palmata及Listen Labs已提供，Campaign Agent在Marketing Cloud Next正式提供。",
+          "evidence_locator": "Original L43–47 available services and CampaignAgentGA",
+          "support_url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened availability table. CampaignAgentGA in MarketingCloudNext;15ChatGPTskillsbeta. Contentful connector planned; goal segmentation/activation futurebeta. No case-study pipeline/5x/17%causation reproduced; portfolio launch one event."
+        },
+        {
+          "claim_zh": "ChatGPT插件的15項行銷技能仍為beta，其他連接及細分能力部分屬規劃。",
+          "evidence_locator": "Original L48–53 roadmap,15ChatGPTskillsbeta and CAPI",
+          "support_url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened availability table. CampaignAgentGA in MarketingCloudNext;15ChatGPTskillsbeta. Contentful connector planned; goal segmentation/activation futurebeta. No case-study pipeline/5x/17%causation reproduced; portfolio launch one event."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-21T07:05:25.000+08:00",
+      "independent_review": {
+        "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
+        "source_reopen_reference": [
+          "turn726205896view1",
+          "turn949138320view5",
+          "turn973031735view5"
+        ],
+        "second_pass_accessed_at_hkt": "2026-12-21T07:05:25.000+08:00",
+        "finding": "Reopened availability table. CampaignAgentGA in MarketingCloudNext;15ChatGPTskillsbeta. Contentful connector planned; goal segmentation/activation futurebeta. No case-study pipeline/5x/17%causation reproduced; portfolio launch one event."
+      },
+      "review_notes": "Reopened availability table. CampaignAgentGA in MarketingCloudNext;15ChatGPTskillsbeta. Contentful connector planned; goal segmentation/activation futurebeta. No case-study pipeline/5x/17%causation reproduced; portfolio launch one event.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 28,
+        "business_impact": 22,
+        "actionability": 17,
+        "market_relevance": 12,
+        "novelty": 9,
+        "total": 88
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Salesforce於12月16日擴展Marketing Cloud組合，加入AI品牌探索、客戶研究及按目標運作的活動代理。",
+        "source_locator": "Original L9,22–26 AI discovery/customer research portfolio; Original L43–47 available services and CampaignAgentGA; Original L48–53 roadmap,15ChatGPTskillsbeta and CAPI",
+        "source_url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+        "event_change": "Salesforce於12月16日擴展Marketing Cloud組合，加入AI品牌探索、客戶研究及按目標運作的活動代理。",
+        "affected_workflow": "編輯推論：AI探索、研究與活動執行進入同一組合，改變採購邊界；CMO應分清現有可用流程與路線圖，先確認要解決哪個決策缺口。",
+        "specific_decision": "把AI品牌觀測、客戶訪問及活動執行列成三項需求，逐項核對授權、輸入資料及開放階段。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "把AI品牌觀測、客戶訪問及活動執行列成三項需求，逐項核對授權、輸入資料及開放階段。",
+        "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+        "reviewed_at_hkt": "2026-12-21T07:05:25.000+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-21-muse-imagevideo2",
+      "title_zh": "Muse Image 2與Video 2同時推出，30秒片段可延伸與拼接",
+      "source_story_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "published_article_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "source_date_display": "12月16日",
+      "event_date": "2026-12-16",
+      "first_published_date": "2026-12-16",
+      "source_documents": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+          "publisher": "Meta",
+          "evidence_locator": "Original L241,250–256 date/two models and30second clips; Original L259,267 reference/extension/timestamp edits; Original L275–291 API and app-specific rollout",
+          "source_publication_date": "2026-12-16",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-21T07:03:42.000+08:00",
+          "limitations": "Reopened launch.30sec is single clip, longer stories stitched, not unlimited single generation. Hosted ModelAPI/MuseCode, no weight release claimed. Advantage+future phrasing not universal ads availability."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Meta於12月16日公布Muse Image 2與Video 2，整合圖像編輯及同步音訊影片生成。",
+          "evidence_locator": "Original L241,250–256 date/two models and30second clips",
+          "support_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened launch.30sec is single clip, longer stories stitched, not unlimited single generation. Hosted ModelAPI/MuseCode, no weight release claimed. Advantage+future phrasing not universal ads availability."
+        },
+        {
+          "claim_zh": "Video 2單段最長30秒，可延伸片段或以多場景組成較長故事。",
+          "evidence_locator": "Original L259,267 reference/extension/timestamp edits",
+          "support_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened launch.30sec is single clip, longer stories stitched, not unlimited single generation. Hosted ModelAPI/MuseCode, no weight release claimed. Advantage+future phrasing not universal ads availability."
+        },
+        {
+          "claim_zh": "可用參考圖或影片及指定時間點修改；開發入口為Meta Model API與Muse Code。",
+          "evidence_locator": "Original L275–291 API and app-specific rollout",
+          "support_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened launch.30sec is single clip, longer stories stitched, not unlimited single generation. Hosted ModelAPI/MuseCode, no weight release claimed. Advantage+future phrasing not universal ads availability."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Meta於12月16日公布Muse Image 2與Video 2，整合圖像編輯及同步音訊影片生成。",
+          "evidence_locator": "Original L241,250–256 date/two models and30second clips",
+          "support_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened launch.30sec is single clip, longer stories stitched, not unlimited single generation. Hosted ModelAPI/MuseCode, no weight release claimed. Advantage+future phrasing not universal ads availability."
+        },
+        {
+          "claim_zh": "Video 2單段最長30秒，可延伸片段或以多場景組成較長故事。",
+          "evidence_locator": "Original L259,267 reference/extension/timestamp edits",
+          "support_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened launch.30sec is single clip, longer stories stitched, not unlimited single generation. Hosted ModelAPI/MuseCode, no weight release claimed. Advantage+future phrasing not universal ads availability."
+        },
+        {
+          "claim_zh": "可用參考圖或影片及指定時間點修改；開發入口為Meta Model API與Muse Code。",
+          "evidence_locator": "Original L275–291 API and app-specific rollout",
+          "support_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened launch.30sec is single clip, longer stories stitched, not unlimited single generation. Hosted ModelAPI/MuseCode, no weight release claimed. Advantage+future phrasing not universal ads availability."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-21T07:03:42.000+08:00",
+      "independent_review": {
+        "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
+        "source_reopen_reference": [
+          "turn949138320view1",
+          "turn973031735view6"
+        ],
+        "second_pass_accessed_at_hkt": "2026-12-21T07:03:42.000+08:00",
+        "finding": "Reopened launch.30sec is single clip, longer stories stitched, not unlimited single generation. Hosted ModelAPI/MuseCode, no weight release claimed. Advantage+future phrasing not universal ads availability."
+      },
+      "review_notes": "Reopened launch.30sec is single clip, longer stories stitched, not unlimited single generation. Hosted ModelAPI/MuseCode, no weight release claimed. Advantage+future phrasing not universal ads availability.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 24,
+        "business_impact": 22,
+        "actionability": 17,
+        "market_relevance": 12,
+        "novelty": 9,
+        "total": 84
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Meta於12月16日公布Muse Image 2與Video 2，整合圖像編輯及同步音訊影片生成。",
+        "source_locator": "Original L241,250–256 date/two models and30second clips; Original L259,267 reference/extension/timestamp edits; Original L275–291 API and app-specific rollout",
+        "source_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        "event_change": "Meta於12月16日公布Muse Image 2與Video 2，整合圖像編輯及同步音訊影片生成。",
+        "affected_workflow": "編輯推論：參考素材與時間點修改改變廣告修片方式；製作人可先測同一產品跨鏡頭是否一致，再評估多場景版本成本。",
+        "specific_decision": "用一套已授權產品參考生成兩個鏡頭，檢查延伸後的標籤、聲音及外形。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "用一套已授權產品參考生成兩個鏡頭，檢查延伸後的標籤、聲音及外形。",
+        "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+        "reviewed_at_hkt": "2026-12-21T07:03:42.000+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-21-lyria4",
+      "title_zh": "Lyria 4加入分軌及旋律保留修詞，配樂可局部改寫",
+      "source_story_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "published_article_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "source_date_display": "12月15日",
+      "event_date": "2026-12-15",
+      "first_published_date": "2026-12-15",
+      "source_documents": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+          "publisher": "Google",
+          "evidence_locator": "Original L218,257–258 December15 FlowMusic release; Original L260–263 reference/stem/lyric controls; Original L272–274 watermark/policies; footnote L300 regional vocal uploads",
+          "source_publication_date": "2026-12-15",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-21T07:03:43.000+08:00",
+          "limitations": "Reopened control and rights scope. Audio references/stem edits in FlowMusic; vocal uploads vary by region. SynthID marks outputs but does not grant rights or indemnify advertising use. No partner performance claimed."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Google於12月15日在Flow Music推出Lyria 4，支援音訊參考及不重做全曲的局部修改。",
+          "evidence_locator": "Original L218,257–258 December15 FlowMusic release",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened control and rights scope. Audio references/stem edits in FlowMusic; vocal uploads vary by region. SynthID marks outputs but does not grant rights or indemnify advertising use. No partner performance claimed."
+        },
+        {
+          "claim_zh": "可隔離或替換樂器與人聲分軌，改寫特定歌詞或段落。",
+          "evidence_locator": "Original L260–263 reference/stem/lyric controls",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened control and rights scope. Audio references/stem edits in FlowMusic; vocal uploads vary by region. SynthID marks outputs but does not grant rights or indemnify advertising use. No partner performance claimed."
+        },
+        {
+          "claim_zh": "輸出帶SynthID音訊水印；人聲上載可用範圍按地區而異。",
+          "evidence_locator": "Original L272–274 watermark/policies; footnote L300 regional vocal uploads",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened control and rights scope. Audio references/stem edits in FlowMusic; vocal uploads vary by region. SynthID marks outputs but does not grant rights or indemnify advertising use. No partner performance claimed."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Google於12月15日在Flow Music推出Lyria 4，支援音訊參考及不重做全曲的局部修改。",
+          "evidence_locator": "Original L218,257–258 December15 FlowMusic release",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened control and rights scope. Audio references/stem edits in FlowMusic; vocal uploads vary by region. SynthID marks outputs but does not grant rights or indemnify advertising use. No partner performance claimed."
+        },
+        {
+          "claim_zh": "可隔離或替換樂器與人聲分軌，改寫特定歌詞或段落。",
+          "evidence_locator": "Original L260–263 reference/stem/lyric controls",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened control and rights scope. Audio references/stem edits in FlowMusic; vocal uploads vary by region. SynthID marks outputs but does not grant rights or indemnify advertising use. No partner performance claimed."
+        },
+        {
+          "claim_zh": "輸出帶SynthID音訊水印；人聲上載可用範圍按地區而異。",
+          "evidence_locator": "Original L272–274 watermark/policies; footnote L300 regional vocal uploads",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened control and rights scope. Audio references/stem edits in FlowMusic; vocal uploads vary by region. SynthID marks outputs but does not grant rights or indemnify advertising use. No partner performance claimed."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-21T07:03:43.000+08:00",
+      "independent_review": {
+        "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
+        "source_reopen_reference": [
+          "turn949138320view2",
+          "turn973031735view7",
+          "turn129740930view3"
+        ],
+        "second_pass_accessed_at_hkt": "2026-12-21T07:03:43.000+08:00",
+        "finding": "Reopened control and rights scope. Audio references/stem edits in FlowMusic; vocal uploads vary by region. SynthID marks outputs but does not grant rights or indemnify advertising use. No partner performance claimed."
+      },
+      "review_notes": "Reopened control and rights scope. Audio references/stem edits in FlowMusic; vocal uploads vary by region. SynthID marks outputs but does not grant rights or indemnify advertising use. No partner performance claimed.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 24,
+        "business_impact": 22,
+        "actionability": 17,
+        "market_relevance": 12,
+        "novelty": 9,
+        "total": 84
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Google於12月15日在Flow Music推出Lyria 4，支援音訊參考及不重做全曲的局部修改。",
+        "source_locator": "Original L218,257–258 December15 FlowMusic release; Original L260–263 reference/stem/lyric controls; Original L272–274 watermark/policies; footnote L300 regional vocal uploads",
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+        "event_change": "Google於12月15日在Flow Music推出Lyria 4，支援音訊參考及不重做全曲的局部修改。",
+        "affected_workflow": "編輯推論：局部配樂修訂減少全曲重做的需要，改變多市場版本交接；音樂製作人應先驗證品牌發音及原旋律保留程度。",
+        "specific_decision": "用已獲授權旋律測一段不同語言歌詞，檢查發音、節奏及分軌匯出需求。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "用已獲授權旋律測一段不同語言歌詞，檢查發音、節奏及分軌匯出需求。",
+        "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+        "reviewed_at_hkt": "2026-12-21T07:03:43.000+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    },
+    {
+      "story_id": "2026-12-21-google-flow",
+      "title_zh": "Google Flow代理預覽可組裝60秒多鏡頭影片，生成仍扣點數",
+      "source_story_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "published_article_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source_date_display": "12月15日",
+      "event_date": "2026-12-15",
+      "first_published_date": "2026-12-15",
+      "source_documents": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "publisher": "Google",
+          "evidence_locator": "Original L218,250–251 date and60second assembled multi-shot agent; Original L254–259 targeted changes and reference workflow; Original L260,280 early access18+Ultra desktop and credit limits",
+          "source_publication_date": "2026-12-15",
+          "source_class": "A",
+          "access_state": "accessible",
+          "accessed_at_hkt": "2026-12-21T07:05:24.000+08:00",
+          "limitations": "Reopened footnote and workflow.60seconds is multi-shot assembled sequence. Eligible18+Ultra desktop early access, not all users. Planning/code no extra during preview but generated media uses normal credits."
+        }
+      ],
+      "claims": [
+        {
+          "claim_zh": "Google於12月15日開放重設Flow代理的早期體驗，在同一對話規劃、生成及修改多鏡頭影片。",
+          "evidence_locator": "Original L218,250–251 date and60second assembled multi-shot agent",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened footnote and workflow.60seconds is multi-shot assembled sequence. Eligible18+Ultra desktop early access, not all users. Planning/code no extra during preview but generated media uses normal credits."
+        },
+        {
+          "claim_zh": "成片最長60秒，可局部換鏡、修改文字及旁白時間。",
+          "evidence_locator": "Original L254–259 targeted changes and reference workflow",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened footnote and workflow.60seconds is multi-shot assembled sequence. Eligible18+Ultra desktop early access, not all users. Planning/code no extra during preview but generated media uses normal credits."
+        },
+        {
+          "claim_zh": "限合資格18歲以上Ultra桌面用戶；預覽規劃不額外收費，生成素材仍用標準點數。",
+          "evidence_locator": "Original L260,280 early access18+Ultra desktop and credit limits",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened footnote and workflow.60seconds is multi-shot assembled sequence. Eligible18+Ultra desktop early access, not all users. Planning/code no extra during preview but generated media uses normal credits."
+        }
+      ],
+      "material_claims": [
+        {
+          "claim_zh": "Google於12月15日開放重設Flow代理的早期體驗，在同一對話規劃、生成及修改多鏡頭影片。",
+          "evidence_locator": "Original L218,250–251 date and60second assembled multi-shot agent",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened footnote and workflow.60seconds is multi-shot assembled sequence. Eligible18+Ultra desktop early access, not all users. Planning/code no extra during preview but generated media uses normal credits."
+        },
+        {
+          "claim_zh": "成片最長60秒，可局部換鏡、修改文字及旁白時間。",
+          "evidence_locator": "Original L254–259 targeted changes and reference workflow",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened footnote and workflow.60seconds is multi-shot assembled sequence. Eligible18+Ultra desktop early access, not all users. Planning/code no extra during preview but generated media uses normal credits."
+        },
+        {
+          "claim_zh": "限合資格18歲以上Ultra桌面用戶；預覽規劃不額外收費，生成素材仍用標準點數。",
+          "evidence_locator": "Original L260,280 early access18+Ultra desktop and credit limits",
+          "support_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "status": "attributed",
+          "second_pass_checked": true,
+          "caveat": "Reopened footnote and workflow.60seconds is multi-shot assembled sequence. Eligible18+Ultra desktop early access, not all users. Planning/code no extra during preview but generated media uses normal credits."
+        }
+      ],
+      "reviewed_by": "Codex same-assistant editorial desk",
+      "reviewed_at_hkt": "2026-12-21T07:05:24.000+08:00",
+      "independent_review": {
+        "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
+        "source_reopen_reference": [
+          "turn973031735view0",
+          "turn869073557view0"
+        ],
+        "second_pass_accessed_at_hkt": "2026-12-21T07:05:24.000+08:00",
+        "finding": "Reopened footnote and workflow.60seconds is multi-shot assembled sequence. Eligible18+Ultra desktop early access, not all users. Planning/code no extra during preview but generated media uses normal credits."
+      },
+      "review_notes": "Reopened footnote and workflow.60seconds is multi-shot assembled sequence. Eligible18+Ultra desktop early access, not all users. Planning/code no extra during preview but generated media uses normal credits.",
+      "editorial_decision": "approved",
+      "needs_human_review": false,
+      "editorial_relevance_score": {
+        "direct_marketing_relevance": 24,
+        "business_impact": 22,
+        "actionability": 17,
+        "market_relevance": 12,
+        "novelty": 9,
+        "total": 84
+      },
+      "relevance_review": {
+        "decision": "PASS",
+        "ai_connection": "Google於12月15日開放重設Flow代理的早期體驗，在同一對話規劃、生成及修改多鏡頭影片。",
+        "source_locator": "Original L218,250–251 date and60second assembled multi-shot agent; Original L254–259 targeted changes and reference workflow; Original L260,280 early access18+Ultra desktop and credit limits",
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+        "event_change": "Google於12月15日開放重設Flow代理的早期體驗，在同一對話規劃、生成及修改多鏡頭影片。",
+        "affected_workflow": "編輯推論：分鏡到剪輯留在同一對話，改變產品短片製作交接；團隊應先驗證局部修改與點數成本，再估算正式版本預算。",
+        "specific_decision": "以已批准分鏡測一條多鏡頭短片，記錄每次換鏡與改旁白是否重生其他素材及扣點。",
+        "substitution_test": "PASS",
+        "substitution_test_reason": "以已批准分鏡測一條多鏡頭短片，記錄每次換鏡與改旁白是否重生其他素材及扣點。",
+        "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+        "reviewed_at_hkt": "2026-12-21T07:05:24.000+08:00"
+      },
+      "impact": "Medium",
+      "recommended_response": "Test"
+    }
+  ],
+  "edition_type": "weekly",
+  "coverage_start": "2026-12-14",
+  "coverage_end": "2026-12-20",
+  "coverage_audit_path": "editorial/audit/2026-12-21-coverage.json"
+}
