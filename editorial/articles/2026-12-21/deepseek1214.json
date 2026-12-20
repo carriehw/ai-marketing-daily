@@ -1,0 +1,189 @@
+{
+  "edition_date_hkt": "2026-12-21",
+  "state": "APPROVED",
+  "article": {
+    "title": "DeepSeek更新Flash-1214，保留API名稱與價格",
+    "title_en": "DeepSeek updates Flash-1214 while retaining API identifier and pricing",
+    "summary": "DeepSeek於12月14日更新V4.1-Flash-1214，網頁、應用及API均已提供，仍以deepseek-flash呼叫。",
+    "summary_en": "DeepSeek updated V4.1-Flash-1214 on December 14 across web, app and API, retaining the deepseek-flash identifier.",
+    "highlights": [
+      "API呼叫方式及價格不變，工具可平行呼叫。",
+      "電腦操作需配合代理框架、清晰指示及相應權限。"
+    ],
+    "highlights_en": [
+      "API calling conventions and prices are unchanged, with parallel tool calls.",
+      "Computer use needs an agent harness, clear instructions and appropriate permissions."
+    ],
+    "why": "編輯推論：同一API名稱指向新版本，會改變既有自動化的實際行為；營運團隊應重跑已保存任務，確認平行查詢及寫入次序。",
+    "why_en": "Editorial inference: a new version behind the same identifier changes existing automation. Replay saved tasks to inspect parallel queries and write ordering.",
+    "next_step": "用既有報告流程做回歸檢查，逐項比對資料查詢、畫面操作及最終輸出。",
+    "next_step_en": "Replay an existing reporting workflow and compare data queries, screen actions and final output.",
+    "detail": "價格與名稱沿用並不代表行為完全相同，長流程尤其需要檢查依賴關係。可以平行取得的資料，與必須按次序完成的修改應分開處理。供應商評測採用特定框架與測試集，不能直接推算代理商的交付時間；實際採用時宜保存任務輸入、工具記錄及結果，確認更新沒有改變重要報告的含義。",
+    "detail_en": "An unchanged identifier and price do not imply identical behavior. Separate independent retrieval from ordered changes and retain task inputs and tool logs. Supplier benchmarks use particular harnesses and datasets, so they do not establish agency delivery times. Regression checks should confirm that the update preserves the meaning of important reports.",
+    "source": "DeepSeek",
+    "url": "https://api-docs.deepseek.com/updates/",
+    "time": "12月14日",
+    "section": "AI 大模型 & 市場動態",
+    "region": "中國",
+    "action": "可即用",
+    "action_en": "Ready to Use",
+    "source_kind": "official",
+    "editorial_slug": "deepseek1214"
+  },
+  "evidence": {
+    "story_id": "2026-12-21-deepseek1214",
+    "title_zh": "DeepSeek更新Flash-1214，保留API名稱與價格",
+    "source_story_url": "https://api-docs.deepseek.com/updates/",
+    "published_article_url": "https://api-docs.deepseek.com/updates/",
+    "source_date_display": "12月14日",
+    "event_date": "2026-12-14",
+    "first_published_date": "2026-12-14",
+    "source_documents": [
+      {
+        "url": "https://api-docs.deepseek.com/updates/",
+        "publisher": "DeepSeek",
+        "evidence_locator": "Change log December14 L14–17 release and access; Original L28 parallel tool calls; Original L30–32 computer-use harness and permissions",
+        "source_publication_date": "2026-12-14",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+        "limitations": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "DeepSeek於12月14日更新V4.1-Flash-1214，網頁、應用及API均已提供，仍以deepseek-flash呼叫。",
+        "evidence_locator": "Change log December14 L14–17 release and access",
+        "support_url": "https://api-docs.deepseek.com/updates/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
+      },
+      {
+        "claim_zh": "API呼叫方式及價格不變，工具可平行呼叫。",
+        "evidence_locator": "Original L28 parallel tool calls",
+        "support_url": "https://api-docs.deepseek.com/updates/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
+      },
+      {
+        "claim_zh": "電腦操作需配合代理框架、清晰指示及相應權限。",
+        "evidence_locator": "Original L30–32 computer-use harness and permissions",
+        "support_url": "https://api-docs.deepseek.com/updates/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "DeepSeek於12月14日更新V4.1-Flash-1214，網頁、應用及API均已提供，仍以deepseek-flash呼叫。",
+        "evidence_locator": "Change log December14 L14–17 release and access",
+        "support_url": "https://api-docs.deepseek.com/updates/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
+      },
+      {
+        "claim_zh": "API呼叫方式及價格不變，工具可平行呼叫。",
+        "evidence_locator": "Original L28 parallel tool calls",
+        "support_url": "https://api-docs.deepseek.com/updates/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
+      },
+      {
+        "claim_zh": "電腦操作需配合代理框架、清晰指示及相應權限。",
+        "evidence_locator": "Original L30–32 computer-use harness and permissions",
+        "support_url": "https://api-docs.deepseek.com/updates/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+    "independent_review": {
+      "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
+      "source_reopen_reference": [
+        "turn976388217view1",
+        "turn289514207view1"
+      ],
+      "second_pass_accessed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+      "finding": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred."
+    },
+    "review_notes": "Reopened dated changelog. Existing deepseek-flash identifier and pricing unchanged. Parallel tool calls and computer use require harness/permissions; no benchmark-to-marketing ROI or universal speedup inferred.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 24,
+      "business_impact": 22,
+      "actionability": 17,
+      "market_relevance": 15,
+      "novelty": 9,
+      "total": 87
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "DeepSeek於12月14日更新V4.1-Flash-1214，網頁、應用及API均已提供，仍以deepseek-flash呼叫。",
+      "source_locator": "Change log December14 L14–17 release and access; Original L28 parallel tool calls; Original L30–32 computer-use harness and permissions",
+      "source_url": "https://api-docs.deepseek.com/updates/",
+      "event_change": "DeepSeek於12月14日更新V4.1-Flash-1214，網頁、應用及API均已提供，仍以deepseek-flash呼叫。",
+      "affected_workflow": "編輯推論：同一API名稱指向新版本，會改變既有自動化的實際行為；營運團隊應重跑已保存任務，確認平行查詢及寫入次序。",
+      "specific_decision": "用既有報告流程做回歸檢查，逐項比對資料查詢、畫面操作及最終輸出。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "用既有報告流程做回歸檢查，逐項比對資料查詢、畫面操作及最終輸出。",
+      "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+      "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Test"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "DeepSeek於12月14日更新V4.1-Flash-1214，網頁、應用及API均已提供，仍以deepseek-flash呼叫。",
+    "source_locator": "Change log December14 L14–17 release and access; Original L28 parallel tool calls; Original L30–32 computer-use harness and permissions",
+    "source_url": "https://api-docs.deepseek.com/updates/",
+    "event_change": "DeepSeek於12月14日更新V4.1-Flash-1214，網頁、應用及API均已提供，仍以deepseek-flash呼叫。",
+    "affected_workflow": "編輯推論：同一API名稱指向新版本，會改變既有自動化的實際行為；營運團隊應重跑已保存任務，確認平行查詢及寫入次序。",
+    "specific_decision": "用既有報告流程做回歸檢查，逐項比對資料查詢、畫面操作及最終輸出。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "用既有報告流程做回歸檢查，逐項比對資料查詢、畫面操作及最終輸出。",
+    "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+    "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00"
+  },
+  "localization_review": {
+    "url": "https://api-docs.deepseek.com/updates/",
+    "title_zh_hant": "DeepSeek更新Flash-1214，保留API名稱與價格",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "dates",
+      "qualifiers"
+    ],
+    "simplified_editorial_note": "简体保留模型版本1214与API名称，区分网页、应用和API更新；电脑操作需要框架及权限，不把供应商基准转换为投放回报或所有任务提速保证。",
+    "simplified_copy": {
+      "title": "DeepSeek更新Flash-1214，保留API名称与价格",
+      "summary": "DeepSeek于12月14日更新V4.1-Flash-1214，网页、应用及API均已提供，仍以deepseek-flash调用。",
+      "highlights": [
+        "API调用方式及价格不变，工具可并行调用。",
+        "电脑操作需配合代理框架、清晰指示及相应权限。"
+      ],
+      "why": "编辑推论：同一API名称指向新版本，会改变既有自动化的实际行为；运营团队应重跑已保存任务，确认并行查询及写入次序。",
+      "next_step": "用既有报告流程做回归检查，逐项比对数据查询、画面操作及最终输出。",
+      "detail": "价格与名称沿用并不代表行为完全相同，长流程尤其需要检查依赖关系。可以并行取得的数据，与必须按次序完成的修改应分开处理。供应商评测采用特定框架与测试集，不能直接推算代理商的交付时间；实际采用时宜保存任务输入、工具记录及结果，确认更新没有改变重要报告的含义。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+    "method": "Same-assistant complete Traditional/English factual parity and Simplified vocabulary/risk review; no independent human proofreading."
+  },
+  "wording_review": {
+    "decision": "PASS",
+    "method": "Same assistant edited all reader fields and reviewed actual Simplified copy after conversion."
+  }
+}

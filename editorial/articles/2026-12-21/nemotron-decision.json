@@ -1,0 +1,190 @@
+{
+  "edition_date_hkt": "2026-12-21",
+  "state": "APPROVED",
+  "article": {
+    "title": "NVIDIA推出開放Nemotron決策模型，兩種模式處理固定選項",
+    "title_en": "NVIDIA releases open Nemotron decision model with two scoring modes",
+    "summary": "NVIDIA於12月15日推出Nemotron 3.5 Decision，這款可定制的8B模型以機率回覆固定選項。",
+    "summary_en": "NVIDIA launched Nemotron 3.5 Decision on December 15, a customizable open 8B model that returns probabilities over fixed options.",
+    "highlights": [
+      "輸入由狀態、問題及選項組成，不需生成解釋段落。",
+      "提供fast及accurate模式，權重可下載並支援自建部署。"
+    ],
+    "highlights_en": [
+      "Inputs comprise state, question and options, without generating explanatory prose.",
+      "Fast and accurate modes are available, with downloadable weights for self-hosting."
+    ],
+    "why": "編輯推論：可自行部署的判斷模型增加路由選擇，改變名單分級系統；資料團隊應比較兩種模式在自有標籤上的錯判與延遲。",
+    "why_en": "Editorial inference: a self-hosted decision model expands lead-routing options. Compare both modes on errors and latency using internal labels.",
+    "next_step": "選一項固定名單分級問題，測試兩模式與既有規則的差異，保留低信心轉交人工。",
+    "next_step_en": "Test one fixed lead-classification task against existing rules in both modes, escalating low-confidence cases.",
+    "detail": "fast模式可在同一輸入上一次處理多個問題，accurate模式則把問題與背景一起重新讀取。兩種方式的取捨須在實際資料上檢查，不能只看模型大小或供應商示範。合作伙伴使用不同任務與衡量標準，結果並不可直接互比；自行部署還需估算運行與維護責任，再判斷是否適合現有名單分級流程。",
+    "detail_en": "Fast mode handles multiple questions over shared input in one pass; accurate mode reads the evidence with each question. Evaluate that tradeoff on actual data. Partner results use different tasks and metrics and cannot be combined into one score. Self-hosting also entails operating and maintenance costs before it can replace a lead-classification workflow.",
+    "source": "NVIDIA",
+    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+    "time": "12月15日",
+    "section": "AI 大模型 & 市場動態",
+    "region": "國際",
+    "action": "可即用",
+    "action_en": "Ready to Use",
+    "source_kind": "official",
+    "editorial_slug": "nemotron-decision"
+  },
+  "evidence": {
+    "story_id": "2026-12-21-nemotron-decision",
+    "title_zh": "NVIDIA推出開放Nemotron決策模型，兩種模式處理固定選項",
+    "source_story_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+    "published_article_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+    "source_date_display": "12月15日",
+    "event_date": "2026-12-15",
+    "first_published_date": "2026-12-15",
+    "source_documents": [
+      {
+        "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+        "publisher": "NVIDIA",
+        "evidence_locator": "Original L13,22 model release8B; Original L32–37 state/question/options and probabilities; Original L40–41 two modes; L75–81 download/deploy",
+        "source_publication_date": "2026-12-15",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+        "limitations": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded."
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "NVIDIA於12月15日推出Nemotron 3.5 Decision，這款可定制的8B模型以機率回覆固定選項。",
+        "evidence_locator": "Original L13,22 model release8B",
+        "support_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded."
+      },
+      {
+        "claim_zh": "輸入由狀態、問題及選項組成，不需生成解釋段落。",
+        "evidence_locator": "Original L32–37 state/question/options and probabilities",
+        "support_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded."
+      },
+      {
+        "claim_zh": "提供fast及accurate模式，權重可下載並支援自建部署。",
+        "evidence_locator": "Original L40–41 two modes; L75–81 download/deploy",
+        "support_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "NVIDIA於12月15日推出Nemotron 3.5 Decision，這款可定制的8B模型以機率回覆固定選項。",
+        "evidence_locator": "Original L13,22 model release8B",
+        "support_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded."
+      },
+      {
+        "claim_zh": "輸入由狀態、問題及選項組成，不需生成解釋段落。",
+        "evidence_locator": "Original L32–37 state/question/options and probabilities",
+        "support_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded."
+      },
+      {
+        "claim_zh": "提供fast及accurate模式，權重可下載並支援自建部署。",
+        "evidence_locator": "Original L40–41 two modes; L75–81 download/deploy",
+        "support_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+    "independent_review": {
+      "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
+      "source_reopen_reference": [
+        "turn260466946view1",
+        "turn289514207view3",
+        "turn129740930view4"
+      ],
+      "second_pass_accessed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+      "finding": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded."
+    },
+    "review_notes": "Reopened input/output and modes. Open customizable8B and downloadable weights, not guaranteed security or universal performance. Partner metrics incomparable across tasks and excluded.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 24,
+      "business_impact": 22,
+      "actionability": 17,
+      "market_relevance": 12,
+      "novelty": 9,
+      "total": 84
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "NVIDIA於12月15日推出Nemotron 3.5 Decision，這款可定制的8B模型以機率回覆固定選項。",
+      "source_locator": "Original L13,22 model release8B; Original L32–37 state/question/options and probabilities; Original L40–41 two modes; L75–81 download/deploy",
+      "source_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "event_change": "NVIDIA於12月15日推出Nemotron 3.5 Decision，這款可定制的8B模型以機率回覆固定選項。",
+      "affected_workflow": "編輯推論：可自行部署的判斷模型增加路由選擇，改變名單分級系統；資料團隊應比較兩種模式在自有標籤上的錯判與延遲。",
+      "specific_decision": "選一項固定名單分級問題，測試兩模式與既有規則的差異，保留低信心轉交人工。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "選一項固定名單分級問題，測試兩模式與既有規則的差異，保留低信心轉交人工。",
+      "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+      "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Test"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "NVIDIA於12月15日推出Nemotron 3.5 Decision，這款可定制的8B模型以機率回覆固定選項。",
+    "source_locator": "Original L13,22 model release8B; Original L32–37 state/question/options and probabilities; Original L40–41 two modes; L75–81 download/deploy",
+    "source_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+    "event_change": "NVIDIA於12月15日推出Nemotron 3.5 Decision，這款可定制的8B模型以機率回覆固定選項。",
+    "affected_workflow": "編輯推論：可自行部署的判斷模型增加路由選擇，改變名單分級系統；資料團隊應比較兩種模式在自有標籤上的錯判與延遲。",
+    "specific_decision": "選一項固定名單分級問題，測試兩模式與既有規則的差異，保留低信心轉交人工。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "選一項固定名單分級問題，測試兩模式與既有規則的差異，保留低信心轉交人工。",
+    "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+    "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00"
+  },
+  "localization_review": {
+    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+    "title_zh_hant": "NVIDIA推出開放Nemotron決策模型，兩種模式處理固定選項",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "dates",
+      "qualifiers"
+    ],
+    "simplified_editorial_note": "简体用“状态、选项、概率、微调”。开放模型不延伸为任意硬件效果已证实；fast及accurate两模式分清，不把合作伙伴不同指标拼成统一准确率。",
+    "simplified_copy": {
+      "title": "NVIDIA推出开放Nemotron决策模型，两种模式处理固定选项",
+      "summary": "NVIDIA于12月15日推出Nemotron 3.5 Decision，这款可定制的8B模型以概率回复固定选项。",
+      "highlights": [
+        "输入由状态、问题及选项组成，不需生成解释段落。",
+        "提供fast及accurate模式，权重可下载并支持自建部署。"
+      ],
+      "why": "编辑推论：可自行部署的判断模型增加路由选择，改变名单分级系统；数据团队应比较两种模式在自有标签上的错判与延迟。",
+      "next_step": "选一项固定名单分级问题，测试两模式与既有规则的差异，保留低信心转交人工。",
+      "detail": "fast模式可在同一输入上一次处理多个问题，accurate模式则把问题与背景一起重新读取。两种方式的取舍须在实际数据上检查，不能只看模型大小或供应商示范。合作伙伴使用不同任务与衡量标准，结果并不可直接互比；自行部署还需估算运行与维护责任，再判断是否适合现有名单分级流程。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+    "method": "Same-assistant complete Traditional/English factual parity and Simplified vocabulary/risk review; no independent human proofreading."
+  },
+  "wording_review": {
+    "decision": "PASS",
+    "method": "Same assistant edited all reader fields and reviewed actual Simplified copy after conversion."
+  }
+}

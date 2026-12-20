@@ -1,0 +1,189 @@
+{
+  "edition_date_hkt": "2026-12-21",
+  "state": "APPROVED",
+  "article": {
+    "title": "Gemini Decision 2以機率回答固定問題，企業入口仍為預覽",
+    "title_en": "Gemini Decision 2 scores fixed choices, with enterprise access in preview",
+    "summary": "Google於12月15日推出Gemini Decision 2，針對指定問題回傳各選項機率，透過Decisions API提供。",
+    "summary_en": "Google released Gemini Decision 2 on December 15, returning option probabilities for specified questions through the Decisions API.",
+    "highlights": [
+      "輸入可包括文字、圖像、音訊、影片及PDF。",
+      "每百萬輸入token為0.10美元，輸出不收費；Gemini for business屬公開預覽。"
+    ],
+    "highlights_en": [
+      "Inputs include text, images, audio, video and PDFs.",
+      "Pricing is $0.10 per million input tokens with no output charge; Gemini for business is in public preview."
+    ],
+    "why": "編輯推論：固定問題可直接評分，改變素材分類與查詢路由；團隊應先定義可接受錯判率，再決定哪些低風險判斷可自動完成。",
+    "why_en": "Editorial inference: direct scoring changes asset classification and query routing. Define acceptable error rates before automating low-risk judgments.",
+    "next_step": "以已有人手標籤的素材測試分類，另設低信心分數的覆核門檻。",
+    "next_step_en": "Test classification against human-labeled assets and set review thresholds for low-confidence results.",
+    "detail": "這種模型適合從明確選項作判斷，不能用分數取代問題設計。行銷團隊需要先界定素材是否符合某項條件，再比較模型與既有標籤的差異；涉及合規或重要品牌判斷時，仍應保留覆核。輸入計費及預覽資格亦要放進成本估算，不能把沒有生成文字的費用理解為整套分類服務完全免費。",
+    "detail_en": "Fixed-choice scoring depends on a well-defined question. Compare outputs with existing labels before delegating classification, and retain review for consequential brand or compliance judgments. Input billing and preview eligibility remain part of deployment costs; the absence of generated-text charges does not make the entire classification workflow free.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "time": "12月15日",
+    "section": "AI 大模型 & 市場動態",
+    "region": "國際",
+    "action": "可即用",
+    "action_en": "Ready to Use",
+    "source_kind": "official",
+    "editorial_slug": "gemini-decision2"
+  },
+  "evidence": {
+    "story_id": "2026-12-21-gemini-decision2",
+    "title_zh": "Gemini Decision 2以機率回答固定問題，企業入口仍為預覽",
+    "source_story_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "published_article_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "source_date_display": "12月15日",
+    "event_date": "2026-12-15",
+    "first_published_date": "2026-12-15",
+    "source_documents": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "publisher": "Google",
+        "evidence_locator": "Original L218,241–242 release and probability output; Original L242 multimodal fixed questions; Original L326–329 input pricing and business public preview",
+        "source_publication_date": "2026-12-15",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+        "limitations": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation."
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "Google於12月15日推出Gemini Decision 2，針對指定問題回傳各選項機率，透過Decisions API提供。",
+        "evidence_locator": "Original L218,241–242 release and probability output",
+        "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation."
+      },
+      {
+        "claim_zh": "輸入可包括文字、圖像、音訊、影片及PDF。",
+        "evidence_locator": "Original L242 multimodal fixed questions",
+        "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation."
+      },
+      {
+        "claim_zh": "每百萬輸入token為0.10美元，輸出不收費；Gemini for business屬公開預覽。",
+        "evidence_locator": "Original L326–329 input pricing and business public preview",
+        "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "Google於12月15日推出Gemini Decision 2，針對指定問題回傳各選項機率，透過Decisions API提供。",
+        "evidence_locator": "Original L218,241–242 release and probability output",
+        "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation."
+      },
+      {
+        "claim_zh": "輸入可包括文字、圖像、音訊、影片及PDF。",
+        "evidence_locator": "Original L242 multimodal fixed questions",
+        "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation."
+      },
+      {
+        "claim_zh": "每百萬輸入token為0.10美元，輸出不收費；Gemini for business屬公開預覽。",
+        "evidence_locator": "Original L326–329 input pricing and business public preview",
+        "support_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+    "independent_review": {
+      "method": "Same assistant read original then separately reopened and challenged scope. No independent human reviewer or product test claimed.",
+      "source_reopen_reference": [
+        "turn726205896view4",
+        "turn289514207view2"
+      ],
+      "second_pass_accessed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+      "finding": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation."
+    },
+    "review_notes": "Reopened pricing and enterprise scope. Returns probability choices, not freeform prose. $0.10/1M input, no output charges; enterprise route public preview. No claim calibrated scores prove marketing causation.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 24,
+      "business_impact": 22,
+      "actionability": 17,
+      "market_relevance": 12,
+      "novelty": 9,
+      "total": 84
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "Google於12月15日推出Gemini Decision 2，針對指定問題回傳各選項機率，透過Decisions API提供。",
+      "source_locator": "Original L218,241–242 release and probability output; Original L242 multimodal fixed questions; Original L326–329 input pricing and business public preview",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "event_change": "Google於12月15日推出Gemini Decision 2，針對指定問題回傳各選項機率，透過Decisions API提供。",
+      "affected_workflow": "編輯推論：固定問題可直接評分，改變素材分類與查詢路由；團隊應先定義可接受錯判率，再決定哪些低風險判斷可自動完成。",
+      "specific_decision": "以已有人手標籤的素材測試分類，另設低信心分數的覆核門檻。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "以已有人手標籤的素材測試分類，另設低信心分數的覆核門檻。",
+      "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+      "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Test"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "Google於12月15日推出Gemini Decision 2，針對指定問題回傳各選項機率，透過Decisions API提供。",
+    "source_locator": "Original L218,241–242 release and probability output; Original L242 multimodal fixed questions; Original L326–329 input pricing and business public preview",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "event_change": "Google於12月15日推出Gemini Decision 2，針對指定問題回傳各選項機率，透過Decisions API提供。",
+    "affected_workflow": "編輯推論：固定問題可直接評分，改變素材分類與查詢路由；團隊應先定義可接受錯判率，再決定哪些低風險判斷可自動完成。",
+    "specific_decision": "以已有人手標籤的素材測試分類，另設低信心分數的覆核門檻。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "以已有人手標籤的素材測試分類，另設低信心分數的覆核門檻。",
+    "inference_label": "why/next_step are editorial inference, not observed outcomes.",
+    "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00"
+  },
+  "localization_review": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "title_zh_hant": "Gemini Decision 2以機率回答固定問題，企業入口仍為預覽",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "dates",
+      "qualifiers"
+    ],
+    "simplified_editorial_note": "简体用“决策模型、概率、公开预览”。零输出费用不等于整个流程免费，企业入口保留preview，概率分数不是实际转化率；不复用未经核对的排行榜数字。",
+    "simplified_copy": {
+      "title": "Gemini Decision 2以概率回答固定问题，企业入口仍为预览",
+      "summary": "Google于12月15日推出Gemini Decision 2，针对指定问题回传各选项概率，通过Decisions API提供。",
+      "highlights": [
+        "输入可包括文字、图像、音频、视频及PDF。",
+        "每百万输入token为0.10美元，输出不收费；Gemini for business属公开预览。"
+      ],
+      "why": "编辑推论：固定问题可直接评分，改变素材分类与查询路由；团队应先定义可接受错判率，再决定哪些低风险判断可自动完成。",
+      "next_step": "以已有人手标签的素材测试分类，另设低信心分数的复核门槛。",
+      "detail": "这种模型适合从明确选项作判断，不能用分数取代问题设计。营销团队需要先界定素材是否符合某项条件，再比较模型与既有标签的差异；涉及合规或重要品牌判断时，仍应保留复核。输入计费及预览资格亦要放进成本估算，不能把没有生成文字的费用理解为整套分类服务完全免费。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "reviewed_at_hkt": "2026-12-21T07:01:25.000+08:00",
+    "method": "Same-assistant complete Traditional/English factual parity and Simplified vocabulary/risk review; no independent human proofreading."
+  },
+  "wording_review": {
+    "decision": "PASS",
+    "method": "Same assistant edited all reader fields and reviewed actual Simplified copy after conversion."
+  }
+}
