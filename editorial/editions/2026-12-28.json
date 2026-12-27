@@ -1,0 +1,2799 @@
+{
+  "packet_version": "1.0",
+  "edition_date_hkt": "2026-12-28",
+  "status": "editorial_approved",
+  "data": {
+    "site_title": "AI・行銷情報",
+    "site_title_en": "AI Marketing Daily",
+    "site_tagline": "WEEKLY AI MARKETING INTELLIGENCE",
+    "site_url": "https://carriehw.github.io/ai-marketing-daily/",
+    "date": "2026-12-28",
+    "date_display": "2026年12月28日",
+    "date_display_en": "28 December 2026",
+    "sources_note": "逐篇原始公告或直接報道及第二輪覆核；公司聲稱保留歸因，未宣稱獨立人手批准或產品實測。",
+    "sources_note_en": "Original announcements or direct reporting, separately reopened for a factual challenge. Company claims remain attributed; no independent human approval or product trial is claimed.",
+    "thesis": "權重、API與產品入口分開評估；把成本、授權及審批放進行銷製作驗收。",
+    "thesis_en": "Evaluate weights, APIs and product access separately; include costs, permissions and approvals in production acceptance.",
+    "thesis_note": "以下三項跨新聞判讀屬編輯推論，不計入15則已核實新聞。",
+    "thesis_note_en": "These three cross-story editorial inferences do not count toward the 15 verified stories.",
+    "sections": [
+      "AI 大模型 & 市場動態",
+      "廣告平台 & 行銷科技",
+      "創意生產工具",
+      "行業影響 & 品牌案例",
+      "即學技巧 & 玩法"
+    ],
+    "sections_en": [
+      "AI Models & Market Moves",
+      "Ad Platforms & MarTech",
+      "Creative Production Tools",
+      "Industry Impact & Brand Cases",
+      "Tips, Tactics & Tools"
+    ],
+    "items": [
+      {
+        "title": "Claude兩款5.6模型沿用token價格，API推理改為常開",
+        "title_en": "Claude 5.6 models retain token prices and require thinking",
+        "summary": "Anthropic於12月21日推出Opus 5.6與Sonnet 5.6，Sonnet成為Free預設模型。",
+        "summary_en": "Anthropic launched Opus 5.6 and Sonnet 5.6 on December 21; Sonnet becomes the Free default.",
+        "highlights": [
+          "API每百萬輸入／輸出token，Opus為4／20美元，Sonnet為2／10美元。",
+          "兩者推理常開，要求關閉推理的API請求會報錯。"
+        ],
+        "highlights_en": [
+          "Per million input/output tokens: Opus $4/$20; Sonnet $2/$10.",
+          "Thinking is always on; API requests disabling it fail."
+        ],
+        "why": "編輯推論：推理設定改變，會直接影響文案批次與報告整合；升級前須修改關閉推理的請求並重新量度成本。",
+        "why_en": "Editorial inference: changed thinking settings affect copy batches and reporting integrations. Update requests and remeasure costs.",
+        "next_step": "重跑一組文案批次，檢查effort、max_tokens、錯誤處理及實際帳單。",
+        "next_step_en": "Replay a copy batch, checking effort, max_tokens, errors and billing.",
+        "detail": "模型單價沿用，不能推論每個行銷任務的總成本不變。接入團隊應保存舊版本輸出，檢查同一批文案的完成率、延遲及輸出長度，再決定切換範圍。先修正與推理常開不相容的設定，亦要確認失敗請求是否被妥善記錄，避免自動化把空白結果送往下一個製作步驟。供應商展示不等於本地實測。",
+        "detail_en": "Stable token prices do not establish stable task costs. Compare saved copy outputs, latency and length before switching. Record failed requests so empty results cannot silently enter production. Supplier demonstrations do not substitute for your own acceptance checks.",
+        "source": "Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "time": "12月21日",
+        "section": "AI 大模型 & 市場動態",
+        "region": "國際",
+        "action": "可即用",
+        "action_en": "Ready to Use",
+        "source_kind": "official",
+        "editorial_slug": "opus-sonnet56"
+      },
+      {
+        "title": "Voxtral 3.1加入粵語轉錄，四款音訊模型仍為預覽",
+        "title_en": "Voxtral 3.1 adds Cantonese transcription in public preview",
+        "summary": "Mistral於12月21日推出Voxtral 3.1四款音訊模型，在API及AI Studio公開預覽。",
+        "summary_en": "Mistral introduced four Voxtral 3.1 audio models on December 21 in public preview on API and AI Studio.",
+        "highlights": [
+          "語音轉文字加入粵語；離線Mini與Small轉錄涵蓋54種語言。",
+          "Mini TTS涵蓋39種語言；語音合成與轉錄的計費單位不同。"
+        ],
+        "highlights_en": [
+          "Speech-to-text adds Cantonese; offline Mini and Small transcription cover 54 languages.",
+          "Mini TTS covers 39 languages; synthesis and transcription use different billing units."
+        ],
+        "why": "編輯推論：粵語轉錄增加香港訪談整理選項；研究團隊應以夾雜英語、專名及說話者分段的準確度作採用決定。",
+        "why_en": "Editorial inference: Cantonese transcription adds an interview-processing option. Evaluate code-switching, names and speaker segmentation.",
+        "next_step": "以已取得同意的粵語訪談測試專名、轉錄遺漏及說話者標記。",
+        "next_step_en": "Test consented Cantonese interviews for names, omissions and speaker labels.",
+        "detail": "訪談紀錄的價值取決於意思與說話者是否保留，而非只看支援語言數。香港團隊可先用有英文品牌名及多人輪流發言的片段，逐句核對原聲與轉錄。語音合成和語音轉文字屬不同工作，不能把兩者的語言覆蓋、價格或延遲數字混用。公開預覽亦應保留在採購與交付文件中，避免客戶誤會已達固定服務保證。",
+        "detail_en": "Interview value depends on preserved meaning and speaker identity. Compare audio with transcripts containing English brand names and multiple speakers. Keep synthesis and transcription coverage, rates and latency separate, and retain public-preview status in delivery expectations.",
+        "source": "Mistral AI",
+        "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+        "time": "12月21日",
+        "section": "AI 大模型 & 市場動態",
+        "region": "國際",
+        "action": "可即用",
+        "action_en": "Ready to Use",
+        "source_kind": "official",
+        "editorial_slug": "voxtral31"
+      },
+      {
+        "title": "Kimi K3.2 Flash進入產品，API與權重仍待開放",
+        "title_en": "Kimi K3.2 Flash reaches products; API and weights remain forthcoming",
+        "summary": "Moonshot於12月22日推出Kimi K3.2 Flash，支援1M上下文及原生圖片、影片輸入。",
+        "summary_en": "Moonshot introduced Kimi K3.2 Flash on December 22 with 1M context and native image/video input.",
+        "highlights": [
+          "Kimi網頁、應用、Work及Code提供此模型，首次推出可需12小時。",
+          "公告指API及開放權重將稍後推出，K3.1 Pro仍較適合更高難度任務。"
+        ],
+        "highlights_en": [
+          "It reaches Kimi web, app, Work and Code; initial rollout may take 12 hours.",
+          "API and weights are forthcoming; K3.1 Pro remains stronger on demanding tasks."
+        ],
+        "why": "編輯推論：較小模型提供影片理解選項，影響教學片素材分析分工；製作團隊可先在產品端評估，API自動化須等正式開放。",
+        "why_en": "Editorial inference: a smaller multimodal model changes tutorial-footage triage. Evaluate the product before planning API automation.",
+        "next_step": "抽取一段已授權教學片，比對鏡頭描述與遺漏，再決定Flash與Pro分工。",
+        "next_step_en": "Compare shot descriptions and omissions on a licensed tutorial clip.",
+        "detail": "影片素材通常包含畫面、字幕及操作次序，適合拆成可逐項驗收的理解任務。評估時應用相同片段和問題比較結果，記錄遺漏鏡頭及過度延伸的解釋。不要把已公告的未來API價格當作已可購買的服務，亦不宜直接把產品中的使用體驗換算成接入成本；權重及API仍須按實際開放狀態另作採購決定。",
+        "detail_en": "Use identical footage and questions to compare omissions and over-explanation. Product access does not establish API availability or integration economics. Treat the announced API and weight release as forthcoming when deciding procurement.",
+        "source": "Moonshot AI",
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "time": "12月22日",
+        "section": "AI 大模型 & 市場動態",
+        "region": "中國",
+        "action": "可即用",
+        "action_en": "Ready to Use",
+        "source_kind": "official",
+        "editorial_slug": "kimi-flash"
+      },
+      {
+        "title": "Ling-3.3-flash開放權重，以程式碼處理互動設計",
+        "title_en": "Ling-3.3-flash opens weights for code-driven interactive design",
+        "summary": "Ant Ling於12月26日發布Ling-3.3-flash，提供原生1M-token上下文及可下載權重。",
+        "summary_en": "Ant Ling released Ling-3.3-flash on December 26 with native 1M-token context and downloadable weights.",
+        "highlights": [
+          "官方指約560B總參數，每token啟用25B。",
+          "展示包括互動3D、動畫及可編輯海報；示範機制不代表客戶成效。"
+        ],
+        "highlights_en": [
+          "The vendor specifies about 560B total and 25B active parameters per token.",
+          "Demonstrations include interactive 3D, animation and editable posters; these do not establish customer outcomes."
+        ],
+        "why": "編輯推論：模型可輸出互動場景程式碼，會改變活動原型交付；設計團隊應以可編輯性及品牌元素保留度驗收。",
+        "why_en": "Editorial inference: code-based scenes change campaign prototyping. Assess editability and preservation of brand elements.",
+        "next_step": "用同一品牌版式製作互動原型，檢查文字、版面與後續修改。",
+        "next_step_en": "Check text, layout and subsequent edits on one brand-layout prototype.",
+        "detail": "互動原型需要連同程式碼與素材一起交付，不能只以示範影片判斷是否可用。行銷製作可先選擇已批准的版式，要求保留字體層級、標誌比例及互動狀態，再讓另一位製作同事嘗試修改。這是建議驗收方法，並非本刊已完成測試；官方的吞吐量評測亦不能直接推算活動上線速度或人力節省。",
+        "detail_en": "Deliver code and assets with the prototype. Ask a production colleague to revise typography, logo proportions and interaction states. This is a proposed acceptance method, not a trial performed for this report; supplier throughput figures do not establish campaign savings.",
+        "source": "Ant Ling",
+        "url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+        "time": "12月26日",
+        "section": "AI 大模型 & 市場動態",
+        "region": "中國",
+        "action": "可即用",
+        "action_en": "Ready to Use",
+        "source_kind": "official",
+        "editorial_slug": "ling33"
+      },
+      {
+        "title": "GLM-5.4權重可下載，自建部署須核對授權",
+        "title_en": "GLM-5.4 weights become downloadable with license conditions",
+        "summary": "Z.ai於12月23日上載GLM-5.4權重；這是部署方式的新進展，並非模型首次發布。",
+        "summary_en": "Z.ai uploaded GLM-5.4 weights on December 23, a new deployment milestone rather than its first model release.",
+        "highlights": [
+          "模型卡列出SGLang、vLLM、TokenSpeed及Transformers部署框架。",
+          "授權對符合條件的大型模型即服務業務設Z.ai安全審查要求。"
+        ],
+        "highlights_en": [
+          "The card lists SGLang, vLLM, TokenSpeed and Transformers deployment frameworks.",
+          "The license requires Z.ai security review for qualifying large model-as-a-service businesses."
+        ],
+        "why": "編輯推論：權重開放增加自建行銷資料處理的選擇；採購須比較基建與授權條件，再決定沿用託管服務或自建。",
+        "why_en": "Editorial inference: downloadable weights add a self-hosting option. Compare infrastructure and license conditions with hosted service.",
+        "next_step": "先由技術與採購團隊核對框架版本、硬件預算及實際業務授權分類。",
+        "next_step_en": "Review framework versions, hardware budgets and business classification before deployment.",
+        "detail": "權重可下載只是自建評估的起點，不能把模型卡列出的框架等同所有穩定版本即插即用。對處理品牌素材或客戶資料的團隊，應把運算容量、維護責任及資料存取控制放入同一預算。授權條款須按自身業務逐項閱讀；一般內嵌功能與向第三方提供模型控制權的服務有區分，不宜用一句免費商用概括。",
+        "detail_en": "Downloads begin an evaluation; listed frameworks do not establish compatibility with every stable version. Budget capacity, maintenance and data access together. Read the license for the actual business: embedded features and third-party model control are distinguished, so avoid blanket commercial-use assurances.",
+        "source": "Z.ai",
+        "url": "https://huggingface.co/zai-org/GLM-5.4",
+        "time": "12月23日",
+        "section": "AI 大模型 & 市場動態",
+        "region": "中國",
+        "action": "要留意",
+        "action_en": "Watch",
+        "source_kind": "official",
+        "editorial_slug": "glm54-weights",
+        "verification_url": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE"
+      },
+      {
+        "title": "Hy4.1 flash開放權重，支援圖片與長上下文",
+        "title_en": "Hy4.1 flash opens weights with vision and long context",
+        "summary": "Tencent在12月24日公開的Hy4.1 flash程式碼庫提供原版及INT4權重連結。",
+        "summary_en": "Tencent's December 24 Hy4.1 flash repository provides original and INT4 weight links.",
+        "highlights": [
+          "模型卡列約220B總參數、每token約12B活躍參數及1M上下文。",
+          "支援文字與圖片輸入、文字輸出，採用Tencent Hy License。"
+        ],
+        "highlights_en": [
+          "The card specifies about 220B total and 12B active parameters per token, with 1M context.",
+          "It accepts text/images, generates text and uses the Tencent Hy License."
+        ],
+        "why": "編輯推論：開放權重增加內部素材分類的自建選項；技術團隊須按圖片處理、部署容量及授權條件決定是否評估。",
+        "why_en": "Editorial inference: weights add a self-hosted asset-classification option. Assess image handling, capacity and licensing.",
+        "next_step": "先核對官方部署容器及授權，再用少量已授權圖片建立分類驗收集。",
+        "next_step_en": "Check official serving images and license before building a small licensed-image evaluation set.",
+        "detail": "模型參數與上下文容量不能單獨證明素材分類適用。對品牌素材庫，評估集應包含相似包裝、細小標誌及多語文字，逐項記錄錯誤。自建亦需要確認部署版本與維護責任，不能把權重下載等同所有託管API已經提供。這是採用評估方向，並非已完成的產品試用或對特定硬件成本的承諾。",
+        "detail_en": "Parameters and context do not establish classification suitability. Include similar packaging, small logos and multilingual text in an evaluation set. Check serving versions and maintenance ownership. Downloadable weights do not establish hosted API availability or hardware economics.",
+        "source": "Tencent Hy",
+        "url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "time": "12月24日",
+        "section": "AI 大模型 & 市場動態",
+        "region": "中國",
+        "action": "要留意",
+        "action_en": "Watch",
+        "source_kind": "official",
+        "editorial_slug": "hy41",
+        "verification_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+      },
+      {
+        "title": "香港AI管治工作組納入未成年社交媒體風險審視",
+        "title_en": "Hong Kong AI governance group reviews minors' social-media risks",
+        "summary": "香港政府12月23日公布，跨部門工作組改稱AI法律與管治工作組。",
+        "summary_en": "Hong Kong announced on December 23 that its interdepartmental group was renamed to cover AI law and governance.",
+        "highlights": [
+          "新設未成年人士使用社交媒體專責小組舉行首次會議。",
+          "將研究包括AI互動的風險及可能措施，並非已通過新的使用限制。"
+        ],
+        "highlights_en": [
+          "A new task force on minors' social-media use held its first meeting.",
+          "It will study AI interactions and possible measures; no new use restriction was enacted."
+        ],
+        "why": "編輯推論：社交媒體與AI互動一併進入政策研究，會影響面向青少年的活動設計；品牌須盤點聊天互動及年齡相關資料流程。",
+        "why_en": "Editorial inference: studying AI alongside social media affects youth campaigns. Map chatbot interactions and age-related data flows.",
+        "next_step": "整理青少年活動的AI互動、年齡設定及資料收集清單，留意正式措施。",
+        "next_step_en": "Inventory campaign AI interactions, age settings and data collection; monitor formal measures.",
+        "detail": "這是政策工作及風險研究的進展，不能寫成香港已實施新的社交媒體年齡門檻。與未成年受眾互動的品牌，可先盤點活動中的聊天入口、個人化內容及資料流向，確認哪些流程需要按日後正式方案調整。盤點是編輯建議，不代表政府已要求使用某種驗證工具；實際合規決定仍須對照最終公布的規則。",
+        "detail_en": "This is policy development, not a newly enacted social-media age threshold. Brands can map chat entry points, personalized content and data flows for later assessment. The inventory is editorial advice, not a government mandate for a particular verification product.",
+        "source": "news.gov.hk",
+        "url": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539.html?type=ticker",
+        "time": "12月23日",
+        "section": "AI 大模型 & 市場動態",
+        "region": "香港",
+        "action": "要留意",
+        "action_en": "Watch",
+        "source_kind": "official",
+        "editorial_slug": "hk-ai-governance"
+      },
+      {
+        "title": "Oktopost把部落格轉成社交帖文，預設保留人手審批",
+        "title_en": "Oktopost agents turn blogs into social content with approval by default",
+        "summary": "Oktopost於12月22日向全部客戶推出Blog to Post與Blog to Story兩款預先建好的AI代理。",
+        "summary_en": "Oktopost launched Blog to Post and Blog to Story agents for all its customers on December 22.",
+        "highlights": [
+          "前者按社交帳戶產生帖文；後者為員工倡議產生每平台1至5段建議訊息。",
+          "人手審批預設開啟，可為受信任來源另設自動發布，並保留活動紀錄。"
+        ],
+        "highlights_en": [
+          "One adapts posts to profiles; the other suggests 1–5 messages per network for employee advocacy.",
+          "Human approval is on by default; trusted-source autopublishing is configurable, with activity logs."
+        ],
+        "why": "編輯推論：新文章可同時啟動品牌與員工內容流程，影響分發責任；社交團隊應先設定來源、活動歸屬及審批人。",
+        "why_en": "Editorial inference: articles can trigger corporate and employee workflows. Define sources, campaign assignment and approvers.",
+        "next_step": "選一個已批准部落格來源，保留審批並核對帖文歸因與活動標籤。",
+        "next_step_en": "Test one approved blog source with approval enabled, checking attribution and campaign tags.",
+        "detail": "同一內容流進入品牌帳戶與員工倡議，容易產生重複訊息或不一致的歸因。導入時可先以一篇文章檢查各帳戶版本，確認連結、活動標籤及審批責任，才考慮可信來源的自動發布設定。員工是否分享仍由本人控制；功能可用及公司引述不能代替實際觸及、商機或收入成效的驗證。",
+        "detail_en": "Check each profile's version for duplicate messaging, attribution, links and campaign tags before enabling trusted-source autopublishing. Employees retain sharing control. Availability and company testimonials do not establish reach, pipeline or revenue gains.",
+        "source": "Oktopost",
+        "url": "https://www.oktopost.com/press/oktopost-launches-ai-agents-for-b2b-marketing-teams/",
+        "time": "12月22日",
+        "section": "廣告平台 & 行銷科技",
+        "region": "國際",
+        "action": "可即用",
+        "action_en": "Ready to Use",
+        "source_kind": "official",
+        "editorial_slug": "oktopost"
+      },
+      {
+        "title": "ContactPigeon把圖片生成與修改加入電郵製作流程",
+        "title_en": "ContactPigeon adds image generation and editing to email production",
+        "summary": "ContactPigeon於12月24日推出Menura AI Image Artist，在平台內加入對話式圖片生成與修改。",
+        "summary_en": "ContactPigeon introduced conversational image generation and editing with Menura AI Image Artist on December 24.",
+        "highlights": [
+          "可從文字建立新圖、修改既有圖片或把兩張圖片合成。",
+          "入口包括首頁、素材庫及電郵編輯器，可繼續用對話調整。"
+        ],
+        "highlights_en": [
+          "It creates images, edits existing ones or combines two images.",
+          "It is accessible through the homepage, asset library and email editor, with conversational refinement."
+        ],
+        "why": "編輯推論：修圖入口移到電郵編輯器，改變促銷素材交接；團隊可在同一草稿檢查商品細節與文字留位，才批准發送。",
+        "why_en": "Editorial inference: in-editor image work changes email handoffs. Check product fidelity and text space within the draft.",
+        "next_step": "用一張已授權商品照測試背景替換與雙圖合成，逐項核對包裝及標誌。",
+        "next_step_en": "Check packaging and logos after background replacement and two-image compositing.",
+        "detail": "在活動編輯器內修圖，有助把版式與素材修改放在同一輪審閱。驗收仍應聚焦商品本身，尤其包裝文字、標誌比例及合成後的光影是否一致。這些檢查是採用建議，並非本刊已測試的結果。公告沒有提供獨立的電郵轉化率證據，亦不應把較少工具切換直接寫成已證實收入增長。",
+        "detail_en": "Review layout and imagery together, focusing on packaging text, logo proportions and composited lighting. These are proposed checks, not tests performed for this report. The announcement supplies no independent email-conversion evidence or demonstrated revenue gain.",
+        "source": "ContactPigeon",
+        "url": "https://blog.contactpigeon.com/menura-ai-image-artist/",
+        "time": "12月24日",
+        "section": "廣告平台 & 行銷科技",
+        "region": "國際",
+        "action": "可即用",
+        "action_en": "Ready to Use",
+        "source_kind": "official",
+        "editorial_slug": "image-artist"
+      },
+      {
+        "title": "ChatGPT dot可整理會議，先取得所有人同意",
+        "title_en": "ChatGPT dots add meeting notes with everyone's permission",
+        "summary": "OpenAI於12月22日把dot會議轉錄逐步提供予合資格Business及Enterprise的macOS用戶。",
+        "summary_en": "OpenAI began rolling out dot meeting transcription on December 22 to eligible Business and Enterprise macOS users.",
+        "highlights": [
+          "需所有人同意，透過電腦音訊工作，不以參加者身份加入會議。",
+          "停止錄音後，筆記及行動事項存於ChatGPT Space；Enterprise管理員須先啟用。"
+        ],
+        "highlights_en": [
+          "It requires everyone's permission and uses computer audio without joining as a participant.",
+          "Notes and actions are saved in ChatGPT Space after recording; Enterprise admins must enable access."
+        ],
+        "why": "編輯推論：客戶會議可接到後續交付草稿，改變簡報跟進流程；客戶團隊須先核對錄音同意、筆記權限與待辦負責人。",
+        "why_en": "Editorial inference: meeting follow-ups connect to delivery drafts. Check consent, note access and task ownership.",
+        "next_step": "在全體同意的內部演練核對決定、日期及待辦，再評估客戶會議用途。",
+        "next_step_en": "In a consented internal trial, verify decisions, dates and task owners before client use.",
+        "detail": "系統不以參加者出現，並不免除取得會議各方同意的需要。活動簡報常包含未定案選項，應把筆記與原先議程及已批准簡報核對，避免把討論中的方向當成已批准工作。後續草稿亦應經客戶負責人確認才交付；這是編輯建議的流程，並非本刊已用產品完成客戶會議或驗證轉錄準確度。",
+        "detail_en": "Absence from the participant list does not remove consent requirements. Check notes against the agenda and approved brief, separating tentative options from approved work. Have the account owner review follow-up drafts. This is a proposed workflow, not a client meeting or transcription test conducted for this report.",
+        "source": "OpenAI",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "time": "12月22日",
+        "section": "廣告平台 & 行銷科技",
+        "region": "國際",
+        "action": "可即用",
+        "action_en": "Ready to Use",
+        "source_kind": "official",
+        "editorial_slug": "dot-meetings"
+      },
+      {
+        "title": "Claude API可續接長回應，每次請求仍獨立計費",
+        "title_en": "Claude API resumes long responses with per-request billing",
+        "summary": "Anthropic於12月22日推出Resumable Messages beta，讓同一回應跨多次API請求完成。",
+        "summary_en": "Anthropic launched Resumable Messages beta on December 22, allowing one response across multiple API requests.",
+        "highlights": [
+          "達輸出上限、伺服器超時或pause_turn時，可回傳續接token。",
+          "SDK可限制續接次數；每次請求計費，先前輸出再計作輸入。"
+        ],
+        "highlights_en": [
+          "Output limits, server timeouts or pause_turn can return a resumption token.",
+          "SDKs can cap resumptions; every request is billed and prior output counts as input."
+        ],
+        "why": "編輯推論：長篇市場研究可續接而不必另起回應，會改變報告生成的重試流程；工程團隊須同時限制次數及預算。",
+        "why_en": "Editorial inference: long research reports gain a continuation path. Bound retries and budget together.",
+        "next_step": "用一份長報告草稿驗證續接、重複內容及總費用，設定最大續接次數。",
+        "next_step_en": "Check continuity, duplicated content and total billing on a long draft with capped resumptions.",
+        "detail": "長報告若在段落或工具呼叫中途停止，整合程式需要分辨真正完成與暫停。續接功能提供另一條處理路徑，不能因此假設每種停止都會取得token。測試時應保存完整內容區塊及請求紀錄，檢查重新組合後有沒有重複段落或缺失，再把每次續接的輸入與輸出費用合計，決定是否適合日常報告製作。",
+        "detail_en": "Distinguish completion from a pause and do not assume every stop supplies a token. Preserve blocks and request logs, check assembled reports for repetitions or gaps, and total input/output costs across resumptions before adopting the workflow.",
+        "source": "Anthropic",
+        "url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+        "time": "12月22日",
+        "section": "廣告平台 & 行銷科技",
+        "region": "國際",
+        "action": "可即用",
+        "action_en": "Ready to Use",
+        "source_kind": "official",
+        "editorial_slug": "resumable",
+        "verification_url": "https://platform.claude.com/docs/en/release-notes/overview"
+      },
+      {
+        "title": "Claude項目可互傳訊息，首次連接須批准",
+        "title_en": "Claude projects gain messaging with initial approval",
+        "summary": "Anthropic於12月22日在Pro、Max及Ultra推出項目互傳訊息beta。",
+        "summary_en": "Anthropic launched project-to-project messaging in beta on Pro, Max and Ultra on December 22.",
+        "highlights": [
+          "一個項目可向另一個用戶自有項目傳送問題或工作決定。",
+          "首次傳送可選批准一次或持續批准，亦可在項目設定關閉。"
+        ],
+        "highlights_en": [
+          "A project can send questions or decisions to another of the user's projects.",
+          "Initial sending offers one-time or standing permission; project settings can disable messaging."
+        ],
+        "why": "編輯推論：活動網站與Newsletter項目能直接交接決定，會改變跨製作流程的傳話方式；負責人應限定接收項目及持續授權。",
+        "why_en": "Editorial inference: website and newsletter projects can exchange decisions directly. Limit recipients and standing permissions.",
+        "next_step": "以測試項目傳一項已批准活動規格，先用單次批准檢查收件方與回覆。",
+        "next_step_en": "Send one approved campaign specification between test projects using one-time approval.",
+        "detail": "跨項目傳話可以減少重貼規格的步驟，亦可能把尚未批准的決定帶到另一份交付物。可先選擇明確的活動規格測試，要求訊息包含版本及來源，再檢查接收項目的理解。持續批准應按需要開啟；訊息功能不應與全面讀取另一項目的檔案、記憶或指示混為一談，兩者的資料範圍須分開確認。",
+        "detail_en": "Messages can also propagate unapproved decisions. Include version and source in a test specification and inspect the recipient's interpretation. Enable standing permission deliberately. Messaging and broad access to another project's files, memory and instructions are distinct scopes.",
+        "source": "Anthropic",
+        "url": "https://claude.com/changelog/projects-can-message-each-other",
+        "time": "12月22日",
+        "section": "廣告平台 & 行銷科技",
+        "region": "國際",
+        "action": "可即用",
+        "action_en": "Ready to Use",
+        "source_kind": "official",
+        "editorial_slug": "project-messages"
+      },
+      {
+        "title": "Picsart Firegoat同步生成短片與聲音，提供Turbo版本",
+        "title_en": "Picsart Firegoat generates short video with sound and a Turbo option",
+        "summary": "Picsart於12月23日推出Firegoat 1.0及Turbo，可生成5至15秒有聲短片。",
+        "summary_en": "Picsart launched Firegoat 1.0 and Turbo on December 23 for 5–15-second videos with sound.",
+        "highlights": [
+          "可使用文字、首尾畫面或圖片、影片及音訊參考。",
+          "公司指Turbo耗用較少點數；生成前操作畫面顯示費用。"
+        ],
+        "highlights_en": [
+          "Inputs include text, start/end frames and image, video or audio references.",
+          "Picsart says Turbo uses fewer credits; the interface shows costs before generation."
+        ],
+        "why": "編輯推論：聲畫一併生成，影響產品揭示短片的試稿方式；製作團隊應比較首尾畫面保留度、聲畫對齊與修改成本。",
+        "why_en": "Editorial inference: joint audiovisual generation changes product-reveal drafting. Compare frame fidelity, sync and revision costs.",
+        "next_step": "以已授權產品首尾畫面比對兩版本，保存生成點數與重做次數。",
+        "next_step_en": "Compare both versions on licensed product frames, recording credits and reruns.",
+        "detail": "產品揭示短片需要準確呈現包裝與最後定格，不能只看第一眼的動態效果。可以同一組首尾素材比較兩版本，再核對品牌文字、物件形狀及聲畫時間。官方不同頁面的最高解像度及參考檔案數量有差異，本稿不採用這些上限；實際製作前應按操作畫面選項與顯示點數確認，亦不把較低生成點數等同已證實廣告回報。",
+        "detail_en": "Inspect packaging, final frames, shapes and timing with identical inputs. Official pages differ on maximum resolution and reference counts, so this report excludes those limits. Confirm live settings and credits before production; fewer credits do not establish advertising returns.",
+        "source": "Picsart",
+        "url": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
+        "time": "12月23日",
+        "section": "創意生產工具",
+        "region": "國際",
+        "action": "可即用",
+        "action_en": "Ready to Use",
+        "source_kind": "official",
+        "editorial_slug": "firegoat",
+        "verification_url": "https://support.picsart.com/hc/en-us/articles/41747782611997-How-to-make-AI-videos-with-Firegoat-in-Picsart"
+      },
+      {
+        "title": "Claude 3D Builds把描述變成立體設計，仍屬beta",
+        "title_en": "Claude 3D Builds turns descriptions into 3D designs in beta",
+        "summary": "Anthropic於12月21日向Pro、Max及Ultra推出Claude 3D Builds beta。",
+        "summary_en": "Anthropic launched Claude 3D Builds beta on Pro, Max and Ultra on December 21.",
+        "highlights": [
+          "可從描述、照片、草圖或CAD檔案建立及修改3D設計。",
+          "可模擬並匯出製作檔案；承重或安全相關部件仍需實物測試。"
+        ],
+        "highlights_en": [
+          "It builds and edits designs from descriptions, photos, sketches or CAD files.",
+          "It offers simulation and fabrication exports; load-bearing or safety-related parts still need physical tests."
+        ],
+        "why": "編輯推論：活動道具可先做可修改原型，改變設計與製作商的交接；團隊應核對尺寸、組裝與修改後檔案，再安排製作。",
+        "why_en": "Editorial inference: editable prop prototypes change fabricator handoffs. Check dimensions, assembly and revised files.",
+        "next_step": "以非承重展示道具試作，請製作商核對尺寸及組裝文件。",
+        "next_step_en": "Ask a fabricator to check dimensions and assembly files for a non-load-bearing display prop.",
+        "detail": "立體預覽能協助溝通外觀，不能取代實物與製作條件的核對。活動道具團隊可先用明確尺寸的展示件，測試從草圖、修訂到匯出檔案的交接，再請製作商檢查材料與組裝方法。模擬及壓力測試只屬估算，不應把畫面中的通過結果當成安全證明；使用額度及修訂次數亦應納入製作預算。",
+        "detail_en": "A 3D preview aids discussion but does not establish fabrication safety. Test a dimensioned display prototype through revision and export, then obtain fabricator review of materials and assembly. Simulation is an estimate; include allowance consumption and revisions in budgeting.",
+        "source": "Anthropic",
+        "url": "https://claude.com/resources/articles/claude-3d-builds",
+        "time": "12月21日",
+        "section": "創意生產工具",
+        "region": "國際",
+        "action": "可即用",
+        "action_en": "Ready to Use",
+        "source_kind": "official",
+        "editorial_slug": "claude3d"
+      },
+      {
+        "title": "ChatGPT與Codex加入聲音生成，尚未提供API",
+        "title_en": "ChatGPT and Codex add sound generation without API access",
+        "summary": "OpenAI於12月23日宣布，Codex及ChatGPT Work加入文字指示的聲音生成。",
+        "summary_en": "OpenAI announced text-directed sound generation in Codex and ChatGPT Work on December 23.",
+        "highlights": [
+          "全球付費方案網頁及桌面提供；ChatGPT須啟用較高推理，並受額度限制。",
+          "可調整聲音時間及音量；不支援API、聲音克隆或音訊檔案輸入。"
+        ],
+        "highlights_en": [
+          "It covers paid plans globally on web/desktop; ChatGPT requires higher reasoning and usage limits apply.",
+          "Timing and volume are adjustable; API access, voice cloning and audio-file inputs are unsupported."
+        ],
+        "why": "編輯推論：原型可在製作環境內補環境聲，會改變動畫試片的聲音交接；團隊可先按時間點驗收，再決定正式後期需求。",
+        "why_en": "Editorial inference: in-project ambience changes animation sound handoffs. Validate cue timing before deciding final post-production needs.",
+        "next_step": "替自有動畫原型列出環境聲時間表，核對音量、提示時間及使用額度。",
+        "next_step_en": "Create a cue sheet for an owned animation prototype and check volume, timing and allowances.",
+        "detail": "在原型內加入環境聲，能讓客戶較早理解節奏，仍須把試片與正式交付規格分開。聲音驗收可按時間表檢查每個提示是否出現在正確畫面，並確認後續修改是否影響其他段落。此功能從文字建立新聲音，並非上載錄音的修復工具；需要API接入或既有聲軌處理的團隊，應保留原來的後期安排。",
+        "detail_en": "Use cue sheets to review sound against picture and inspect whether revisions disturb other segments. Prototype audio and final delivery specifications remain distinct. Text-based generation is not uploaded-recording repair, so retain existing post-production arrangements where API or track editing is required.",
+        "source": "OpenAI",
+        "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+        "time": "12月23日",
+        "section": "創意生產工具",
+        "region": "國際",
+        "action": "可即用",
+        "action_en": "Ready to Use",
+        "source_kind": "official",
+        "editorial_slug": "chatgpt-sound",
+        "verification_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      }
+    ],
+    "edition_type": "weekly",
+    "coverage_start": "2026-12-21",
+    "coverage_end": "2026-12-27",
+    "headline": "模型接入要重驗。\nAI串起內容交接。",
+    "headline_en": "Recheck model integrations.\nAI connects content handoffs.",
+    "standfirst": "星期一週報 · 覆蓋2026年12月21日至27日。15則完整新聞，保留原始日期、開放階段與授權限制。",
+    "standfirst_en": "Monday weekly briefing · Covering December 21–27, 2026. 15 complete stories with original dates, access stages and licensing limits.",
+    "weekly_takeaways": [
+      {
+        "title": "推論一：權重、API與產品上線是不同採購決定",
+        "title_en": "Inference 1: weights, APIs and products are separate procurement decisions",
+        "body": "GLM及Hy提供權重部署選擇，Kimi的API與權重仍待開放。團隊應按資料處理需求、維護容量與授權評估，不能把產品可用直接當成API可接入。",
+        "body_en": "GLM and Hy offer weight-deployment options while Kimi API access and weights remain forthcoming. Assess data needs, maintenance capacity and licenses; product availability does not establish API access.",
+        "story_slugs": [
+          "glm54-weights",
+          "hy41",
+          "kimi-flash"
+        ]
+      },
+      {
+        "title": "推論二：單價不變，整合與預算仍要重驗",
+        "title_en": "Inference 2: stable unit prices still require integration and budget checks",
+        "body": "Claude 5.6推理常開，Resumable Messages每次續接計費，兩者都會影響報告自動化的失敗處理與費用。應保存請求紀錄並按完整任務計算成本，不只比較單一token價格。",
+        "body_en": "Claude 5.6 requires thinking and Resumable Messages bills each continuation. Both affect reporting automation and budgets. Preserve request logs and compare complete task costs, not token prices alone.",
+        "story_slugs": [
+          "opus-sonnet56",
+          "resumable"
+        ]
+      },
+      {
+        "title": "推論三：AI進入交接點，審閱亦要跟進",
+        "title_en": "Inference 3: review must follow AI into workflow handoffs",
+        "body": "Oktopost把博客接到社交分發，Image Artist進入電郵編輯器，dot把會議轉成筆記。共同影響是內容在原工具內進入下一步；團隊應在來源、商品細節與待辦批准處設驗收。",
+        "body_en": "Oktopost connects blogs to distribution, Image Artist enters the email editor, and dots turn meetings into notes. Review source attribution, product details and task approval where content enters the next step.",
+        "story_slugs": [
+          "oktopost",
+          "image-artist",
+          "dot-meetings"
+        ]
+      }
+    ]
+  },
+  "evidence": {
+    "schema_version": "1.0",
+    "edition_date_hkt": "2026-12-28",
+    "coverage_floor": 15,
+    "coverage_target": 20,
+    "verified_at_hkt": "2026-12-28T07:20:05+08:00",
+    "status": "approved",
+    "editorial_owner": "Carrie Hui",
+    "release_status": "pending_live_validation",
+    "audit_status": "same_assistant_original_source_and_reopen_review_completed",
+    "review_provenance": "Codex same-assistant original-source review, separate source reopening and factual challenge, then bilingual copy and Simplified localization risk review. No independent human approval or product trial claimed.",
+    "corrections": [
+      {
+        "story_id": "2026-12-28-opus-sonnet56",
+        "finding": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded."
+      },
+      {
+        "story_id": "2026-12-28-voxtral31",
+        "finding": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted."
+      },
+      {
+        "story_id": "2026-12-28-kimi-flash",
+        "finding": "Reopened tech blog and dated official pricing. Product rollout is live, API and weights promised later; do not infer API access from a price table. Pro still stronger on demanding tasks. Removed universal speed/cost claims."
+      },
+      {
+        "story_id": "2026-12-28-ling33",
+        "finding": "Ant Group press page returned empty; used same-event Ant Ling official technical blog and changelog instead. Reopened dated blog and demo sections. Distinguish code-driven demos from real campaign results; omit throughput and unsupported MIT claim until license reviewed."
+      },
+      {
+        "story_id": "2026-12-28-glm54-weights",
+        "finding": "Reopened model card, exact license and dated history. Prior GLM5.4 API story already published; this is distinct new downloadable weights milestone. License has qualifying MaaS revenue/security-review conditions; avoid calling unrestricted MIT or universal stable-framework availability."
+      },
+      {
+        "story_id": "2026-12-28-hy41",
+        "finding": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed."
+      },
+      {
+        "story_id": "2026-12-28-hk-ai-governance",
+        "finding": "Reopened government original. Official date December23 overrides December22 syndicated feeds. Task force studies AI/social-media risks and options; no enacted age ban, new legal duty or chosen enforcement model. Actual official nomenclature retained in evidence."
+      },
+      {
+        "story_id": "2026-12-28-oktopost",
+        "finding": "Reopened availability and governance. Generally available to Oktopost customers, not free universal access. Approval is default; autopublishing optional. Two agents one launch story; customer quotation not independent uplift evidence."
+      },
+      {
+        "story_id": "2026-12-28-image-artist",
+        "finding": "Reopened dated new Image Artist post, not older Campaign Composer launch. Three operations and editor/library/home access supported. No plan-wide universal pricing, conversion improvement or image-fidelity guarantee added."
+      },
+      {
+        "story_id": "2026-12-28-dot-meetings",
+        "finding": "Reopened December22 entry. Eligible Business/Enterprise macOS rollout, not all plans/Windows. All-participant permission required even without a visible meeting bot. Space storage is explicit; no privacy, accuracy or fully autonomous follow-up guarantee."
+      },
+      {
+        "story_id": "2026-12-28-resumable",
+        "finding": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim."
+      },
+      {
+        "story_id": "2026-12-28-project-messages",
+        "finding": "Reopened specific dated changelog. Report individual Pro/Max/Ultra beta scope; later docs mention organization controls, not retroactive all-enterprise launch. Messaging not equivalent to broad project read permissions; no autonomous sending tested."
+      },
+      {
+        "story_id": "2026-12-28-firegoat",
+        "finding": "Reopened launch post and updated official help. Date checked in original HTML published_time. Blog max1080p/15 refs differs from help2K/12 refs; omit disputed maxima. Common5–15second/input/version facts retained. No unlimited-plan, quality or marketing-ROI guarantee."
+      },
+      {
+        "story_id": "2026-12-28-claude3d",
+        "finding": "Reopened launch article and help limits. Separate feature from paired Opus/Sonnet model event; report artifact workflow rather than duplicate model gains. Beta and Pro/Max/Ultra scope retained. Simulation not safety certification; no product trial or manufacturing readiness claimed."
+      },
+      {
+        "story_id": "2026-12-28-chatgpt-sound",
+        "finding": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report."
+      }
+    ],
+    "stories": [
+      {
+        "story_id": "2026-12-28-opus-sonnet56",
+        "title_zh": "Claude兩款5.6模型沿用token價格，API推理改為常開",
+        "source_story_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "published_article_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "source_date_display": "12月21日",
+        "event_date": "2026-12-21",
+        "first_published_date": "2026-12-21",
+        "source_documents": [
+          {
+            "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+            "publisher": "Anthropic",
+            "evidence_locator": "Announcement L21–32 launch date and Free default; Availability L523–524 API USD input/output token prices; Availability L524–525 always-on thinking and request errors",
+            "source_publication_date": "2026-12-21",
+            "source_class": "A",
+            "access_state": "accessible",
+            "accessed_at_hkt": "2026-12-28T07:10:23.000+08:00",
+            "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+            "limitations": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded."
+          }
+        ],
+        "claims": [
+          {
+            "claim_zh": "Anthropic於12月21日推出Opus 5.6與Sonnet 5.6，Sonnet成為Free預設模型。",
+            "evidence_locator": "Announcement L21–32 launch date and Free default",
+            "support_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded."
+          },
+          {
+            "claim_zh": "API每百萬輸入／輸出token，Opus為4／20美元，Sonnet為2／10美元。",
+            "evidence_locator": "Availability L523–524 API USD input/output token prices",
+            "support_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded."
+          },
+          {
+            "claim_zh": "兩者推理常開，要求關閉推理的API請求會報錯。",
+            "evidence_locator": "Availability L524–525 always-on thinking and request errors",
+            "support_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded."
+          }
+        ],
+        "material_claims": [
+          {
+            "claim_zh": "Anthropic於12月21日推出Opus 5.6與Sonnet 5.6，Sonnet成為Free預設模型。",
+            "evidence_locator": "Announcement L21–32 launch date and Free default",
+            "support_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded."
+          },
+          {
+            "claim_zh": "API每百萬輸入／輸出token，Opus為4／20美元，Sonnet為2／10美元。",
+            "evidence_locator": "Availability L523–524 API USD input/output token prices",
+            "support_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded."
+          },
+          {
+            "claim_zh": "兩者推理常開，要求關閉推理的API請求會報錯。",
+            "evidence_locator": "Availability L524–525 always-on thinking and request errors",
+            "support_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded."
+          }
+        ],
+        "reviewed_by": "Codex same-assistant editorial desk",
+        "reviewed_at_hkt": "2026-12-28T07:10:54.000+08:00",
+        "independent_review": {
+          "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+          "source_reopen_reference": [
+            "turn364001398view0"
+          ],
+          "second_pass_accessed_at_hkt": "2026-12-28T07:10:23.000+08:00",
+          "finding": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded."
+        },
+        "review_notes": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded.",
+        "editorial_decision": "approved",
+        "needs_human_review": false,
+        "editorial_relevance_score": {
+          "direct_marketing_relevance": 28,
+          "business_impact": 24,
+          "actionability": 18,
+          "market_relevance": 13,
+          "novelty": 9,
+          "total": 92
+        },
+        "relevance_review": {
+          "decision": "PASS",
+          "ai_connection": "Anthropic於12月21日推出Opus 5.6與Sonnet 5.6，Sonnet成為Free預設模型。",
+          "source_locator": "Announcement L21–32 launch date and Free default; Availability L523–524 API USD input/output token prices; Availability L524–525 always-on thinking and request errors",
+          "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "event_change": "Anthropic於12月21日推出Opus 5.6與Sonnet 5.6，Sonnet成為Free預設模型。",
+          "affected_workflow": "編輯推論：推理設定改變，會直接影響文案批次與報告整合；升級前須修改關閉推理的請求並重新量度成本。",
+          "specific_decision": "重跑一組文案批次，檢查effort、max_tokens、錯誤處理及實際帳單。",
+          "substitution_test": "PASS",
+          "substitution_test_reason": "重跑一組文案批次，檢查effort、max_tokens、錯誤處理及實際帳單。",
+          "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+          "reviewed_at_hkt": "2026-12-28T07:10:23.000+08:00"
+        },
+        "impact": "High",
+        "recommended_response": "Test"
+      },
+      {
+        "story_id": "2026-12-28-voxtral31",
+        "title_zh": "Voxtral 3.1加入粵語轉錄，四款音訊模型仍為預覽",
+        "source_story_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+        "published_article_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+        "source_date_display": "12月21日",
+        "event_date": "2026-12-21",
+        "first_published_date": "2026-12-21",
+        "source_documents": [
+          {
+            "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+            "publisher": "Mistral AI",
+            "evidence_locator": "Dated release-note URL and L79–81 four models in Public Preview; Release note L83–88 offline transcription languages and Cantonese support; Release note L83–86 transcription per-minute versus TTS per-million-character units",
+            "source_publication_date": "2026-12-21",
+            "source_class": "A",
+            "access_state": "accessible",
+            "accessed_at_hkt": "2026-12-28T07:10:24.000+08:00",
+            "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+            "limitations": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted."
+          }
+        ],
+        "claims": [
+          {
+            "claim_zh": "Mistral於12月21日推出Voxtral 3.1四款音訊模型，在API及AI Studio公開預覽。",
+            "evidence_locator": "Dated release-note URL and L79–81 four models in Public Preview",
+            "support_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted."
+          },
+          {
+            "claim_zh": "語音轉文字加入粵語；離線Mini與Small轉錄涵蓋54種語言。",
+            "evidence_locator": "Release note L83–88 offline transcription languages and Cantonese support",
+            "support_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted."
+          },
+          {
+            "claim_zh": "Mini TTS涵蓋39種語言；語音合成與轉錄的計費單位不同。",
+            "evidence_locator": "Release note L83–86 transcription per-minute versus TTS per-million-character units",
+            "support_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted."
+          }
+        ],
+        "material_claims": [
+          {
+            "claim_zh": "Mistral於12月21日推出Voxtral 3.1四款音訊模型，在API及AI Studio公開預覽。",
+            "evidence_locator": "Dated release-note URL and L79–81 four models in Public Preview",
+            "support_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted."
+          },
+          {
+            "claim_zh": "語音轉文字加入粵語；離線Mini與Small轉錄涵蓋54種語言。",
+            "evidence_locator": "Release note L83–88 offline transcription languages and Cantonese support",
+            "support_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted."
+          },
+          {
+            "claim_zh": "Mini TTS涵蓋39種語言；語音合成與轉錄的計費單位不同。",
+            "evidence_locator": "Release note L83–86 transcription per-minute versus TTS per-million-character units",
+            "support_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted."
+          }
+        ],
+        "reviewed_by": "Codex same-assistant editorial desk",
+        "reviewed_at_hkt": "2026-12-28T07:11:09.000+08:00",
+        "independent_review": {
+          "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+          "source_reopen_reference": [
+            "turn830547415view3",
+            "turn334538329view0"
+          ],
+          "second_pass_accessed_at_hkt": "2026-12-28T07:10:24.000+08:00",
+          "finding": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted."
+        },
+        "review_notes": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted.",
+        "editorial_decision": "approved",
+        "needs_human_review": false,
+        "editorial_relevance_score": {
+          "direct_marketing_relevance": 28,
+          "business_impact": 22,
+          "actionability": 18,
+          "market_relevance": 13,
+          "novelty": 9,
+          "total": 90
+        },
+        "relevance_review": {
+          "decision": "PASS",
+          "ai_connection": "Mistral於12月21日推出Voxtral 3.1四款音訊模型，在API及AI Studio公開預覽。",
+          "source_locator": "Dated release-note URL and L79–81 four models in Public Preview; Release note L83–88 offline transcription languages and Cantonese support; Release note L83–86 transcription per-minute versus TTS per-million-character units",
+          "source_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+          "event_change": "Mistral於12月21日推出Voxtral 3.1四款音訊模型，在API及AI Studio公開預覽。",
+          "affected_workflow": "編輯推論：粵語轉錄增加香港訪談整理選項；研究團隊應以夾雜英語、專名及說話者分段的準確度作採用決定。",
+          "specific_decision": "以已取得同意的粵語訪談測試專名、轉錄遺漏及說話者標記。",
+          "substitution_test": "PASS",
+          "substitution_test_reason": "以已取得同意的粵語訪談測試專名、轉錄遺漏及說話者標記。",
+          "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+          "reviewed_at_hkt": "2026-12-28T07:10:24.000+08:00"
+        },
+        "impact": "High",
+        "recommended_response": "Test"
+      },
+      {
+        "story_id": "2026-12-28-kimi-flash",
+        "title_zh": "Kimi K3.2 Flash進入產品，API與權重仍待開放",
+        "source_story_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "published_article_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "source_date_display": "12月22日",
+        "event_date": "2026-12-22",
+        "first_published_date": "2026-12-22",
+        "source_documents": [
+          {
+            "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+            "publisher": "Moonshot AI",
+            "evidence_locator": "Tech blog L73–75 introduction, context and multimodal inputs; official pricing L71 date; Tech blog L75 initial product rollout and 12-hour window; Tech blog L74–75 capability limits and forthcoming API/weights",
+            "source_publication_date": "2026-12-22",
+            "source_class": "A",
+            "access_state": "accessible",
+            "accessed_at_hkt": "2026-12-28T07:10:23.000+08:00",
+            "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+            "limitations": "Reopened tech blog and dated official pricing. Product rollout is live, API and weights promised later; do not infer API access from a price table. Pro still stronger on demanding tasks. Removed universal speed/cost claims."
+          },
+          {
+            "url": "https://www.kimi.ai/resources/kimi-k3-2-flash-pricing?kssid=1731409756467061323",
+            "publisher": "Moonshot AI",
+            "source_class": "A",
+            "source_publication_date": "2026-12-22",
+            "evidence_locator": "Official pricing resource L71–75 dated December22 and availability",
+            "limitations": "API rates scheduled, not proof of access.",
+            "accessed_at_hkt": "2026-12-28T07:10:23.000+08:00",
+            "access_state": "accessible"
+          }
+        ],
+        "claims": [
+          {
+            "claim_zh": "Moonshot於12月22日推出Kimi K3.2 Flash，支援1M上下文及原生圖片、影片輸入。",
+            "evidence_locator": "Tech blog L73–75 introduction, context and multimodal inputs; official pricing L71 date",
+            "support_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened tech blog and dated official pricing. Product rollout is live, API and weights promised later; do not infer API access from a price table. Pro still stronger on demanding tasks. Removed universal speed/cost claims."
+          },
+          {
+            "claim_zh": "Kimi網頁、應用、Work及Code提供此模型，首次推出可需12小時。",
+            "evidence_locator": "Tech blog L75 initial product rollout and 12-hour window",
+            "support_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened tech blog and dated official pricing. Product rollout is live, API and weights promised later; do not infer API access from a price table. Pro still stronger on demanding tasks. Removed universal speed/cost claims."
+          },
+          {
+            "claim_zh": "公告指API及開放權重將稍後推出，K3.1 Pro仍較適合更高難度任務。",
+            "evidence_locator": "Tech blog L74–75 capability limits and forthcoming API/weights",
+            "support_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened tech blog and dated official pricing. Product rollout is live, API and weights promised later; do not infer API access from a price table. Pro still stronger on demanding tasks. Removed universal speed/cost claims."
+          }
+        ],
+        "material_claims": [
+          {
+            "claim_zh": "Moonshot於12月22日推出Kimi K3.2 Flash，支援1M上下文及原生圖片、影片輸入。",
+            "evidence_locator": "Tech blog L73–75 introduction, context and multimodal inputs; official pricing L71 date",
+            "support_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened tech blog and dated official pricing. Product rollout is live, API and weights promised later; do not infer API access from a price table. Pro still stronger on demanding tasks. Removed universal speed/cost claims."
+          },
+          {
+            "claim_zh": "Kimi網頁、應用、Work及Code提供此模型，首次推出可需12小時。",
+            "evidence_locator": "Tech blog L75 initial product rollout and 12-hour window",
+            "support_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened tech blog and dated official pricing. Product rollout is live, API and weights promised later; do not infer API access from a price table. Pro still stronger on demanding tasks. Removed universal speed/cost claims."
+          },
+          {
+            "claim_zh": "公告指API及開放權重將稍後推出，K3.1 Pro仍較適合更高難度任務。",
+            "evidence_locator": "Tech blog L74–75 capability limits and forthcoming API/weights",
+            "support_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened tech blog and dated official pricing. Product rollout is live, API and weights promised later; do not infer API access from a price table. Pro still stronger on demanding tasks. Removed universal speed/cost claims."
+          }
+        ],
+        "reviewed_by": "Codex same-assistant editorial desk",
+        "reviewed_at_hkt": "2026-12-28T07:10:57.000+08:00",
+        "independent_review": {
+          "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+          "source_reopen_reference": [
+            "turn364001398view1",
+            "turn796719246view0"
+          ],
+          "second_pass_accessed_at_hkt": "2026-12-28T07:10:23.000+08:00",
+          "finding": "Reopened tech blog and dated official pricing. Product rollout is live, API and weights promised later; do not infer API access from a price table. Pro still stronger on demanding tasks. Removed universal speed/cost claims."
+        },
+        "review_notes": "Reopened tech blog and dated official pricing. Product rollout is live, API and weights promised later; do not infer API access from a price table. Pro still stronger on demanding tasks. Removed universal speed/cost claims.",
+        "editorial_decision": "approved",
+        "needs_human_review": false,
+        "editorial_relevance_score": {
+          "direct_marketing_relevance": 25,
+          "business_impact": 22,
+          "actionability": 17,
+          "market_relevance": 13,
+          "novelty": 9,
+          "total": 86
+        },
+        "relevance_review": {
+          "decision": "PASS",
+          "ai_connection": "Moonshot於12月22日推出Kimi K3.2 Flash，支援1M上下文及原生圖片、影片輸入。",
+          "source_locator": "Tech blog L73–75 introduction, context and multimodal inputs; official pricing L71 date; Tech blog L75 initial product rollout and 12-hour window; Tech blog L74–75 capability limits and forthcoming API/weights",
+          "source_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+          "event_change": "Moonshot於12月22日推出Kimi K3.2 Flash，支援1M上下文及原生圖片、影片輸入。",
+          "affected_workflow": "編輯推論：較小模型提供影片理解選項，影響教學片素材分析分工；製作團隊可先在產品端評估，API自動化須等正式開放。",
+          "specific_decision": "抽取一段已授權教學片，比對鏡頭描述與遺漏，再決定Flash與Pro分工。",
+          "substitution_test": "PASS",
+          "substitution_test_reason": "抽取一段已授權教學片，比對鏡頭描述與遺漏，再決定Flash與Pro分工。",
+          "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+          "reviewed_at_hkt": "2026-12-28T07:10:23.000+08:00"
+        },
+        "impact": "High",
+        "recommended_response": "Test"
+      },
+      {
+        "story_id": "2026-12-28-ling33",
+        "title_zh": "Ling-3.3-flash開放權重，以程式碼處理互動設計",
+        "source_story_url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+        "published_article_url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+        "source_date_display": "12月26日",
+        "event_date": "2026-12-26",
+        "first_published_date": "2026-12-26",
+        "source_documents": [
+          {
+            "url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+            "publisher": "Ant Ling",
+            "evidence_locator": "Official tech blog L4,13 and L95–97 date, context and weight downloads; Official tech blog L14 model parameter scale and active parameters; Official tech blog L16 and L78–80 interactive-code and editable-poster demos",
+            "source_publication_date": "2026-12-26",
+            "source_class": "A",
+            "access_state": "accessible",
+            "accessed_at_hkt": "2026-12-28T07:10:23.000+08:00",
+            "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+            "limitations": "Ant Group press page returned empty; used same-event Ant Ling official technical blog and changelog instead. Reopened dated blog and demo sections. Distinguish code-driven demos from real campaign results; omit throughput and unsupported MIT claim until license reviewed."
+          }
+        ],
+        "claims": [
+          {
+            "claim_zh": "Ant Ling於12月26日發布Ling-3.3-flash，提供原生1M-token上下文及可下載權重。",
+            "evidence_locator": "Official tech blog L4,13 and L95–97 date, context and weight downloads",
+            "support_url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Ant Group press page returned empty; used same-event Ant Ling official technical blog and changelog instead. Reopened dated blog and demo sections. Distinguish code-driven demos from real campaign results; omit throughput and unsupported MIT claim until license reviewed."
+          },
+          {
+            "claim_zh": "官方指約560B總參數，每token啟用25B。",
+            "evidence_locator": "Official tech blog L14 model parameter scale and active parameters",
+            "support_url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Ant Group press page returned empty; used same-event Ant Ling official technical blog and changelog instead. Reopened dated blog and demo sections. Distinguish code-driven demos from real campaign results; omit throughput and unsupported MIT claim until license reviewed."
+          },
+          {
+            "claim_zh": "展示包括互動3D、動畫及可編輯海報；示範機制不代表客戶成效。",
+            "evidence_locator": "Official tech blog L16 and L78–80 interactive-code and editable-poster demos",
+            "support_url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Ant Group press page returned empty; used same-event Ant Ling official technical blog and changelog instead. Reopened dated blog and demo sections. Distinguish code-driven demos from real campaign results; omit throughput and unsupported MIT claim until license reviewed."
+          }
+        ],
+        "material_claims": [
+          {
+            "claim_zh": "Ant Ling於12月26日發布Ling-3.3-flash，提供原生1M-token上下文及可下載權重。",
+            "evidence_locator": "Official tech blog L4,13 and L95–97 date, context and weight downloads",
+            "support_url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Ant Group press page returned empty; used same-event Ant Ling official technical blog and changelog instead. Reopened dated blog and demo sections. Distinguish code-driven demos from real campaign results; omit throughput and unsupported MIT claim until license reviewed."
+          },
+          {
+            "claim_zh": "官方指約560B總參數，每token啟用25B。",
+            "evidence_locator": "Official tech blog L14 model parameter scale and active parameters",
+            "support_url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Ant Group press page returned empty; used same-event Ant Ling official technical blog and changelog instead. Reopened dated blog and demo sections. Distinguish code-driven demos from real campaign results; omit throughput and unsupported MIT claim until license reviewed."
+          },
+          {
+            "claim_zh": "展示包括互動3D、動畫及可編輯海報；示範機制不代表客戶成效。",
+            "evidence_locator": "Official tech blog L16 and L78–80 interactive-code and editable-poster demos",
+            "support_url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Ant Group press page returned empty; used same-event Ant Ling official technical blog and changelog instead. Reopened dated blog and demo sections. Distinguish code-driven demos from real campaign results; omit throughput and unsupported MIT claim until license reviewed."
+          }
+        ],
+        "reviewed_by": "Codex same-assistant editorial desk",
+        "reviewed_at_hkt": "2026-12-28T07:11:02.000+08:00",
+        "independent_review": {
+          "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+          "source_reopen_reference": [
+            "turn364001398view2",
+            "turn645616790view0"
+          ],
+          "second_pass_accessed_at_hkt": "2026-12-28T07:10:23.000+08:00",
+          "finding": "Ant Group press page returned empty; used same-event Ant Ling official technical blog and changelog instead. Reopened dated blog and demo sections. Distinguish code-driven demos from real campaign results; omit throughput and unsupported MIT claim until license reviewed."
+        },
+        "review_notes": "Ant Group press page returned empty; used same-event Ant Ling official technical blog and changelog instead. Reopened dated blog and demo sections. Distinguish code-driven demos from real campaign results; omit throughput and unsupported MIT claim until license reviewed.",
+        "editorial_decision": "approved",
+        "needs_human_review": false,
+        "editorial_relevance_score": {
+          "direct_marketing_relevance": 26,
+          "business_impact": 21,
+          "actionability": 17,
+          "market_relevance": 12,
+          "novelty": 9,
+          "total": 85
+        },
+        "relevance_review": {
+          "decision": "PASS",
+          "ai_connection": "Ant Ling於12月26日發布Ling-3.3-flash，提供原生1M-token上下文及可下載權重。",
+          "source_locator": "Official tech blog L4,13 and L95–97 date, context and weight downloads; Official tech blog L14 model parameter scale and active parameters; Official tech blog L16 and L78–80 interactive-code and editable-poster demos",
+          "source_url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+          "event_change": "Ant Ling於12月26日發布Ling-3.3-flash，提供原生1M-token上下文及可下載權重。",
+          "affected_workflow": "編輯推論：模型可輸出互動場景程式，會改變活動原型交付；設計團隊應以可編輯性及品牌元素保留度驗收。",
+          "specific_decision": "用同一品牌版式製作互動原型，檢查文字、版面與後續修改。",
+          "substitution_test": "PASS",
+          "substitution_test_reason": "用同一品牌版式製作互動原型，檢查文字、版面與後續修改。",
+          "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+          "reviewed_at_hkt": "2026-12-28T07:10:23.000+08:00"
+        },
+        "impact": "High",
+        "recommended_response": "Test"
+      },
+      {
+        "story_id": "2026-12-28-glm54-weights",
+        "title_zh": "GLM-5.4權重可下載，自建部署須核對授權",
+        "source_story_url": "https://huggingface.co/zai-org/GLM-5.4",
+        "published_article_url": "https://huggingface.co/zai-org/GLM-5.4",
+        "source_date_display": "12月23日",
+        "event_date": "2026-12-23",
+        "first_published_date": "2026-12-23",
+        "source_documents": [
+          {
+            "url": "https://huggingface.co/zai-org/GLM-5.4",
+            "publisher": "Z.ai",
+            "evidence_locator": "Official repository commit history L198–216 December23 initial upload; Model card L214–221 local deployment framework links; LICENSE clauses1–2 L238–241 commercial use and model-as-service threshold",
+            "source_publication_date": "2026-12-23",
+            "source_class": "A",
+            "access_state": "accessible",
+            "accessed_at_hkt": "2026-12-28T07:10:23.000+08:00",
+            "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+            "limitations": "Reopened model card, exact license and dated history. Prior GLM5.4 API story already published; this is distinct new downloadable weights milestone. License has qualifying MaaS revenue/security-review conditions; avoid calling unrestricted MIT or universal stable-framework availability."
+          },
+          {
+            "url": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
+            "publisher": "Z.ai",
+            "source_class": "A",
+            "source_publication_date": "2026-12-23",
+            "evidence_locator": "LICENSE L238–241 copyright, MaaS definition and US$1b trailing12-month threshold",
+            "limitations": "Threshold applies to qualifying MaaS operators/affiliates; not all users.",
+            "accessed_at_hkt": "2026-12-28T07:10:23.000+08:00",
+            "access_state": "accessible"
+          },
+          {
+            "url": "https://huggingface.co/zai-org/GLM-5.4/commits/main",
+            "publisher": "Z.ai",
+            "source_class": "A",
+            "source_publication_date": "2026-12-23",
+            "evidence_locator": "Commit history L198–216 initial commit and later license update",
+            "limitations": "Weight release date, not original model launch date.",
+            "accessed_at_hkt": "2026-12-28T07:10:23.000+08:00",
+            "access_state": "accessible"
+          }
+        ],
+        "claims": [
+          {
+            "claim_zh": "Z.ai於12月23日上載GLM-5.4權重；這是部署方式的新進展，並非模型首次發布。",
+            "evidence_locator": "Official repository commit history L198–216 December23 initial upload",
+            "support_url": "https://huggingface.co/zai-org/GLM-5.4/commits/main",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened model card, exact license and dated history. Prior GLM5.4 API story already published; this is distinct new downloadable weights milestone. License has qualifying MaaS revenue/security-review conditions; avoid calling unrestricted MIT or universal stable-framework availability."
+          },
+          {
+            "claim_zh": "模型卡列出SGLang、vLLM、TokenSpeed及Transformers部署框架。",
+            "evidence_locator": "Model card L214–221 local deployment framework links",
+            "support_url": "https://huggingface.co/zai-org/GLM-5.4",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened model card, exact license and dated history. Prior GLM5.4 API story already published; this is distinct new downloadable weights milestone. License has qualifying MaaS revenue/security-review conditions; avoid calling unrestricted MIT or universal stable-framework availability."
+          },
+          {
+            "claim_zh": "授權對符合條件的大型模型即服務業務設Z.ai安全審查要求。",
+            "evidence_locator": "LICENSE clauses1–2 L238–241 commercial use and model-as-service threshold",
+            "support_url": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened model card, exact license and dated history. Prior GLM5.4 API story already published; this is distinct new downloadable weights milestone. License has qualifying MaaS revenue/security-review conditions; avoid calling unrestricted MIT or universal stable-framework availability."
+          }
+        ],
+        "material_claims": [
+          {
+            "claim_zh": "Z.ai於12月23日上載GLM-5.4權重；這是部署方式的新進展，並非模型首次發布。",
+            "evidence_locator": "Official repository commit history L198–216 December23 initial upload",
+            "support_url": "https://huggingface.co/zai-org/GLM-5.4/commits/main",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened model card, exact license and dated history. Prior GLM5.4 API story already published; this is distinct new downloadable weights milestone. License has qualifying MaaS revenue/security-review conditions; avoid calling unrestricted MIT or universal stable-framework availability."
+          },
+          {
+            "claim_zh": "模型卡列出SGLang、vLLM、TokenSpeed及Transformers部署框架。",
+            "evidence_locator": "Model card L214–221 local deployment framework links",
+            "support_url": "https://huggingface.co/zai-org/GLM-5.4",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened model card, exact license and dated history. Prior GLM5.4 API story already published; this is distinct new downloadable weights milestone. License has qualifying MaaS revenue/security-review conditions; avoid calling unrestricted MIT or universal stable-framework availability."
+          },
+          {
+            "claim_zh": "授權對符合條件的大型模型即服務業務設Z.ai安全審查要求。",
+            "evidence_locator": "LICENSE clauses1–2 L238–241 commercial use and model-as-service threshold",
+            "support_url": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened model card, exact license and dated history. Prior GLM5.4 API story already published; this is distinct new downloadable weights milestone. License has qualifying MaaS revenue/security-review conditions; avoid calling unrestricted MIT or universal stable-framework availability."
+          }
+        ],
+        "reviewed_by": "Codex same-assistant editorial desk",
+        "reviewed_at_hkt": "2026-12-28T07:11:06.000+08:00",
+        "independent_review": {
+          "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+          "source_reopen_reference": [
+            "turn830547415view1",
+            "turn830547415view2",
+            "turn629944517view2"
+          ],
+          "second_pass_accessed_at_hkt": "2026-12-28T07:10:23.000+08:00",
+          "finding": "Reopened model card, exact license and dated history. Prior GLM5.4 API story already published; this is distinct new downloadable weights milestone. License has qualifying MaaS revenue/security-review conditions; avoid calling unrestricted MIT or universal stable-framework availability."
+        },
+        "review_notes": "Reopened model card, exact license and dated history. Prior GLM5.4 API story already published; this is distinct new downloadable weights milestone. License has qualifying MaaS revenue/security-review conditions; avoid calling unrestricted MIT or universal stable-framework availability.",
+        "editorial_decision": "approved",
+        "needs_human_review": false,
+        "editorial_relevance_score": {
+          "direct_marketing_relevance": 23,
+          "business_impact": 24,
+          "actionability": 15,
+          "market_relevance": 13,
+          "novelty": 9,
+          "total": 84
+        },
+        "relevance_review": {
+          "decision": "PASS",
+          "ai_connection": "Z.ai於12月23日上載GLM-5.4權重；這是部署方式的新進展，並非模型首次發布。",
+          "source_locator": "Official repository commit history L198–216 December23 initial upload; Model card L214–221 local deployment framework links; LICENSE clauses1–2 L238–241 commercial use and model-as-service threshold",
+          "source_url": "https://huggingface.co/zai-org/GLM-5.4",
+          "event_change": "Z.ai於12月23日上載GLM-5.4權重；這是部署方式的新進展，並非模型首次發布。",
+          "affected_workflow": "編輯推論：權重開放增加自建行銷資料處理的選擇；採購須比較基建與授權條件，再決定沿用託管服務或自建。",
+          "specific_decision": "先由技術與採購團隊核對框架版本、硬件預算及實際業務授權分類。",
+          "substitution_test": "PASS",
+          "substitution_test_reason": "先由技術與採購團隊核對框架版本、硬件預算及實際業務授權分類。",
+          "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+          "reviewed_at_hkt": "2026-12-28T07:10:23.000+08:00"
+        },
+        "impact": "Medium",
+        "recommended_response": "Monitor"
+      },
+      {
+        "story_id": "2026-12-28-hy41",
+        "title_zh": "Hy4.1 flash開放權重，支援圖片與長上下文",
+        "source_story_url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "published_article_url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "source_date_display": "12月24日",
+        "event_date": "2026-12-24",
+        "first_published_date": "2026-12-24",
+        "source_documents": [
+          {
+            "url": "https://huggingface.co/tencent/Hy4.1-flash",
+            "publisher": "Tencent Hy",
+            "evidence_locator": "Official GitHub initial commit 8ab6f5e Dec24 04:03:17Z; README News/Model Links weights; Official model card L282–300 parameter scale, input/output and context; Official model card L284 input/output and L529–531 Tencent Hy License",
+            "source_publication_date": "2026-12-24",
+            "source_class": "A",
+            "access_state": "accessible",
+            "accessed_at_hkt": "2026-12-28T07:15:56.000+08:00",
+            "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+            "limitations": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed."
+          },
+          {
+            "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+            "publisher": "Tencent Hy",
+            "source_class": "A",
+            "source_publication_date": "2026-12-24",
+            "evidence_locator": "Initial commit 8ab6f5e62d8311290ccc467c8e1bdd13dc4a1ce3 Dec24 04:03:17Z; README News and Model Links",
+            "limitations": "GitHub history read and reopened via connector; model hub created earlier for preparation, so do not label its creation timestamp the public release.",
+            "accessed_at_hkt": "2026-12-28T07:15:56.000+08:00",
+            "access_state": "accessible"
+          }
+        ],
+        "claims": [
+          {
+            "claim_zh": "Tencent在12月24日公開的Hy4.1 flash程式碼庫提供原版及INT4權重連結。",
+            "evidence_locator": "Official GitHub initial commit 8ab6f5e Dec24 04:03:17Z; README News/Model Links weights",
+            "support_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed."
+          },
+          {
+            "claim_zh": "模型卡列約220B總參數、每token約12B活躍參數及1M上下文。",
+            "evidence_locator": "Official model card L282–300 parameter scale, input/output and context",
+            "support_url": "https://huggingface.co/tencent/Hy4.1-flash",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed."
+          },
+          {
+            "claim_zh": "支援文字與圖片輸入、文字輸出，採用Tencent Hy License。",
+            "evidence_locator": "Official model card L284 input/output and L529–531 Tencent Hy License",
+            "support_url": "https://huggingface.co/tencent/Hy4.1-flash",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed."
+          }
+        ],
+        "material_claims": [
+          {
+            "claim_zh": "Tencent在12月24日公開的Hy4.1 flash程式碼庫提供原版及INT4權重連結。",
+            "evidence_locator": "Official GitHub initial commit 8ab6f5e Dec24 04:03:17Z; README News/Model Links weights",
+            "support_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed."
+          },
+          {
+            "claim_zh": "模型卡列約220B總參數、每token約12B活躍參數及1M上下文。",
+            "evidence_locator": "Official model card L282–300 parameter scale, input/output and context",
+            "support_url": "https://huggingface.co/tencent/Hy4.1-flash",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed."
+          },
+          {
+            "claim_zh": "支援文字與圖片輸入、文字輸出，採用Tencent Hy License。",
+            "evidence_locator": "Official model card L284 input/output and L529–531 Tencent Hy License",
+            "support_url": "https://huggingface.co/tencent/Hy4.1-flash",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed."
+          }
+        ],
+        "reviewed_by": "Codex same-assistant editorial desk",
+        "reviewed_at_hkt": "2026-12-28T07:16:29.000+08:00",
+        "independent_review": {
+          "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+          "source_reopen_reference": [
+            "turn364001398view3",
+            "turn830547415view0",
+            "GitHub connector second read commits?per_page=5, initial 8ab6f5e62d8311290ccc467c8e1bdd13dc4a1ce3"
+          ],
+          "second_pass_accessed_at_hkt": "2026-12-28T07:15:56.000+08:00",
+          "finding": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed."
+        },
+        "review_notes": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed.",
+        "editorial_decision": "approved",
+        "needs_human_review": false,
+        "editorial_relevance_score": {
+          "direct_marketing_relevance": 24,
+          "business_impact": 22,
+          "actionability": 15,
+          "market_relevance": 13,
+          "novelty": 8,
+          "total": 82
+        },
+        "relevance_review": {
+          "decision": "PASS",
+          "ai_connection": "Tencent在12月24日公開的Hy4.1 flash程式庫提供原版及INT4權重連結。",
+          "source_locator": "Official GitHub initial commit 8ab6f5e Dec24 04:03:17Z; README News/Model Links weights; Official model card L282–300 parameter scale, input/output and context; Official model card L284 input/output and L529–531 Tencent Hy License",
+          "source_url": "https://huggingface.co/tencent/Hy4.1-flash",
+          "event_change": "Tencent在12月24日公開的Hy4.1 flash程式碼庫提供原版及INT4權重連結。",
+          "affected_workflow": "編輯推論：開放權重增加內部素材分類的自建選項；技術團隊須按圖片處理、部署容量及授權條件決定是否評估。",
+          "specific_decision": "先核對官方部署容器及授權，再用少量已授權圖片建立分類驗收集。",
+          "substitution_test": "PASS",
+          "substitution_test_reason": "先核對官方部署映像及授權，再用少量已授權圖片建立分類驗收集。",
+          "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+          "reviewed_at_hkt": "2026-12-28T07:15:56.000+08:00"
+        },
+        "impact": "Medium",
+        "recommended_response": "Monitor"
+      },
+      {
+        "story_id": "2026-12-28-hk-ai-governance",
+        "title_zh": "香港AI管治工作組納入未成年社交媒體風險審視",
+        "source_story_url": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539.html?type=ticker",
+        "published_article_url": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539.html?type=ticker",
+        "source_date_display": "12月23日",
+        "event_date": "2026-12-23",
+        "first_published_date": "2026-12-23",
+        "source_documents": [
+          {
+            "url": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539.html?type=ticker",
+            "publisher": "news.gov.hk",
+            "evidence_locator": "Government report L17–25 official December23 date and working-group renaming; Government report L29 first meeting of new minors/social-media task force; Government report L30–32 risk studies and possible legislative/administrative measures",
+            "source_publication_date": "2026-12-23",
+            "source_class": "A",
+            "access_state": "accessible",
+            "accessed_at_hkt": "2026-12-28T07:13:18.000+08:00",
+            "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+            "limitations": "Reopened government original. Official date December23 overrides December22 syndicated feeds. Task force studies AI/social-media risks and options; no enacted age ban, new legal duty or chosen enforcement model. Actual official nomenclature retained in evidence."
+          }
+        ],
+        "claims": [
+          {
+            "claim_zh": "香港政府12月23日公布，跨部門工作組改稱AI法律與管治工作組。",
+            "evidence_locator": "Government report L17–25 official December23 date and working-group renaming",
+            "support_url": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539.html?type=ticker",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened government original. Official date December23 overrides December22 syndicated feeds. Task force studies AI/social-media risks and options; no enacted age ban, new legal duty or chosen enforcement model. Actual official nomenclature retained in evidence."
+          },
+          {
+            "claim_zh": "新設未成年人士使用社交媒體專責小組舉行首次會議。",
+            "evidence_locator": "Government report L29 first meeting of new minors/social-media task force",
+            "support_url": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539.html?type=ticker",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened government original. Official date December23 overrides December22 syndicated feeds. Task force studies AI/social-media risks and options; no enacted age ban, new legal duty or chosen enforcement model. Actual official nomenclature retained in evidence."
+          },
+          {
+            "claim_zh": "將研究包括AI互動的風險及可能措施，並非已通過新的使用限制。",
+            "evidence_locator": "Government report L30–32 risk studies and possible legislative/administrative measures",
+            "support_url": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539.html?type=ticker",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened government original. Official date December23 overrides December22 syndicated feeds. Task force studies AI/social-media risks and options; no enacted age ban, new legal duty or chosen enforcement model. Actual official nomenclature retained in evidence."
+          }
+        ],
+        "material_claims": [
+          {
+            "claim_zh": "香港政府12月23日公布，跨部門工作組改稱AI法律與管治工作組。",
+            "evidence_locator": "Government report L17–25 official December23 date and working-group renaming",
+            "support_url": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539.html?type=ticker",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened government original. Official date December23 overrides December22 syndicated feeds. Task force studies AI/social-media risks and options; no enacted age ban, new legal duty or chosen enforcement model. Actual official nomenclature retained in evidence."
+          },
+          {
+            "claim_zh": "新設未成年人士使用社交媒體專責小組舉行首次會議。",
+            "evidence_locator": "Government report L29 first meeting of new minors/social-media task force",
+            "support_url": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539.html?type=ticker",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened government original. Official date December23 overrides December22 syndicated feeds. Task force studies AI/social-media risks and options; no enacted age ban, new legal duty or chosen enforcement model. Actual official nomenclature retained in evidence."
+          },
+          {
+            "claim_zh": "將研究包括AI互動的風險及可能措施，並非已通過新的使用限制。",
+            "evidence_locator": "Government report L30–32 risk studies and possible legislative/administrative measures",
+            "support_url": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539.html?type=ticker",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened government original. Official date December23 overrides December22 syndicated feeds. Task force studies AI/social-media risks and options; no enacted age ban, new legal duty or chosen enforcement model. Actual official nomenclature retained in evidence."
+          }
+        ],
+        "reviewed_by": "Codex same-assistant editorial desk",
+        "reviewed_at_hkt": "2026-12-28T07:20:01.000+08:00",
+        "independent_review": {
+          "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+          "source_reopen_reference": [
+            "turn830547415view4"
+          ],
+          "second_pass_accessed_at_hkt": "2026-12-28T07:13:18.000+08:00",
+          "finding": "Reopened government original. Official date December23 overrides December22 syndicated feeds. Task force studies AI/social-media risks and options; no enacted age ban, new legal duty or chosen enforcement model. Actual official nomenclature retained in evidence."
+        },
+        "review_notes": "Reopened government original. Official date December23 overrides December22 syndicated feeds. Task force studies AI/social-media risks and options; no enacted age ban, new legal duty or chosen enforcement model. Actual official nomenclature retained in evidence.",
+        "editorial_decision": "approved",
+        "needs_human_review": false,
+        "editorial_relevance_score": {
+          "direct_marketing_relevance": 24,
+          "business_impact": 23,
+          "actionability": 13,
+          "market_relevance": 14,
+          "novelty": 7,
+          "total": 81
+        },
+        "relevance_review": {
+          "decision": "PASS",
+          "ai_connection": "香港政府12月23日公布，跨部門工作組改稱AI法律與管治工作組。",
+          "source_locator": "Government report L17–25 official December23 date and working-group renaming; Government report L29 first meeting of new minors/social-media task force; Government report L30–32 risk studies and possible legislative/administrative measures",
+          "source_url": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539.html?type=ticker",
+          "event_change": "香港政府12月23日公布，跨部門工作組改稱AI法律與管治工作組。",
+          "affected_workflow": "編輯推論：社交媒體與AI互動一併進入政策研究，會影響面向青少年的活動設計；品牌須盤點聊天互動及年齡相關資料流程。",
+          "specific_decision": "整理青少年活動的AI互動、年齡設定及資料收集清單，留意正式措施。",
+          "substitution_test": "PASS",
+          "substitution_test_reason": "整理青少年活動的AI互動、年齡設定及資料收集清單，留意正式措施。",
+          "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+          "reviewed_at_hkt": "2026-12-28T07:13:18.000+08:00"
+        },
+        "impact": "Medium",
+        "recommended_response": "Monitor"
+      },
+      {
+        "story_id": "2026-12-28-oktopost",
+        "title_zh": "Oktopost把部落格轉成社交帖文，預設保留人手審批",
+        "source_story_url": "https://www.oktopost.com/press/oktopost-launches-ai-agents-for-b2b-marketing-teams/",
+        "published_article_url": "https://www.oktopost.com/press/oktopost-launches-ai-agents-for-b2b-marketing-teams/",
+        "source_date_display": "12月22日",
+        "event_date": "2026-12-22",
+        "first_published_date": "2026-12-22",
+        "source_documents": [
+          {
+            "url": "https://www.oktopost.com/press/oktopost-launches-ai-agents-for-b2b-marketing-teams/",
+            "publisher": "Oktopost",
+            "evidence_locator": "Press release L65 and L77 dated launch and all-customer availability; Press release L82–83 profile-specific posts and 1–5 advocacy messages; Press release L85–86 approval default, autopublishing and logs",
+            "source_publication_date": "2026-12-22",
+            "source_class": "A",
+            "access_state": "accessible",
+            "accessed_at_hkt": "2026-12-28T07:13:19.000+08:00",
+            "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+            "limitations": "Reopened availability and governance. Generally available to Oktopost customers, not free universal access. Approval is default; autopublishing optional. Two agents one launch story; customer quotation not independent uplift evidence."
+          }
+        ],
+        "claims": [
+          {
+            "claim_zh": "Oktopost於12月22日向全部客戶推出Blog to Post與Blog to Story兩款預先建好的AI代理。",
+            "evidence_locator": "Press release L65 and L77 dated launch and all-customer availability",
+            "support_url": "https://www.oktopost.com/press/oktopost-launches-ai-agents-for-b2b-marketing-teams/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened availability and governance. Generally available to Oktopost customers, not free universal access. Approval is default; autopublishing optional. Two agents one launch story; customer quotation not independent uplift evidence."
+          },
+          {
+            "claim_zh": "前者按社交帳戶產生帖文；後者為員工倡議產生每平台1至5段建議訊息。",
+            "evidence_locator": "Press release L82–83 profile-specific posts and 1–5 advocacy messages",
+            "support_url": "https://www.oktopost.com/press/oktopost-launches-ai-agents-for-b2b-marketing-teams/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened availability and governance. Generally available to Oktopost customers, not free universal access. Approval is default; autopublishing optional. Two agents one launch story; customer quotation not independent uplift evidence."
+          },
+          {
+            "claim_zh": "人手審批預設開啟，可為受信任來源另設自動發布，並保留活動紀錄。",
+            "evidence_locator": "Press release L85–86 approval default, autopublishing and logs",
+            "support_url": "https://www.oktopost.com/press/oktopost-launches-ai-agents-for-b2b-marketing-teams/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened availability and governance. Generally available to Oktopost customers, not free universal access. Approval is default; autopublishing optional. Two agents one launch story; customer quotation not independent uplift evidence."
+          }
+        ],
+        "material_claims": [
+          {
+            "claim_zh": "Oktopost於12月22日向全部客戶推出Blog to Post與Blog to Story兩款預先建好的AI代理。",
+            "evidence_locator": "Press release L65 and L77 dated launch and all-customer availability",
+            "support_url": "https://www.oktopost.com/press/oktopost-launches-ai-agents-for-b2b-marketing-teams/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened availability and governance. Generally available to Oktopost customers, not free universal access. Approval is default; autopublishing optional. Two agents one launch story; customer quotation not independent uplift evidence."
+          },
+          {
+            "claim_zh": "前者按社交帳戶產生帖文；後者為員工倡議產生每平台1至5段建議訊息。",
+            "evidence_locator": "Press release L82–83 profile-specific posts and 1–5 advocacy messages",
+            "support_url": "https://www.oktopost.com/press/oktopost-launches-ai-agents-for-b2b-marketing-teams/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened availability and governance. Generally available to Oktopost customers, not free universal access. Approval is default; autopublishing optional. Two agents one launch story; customer quotation not independent uplift evidence."
+          },
+          {
+            "claim_zh": "人手審批預設開啟，可為受信任來源另設自動發布，並保留活動紀錄。",
+            "evidence_locator": "Press release L85–86 approval default, autopublishing and logs",
+            "support_url": "https://www.oktopost.com/press/oktopost-launches-ai-agents-for-b2b-marketing-teams/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened availability and governance. Generally available to Oktopost customers, not free universal access. Approval is default; autopublishing optional. Two agents one launch story; customer quotation not independent uplift evidence."
+          }
+        ],
+        "reviewed_by": "Codex same-assistant editorial desk",
+        "reviewed_at_hkt": "2026-12-28T07:18:51.000+08:00",
+        "independent_review": {
+          "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+          "source_reopen_reference": [
+            "turn595273461view0",
+            "turn796719246view1"
+          ],
+          "second_pass_accessed_at_hkt": "2026-12-28T07:13:19.000+08:00",
+          "finding": "Reopened availability and governance. Generally available to Oktopost customers, not free universal access. Approval is default; autopublishing optional. Two agents one launch story; customer quotation not independent uplift evidence."
+        },
+        "review_notes": "Reopened availability and governance. Generally available to Oktopost customers, not free universal access. Approval is default; autopublishing optional. Two agents one launch story; customer quotation not independent uplift evidence.",
+        "editorial_decision": "approved",
+        "needs_human_review": false,
+        "editorial_relevance_score": {
+          "direct_marketing_relevance": 30,
+          "business_impact": 24,
+          "actionability": 20,
+          "market_relevance": 11,
+          "novelty": 9,
+          "total": 94
+        },
+        "relevance_review": {
+          "decision": "PASS",
+          "ai_connection": "Oktopost於12月22日向全部客戶推出Blog to Post與Blog to Story兩款預設AI代理。",
+          "source_locator": "Press release L65 and L77 dated launch and all-customer availability; Press release L82–83 profile-specific posts and 1–5 advocacy messages; Press release L85–86 approval default, autopublishing and logs",
+          "source_url": "https://www.oktopost.com/press/oktopost-launches-ai-agents-for-b2b-marketing-teams/",
+          "event_change": "Oktopost於12月22日向全部客戶推出Blog to Post與Blog to Story兩款預先建好的AI代理。",
+          "affected_workflow": "編輯推論：新文章可同時啟動品牌與員工內容流程，影響分發責任；社交團隊應先設定來源、活動歸屬及審批人。",
+          "specific_decision": "選一個已批准部落格來源，保留審批並核對帖文歸因與活動標籤。",
+          "substitution_test": "PASS",
+          "substitution_test_reason": "選一個已批准博客來源，保留審批並核對帖文歸因與活動標籤。",
+          "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+          "reviewed_at_hkt": "2026-12-28T07:13:19.000+08:00"
+        },
+        "impact": "High",
+        "recommended_response": "Test"
+      },
+      {
+        "story_id": "2026-12-28-image-artist",
+        "title_zh": "ContactPigeon把圖片生成與修改加入電郵製作流程",
+        "source_story_url": "https://blog.contactpigeon.com/menura-ai-image-artist/",
+        "published_article_url": "https://blog.contactpigeon.com/menura-ai-image-artist/",
+        "source_date_display": "12月24日",
+        "event_date": "2026-12-24",
+        "first_published_date": "2026-12-24",
+        "source_documents": [
+          {
+            "url": "https://blog.contactpigeon.com/menura-ai-image-artist/",
+            "publisher": "ContactPigeon",
+            "evidence_locator": "Company blog L7–11 December24 image creation/editing launch; Company blog L15,25,33 three image-production operations; Company blog L39,43–47 conversational refinement and three entry points",
+            "source_publication_date": "2026-12-24",
+            "source_class": "A",
+            "access_state": "accessible",
+            "accessed_at_hkt": "2026-12-28T07:13:19.000+08:00",
+            "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+            "limitations": "Reopened dated new Image Artist post, not older Campaign Composer launch. Three operations and editor/library/home access supported. No plan-wide universal pricing, conversion improvement or image-fidelity guarantee added."
+          }
+        ],
+        "claims": [
+          {
+            "claim_zh": "ContactPigeon於12月24日推出Menura AI Image Artist，在平台內加入對話式圖片生成與修改。",
+            "evidence_locator": "Company blog L7–11 December24 image creation/editing launch",
+            "support_url": "https://blog.contactpigeon.com/menura-ai-image-artist/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened dated new Image Artist post, not older Campaign Composer launch. Three operations and editor/library/home access supported. No plan-wide universal pricing, conversion improvement or image-fidelity guarantee added."
+          },
+          {
+            "claim_zh": "可從文字建立新圖、修改既有圖片或把兩張圖片合成。",
+            "evidence_locator": "Company blog L15,25,33 three image-production operations",
+            "support_url": "https://blog.contactpigeon.com/menura-ai-image-artist/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened dated new Image Artist post, not older Campaign Composer launch. Three operations and editor/library/home access supported. No plan-wide universal pricing, conversion improvement or image-fidelity guarantee added."
+          },
+          {
+            "claim_zh": "入口包括首頁、素材庫及電郵編輯器，可繼續用對話調整。",
+            "evidence_locator": "Company blog L39,43–47 conversational refinement and three entry points",
+            "support_url": "https://blog.contactpigeon.com/menura-ai-image-artist/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened dated new Image Artist post, not older Campaign Composer launch. Three operations and editor/library/home access supported. No plan-wide universal pricing, conversion improvement or image-fidelity guarantee added."
+          }
+        ],
+        "material_claims": [
+          {
+            "claim_zh": "ContactPigeon於12月24日推出Menura AI Image Artist，在平台內加入對話式圖片生成與修改。",
+            "evidence_locator": "Company blog L7–11 December24 image creation/editing launch",
+            "support_url": "https://blog.contactpigeon.com/menura-ai-image-artist/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened dated new Image Artist post, not older Campaign Composer launch. Three operations and editor/library/home access supported. No plan-wide universal pricing, conversion improvement or image-fidelity guarantee added."
+          },
+          {
+            "claim_zh": "可從文字建立新圖、修改既有圖片或把兩張圖片合成。",
+            "evidence_locator": "Company blog L15,25,33 three image-production operations",
+            "support_url": "https://blog.contactpigeon.com/menura-ai-image-artist/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened dated new Image Artist post, not older Campaign Composer launch. Three operations and editor/library/home access supported. No plan-wide universal pricing, conversion improvement or image-fidelity guarantee added."
+          },
+          {
+            "claim_zh": "入口包括首頁、素材庫及電郵編輯器，可繼續用對話調整。",
+            "evidence_locator": "Company blog L39,43–47 conversational refinement and three entry points",
+            "support_url": "https://blog.contactpigeon.com/menura-ai-image-artist/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened dated new Image Artist post, not older Campaign Composer launch. Three operations and editor/library/home access supported. No plan-wide universal pricing, conversion improvement or image-fidelity guarantee added."
+          }
+        ],
+        "reviewed_by": "Codex same-assistant editorial desk",
+        "reviewed_at_hkt": "2026-12-28T07:13:52.000+08:00",
+        "independent_review": {
+          "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+          "source_reopen_reference": [
+            "turn796719246view2",
+            "turn595273461view1"
+          ],
+          "second_pass_accessed_at_hkt": "2026-12-28T07:13:19.000+08:00",
+          "finding": "Reopened dated new Image Artist post, not older Campaign Composer launch. Three operations and editor/library/home access supported. No plan-wide universal pricing, conversion improvement or image-fidelity guarantee added."
+        },
+        "review_notes": "Reopened dated new Image Artist post, not older Campaign Composer launch. Three operations and editor/library/home access supported. No plan-wide universal pricing, conversion improvement or image-fidelity guarantee added.",
+        "editorial_decision": "approved",
+        "needs_human_review": false,
+        "editorial_relevance_score": {
+          "direct_marketing_relevance": 30,
+          "business_impact": 23,
+          "actionability": 19,
+          "market_relevance": 10,
+          "novelty": 8,
+          "total": 90
+        },
+        "relevance_review": {
+          "decision": "PASS",
+          "ai_connection": "ContactPigeon於12月24日推出Menura AI Image Artist，在平台內加入對話式圖片生成與修改。",
+          "source_locator": "Company blog L7–11 December24 image creation/editing launch; Company blog L15,25,33 three image-production operations; Company blog L39,43–47 conversational refinement and three entry points",
+          "source_url": "https://blog.contactpigeon.com/menura-ai-image-artist/",
+          "event_change": "ContactPigeon於12月24日推出Menura AI Image Artist，在平台內加入對話式圖片生成與修改。",
+          "affected_workflow": "編輯推論：修圖入口移到電郵編輯器，改變促銷素材交接；團隊可在同一草稿檢查商品細節與文字留位，才批准發送。",
+          "specific_decision": "用一張已授權商品照測試背景替換與雙圖合成，逐項核對包裝及標誌。",
+          "substitution_test": "PASS",
+          "substitution_test_reason": "用一張已授權商品照測試背景替換與雙圖合成，逐項核對包裝及標誌。",
+          "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+          "reviewed_at_hkt": "2026-12-28T07:13:19.000+08:00"
+        },
+        "impact": "High",
+        "recommended_response": "Test"
+      },
+      {
+        "story_id": "2026-12-28-dot-meetings",
+        "title_zh": "ChatGPT dot可整理會議，先取得所有人同意",
+        "source_story_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "published_article_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "source_date_display": "12月22日",
+        "event_date": "2026-12-22",
+        "first_published_date": "2026-12-22",
+        "source_documents": [
+          {
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "publisher": "OpenAI",
+            "evidence_locator": "ChatGPT release notes December22 L24–31 eligible plans, macOS and rollout; ChatGPT release notes L27 permission and computer-audio mechanism; ChatGPT release notes L30–31 Space storage and Enterprise admin enablement",
+            "source_publication_date": "2026-12-22",
+            "source_class": "A",
+            "access_state": "accessible",
+            "accessed_at_hkt": "2026-12-28T07:13:19.000+08:00",
+            "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+            "limitations": "Reopened December22 entry. Eligible Business/Enterprise macOS rollout, not all plans/Windows. All-participant permission required even without a visible meeting bot. Space storage is explicit; no privacy, accuracy or fully autonomous follow-up guarantee."
+          }
+        ],
+        "claims": [
+          {
+            "claim_zh": "OpenAI於12月22日把dot會議轉錄逐步提供予合資格Business及Enterprise的macOS用戶。",
+            "evidence_locator": "ChatGPT release notes December22 L24–31 eligible plans, macOS and rollout",
+            "support_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened December22 entry. Eligible Business/Enterprise macOS rollout, not all plans/Windows. All-participant permission required even without a visible meeting bot. Space storage is explicit; no privacy, accuracy or fully autonomous follow-up guarantee."
+          },
+          {
+            "claim_zh": "需所有人同意，透過電腦音訊工作，不以參加者身份加入會議。",
+            "evidence_locator": "ChatGPT release notes L27 permission and computer-audio mechanism",
+            "support_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened December22 entry. Eligible Business/Enterprise macOS rollout, not all plans/Windows. All-participant permission required even without a visible meeting bot. Space storage is explicit; no privacy, accuracy or fully autonomous follow-up guarantee."
+          },
+          {
+            "claim_zh": "停止錄音後，筆記及行動事項存於ChatGPT Space；Enterprise管理員須先啟用。",
+            "evidence_locator": "ChatGPT release notes L30–31 Space storage and Enterprise admin enablement",
+            "support_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened December22 entry. Eligible Business/Enterprise macOS rollout, not all plans/Windows. All-participant permission required even without a visible meeting bot. Space storage is explicit; no privacy, accuracy or fully autonomous follow-up guarantee."
+          }
+        ],
+        "material_claims": [
+          {
+            "claim_zh": "OpenAI於12月22日把dot會議轉錄逐步提供予合資格Business及Enterprise的macOS用戶。",
+            "evidence_locator": "ChatGPT release notes December22 L24–31 eligible plans, macOS and rollout",
+            "support_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened December22 entry. Eligible Business/Enterprise macOS rollout, not all plans/Windows. All-participant permission required even without a visible meeting bot. Space storage is explicit; no privacy, accuracy or fully autonomous follow-up guarantee."
+          },
+          {
+            "claim_zh": "需所有人同意，透過電腦音訊工作，不以參加者身份加入會議。",
+            "evidence_locator": "ChatGPT release notes L27 permission and computer-audio mechanism",
+            "support_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened December22 entry. Eligible Business/Enterprise macOS rollout, not all plans/Windows. All-participant permission required even without a visible meeting bot. Space storage is explicit; no privacy, accuracy or fully autonomous follow-up guarantee."
+          },
+          {
+            "claim_zh": "停止錄音後，筆記及行動事項存於ChatGPT Space；Enterprise管理員須先啟用。",
+            "evidence_locator": "ChatGPT release notes L30–31 Space storage and Enterprise admin enablement",
+            "support_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened December22 entry. Eligible Business/Enterprise macOS rollout, not all plans/Windows. All-participant permission required even without a visible meeting bot. Space storage is explicit; no privacy, accuracy or fully autonomous follow-up guarantee."
+          }
+        ],
+        "reviewed_by": "Codex same-assistant editorial desk",
+        "reviewed_at_hkt": "2026-12-28T07:17:14.000+08:00",
+        "independent_review": {
+          "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+          "source_reopen_reference": [
+            "turn195260946view1",
+            "turn400702566view0"
+          ],
+          "second_pass_accessed_at_hkt": "2026-12-28T07:13:19.000+08:00",
+          "finding": "Reopened December22 entry. Eligible Business/Enterprise macOS rollout, not all plans/Windows. All-participant permission required even without a visible meeting bot. Space storage is explicit; no privacy, accuracy or fully autonomous follow-up guarantee."
+        },
+        "review_notes": "Reopened December22 entry. Eligible Business/Enterprise macOS rollout, not all plans/Windows. All-participant permission required even without a visible meeting bot. Space storage is explicit; no privacy, accuracy or fully autonomous follow-up guarantee.",
+        "editorial_decision": "approved",
+        "needs_human_review": false,
+        "editorial_relevance_score": {
+          "direct_marketing_relevance": 26,
+          "business_impact": 22,
+          "actionability": 18,
+          "market_relevance": 11,
+          "novelty": 8,
+          "total": 85
+        },
+        "relevance_review": {
+          "decision": "PASS",
+          "ai_connection": "OpenAI於12月22日把dot會議轉錄逐步提供予合資格Business及Enterprise的macOS用戶。",
+          "source_locator": "ChatGPT release notes December22 L24–31 eligible plans, macOS and rollout; ChatGPT release notes L27 permission and computer-audio mechanism; ChatGPT release notes L30–31 Space storage and Enterprise admin enablement",
+          "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "event_change": "OpenAI於12月22日把dot會議轉錄逐步提供予合資格Business及Enterprise的macOS用戶。",
+          "affected_workflow": "編輯推論：客戶會議可接到後續交付草稿，改變簡報跟進流程；客戶團隊須先核對錄音同意、筆記權限與待辦負責人。",
+          "specific_decision": "在全體同意的內部演練核對決定、日期及待辦，再評估客戶會議用途。",
+          "substitution_test": "PASS",
+          "substitution_test_reason": "在全體同意的內部演練核對決定、日期及待辦，再評估客戶會議用途。",
+          "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+          "reviewed_at_hkt": "2026-12-28T07:13:19.000+08:00"
+        },
+        "impact": "High",
+        "recommended_response": "Test"
+      },
+      {
+        "story_id": "2026-12-28-resumable",
+        "title_zh": "Claude API可續接長回應，每次請求仍獨立計費",
+        "source_story_url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+        "published_article_url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+        "source_date_display": "12月22日",
+        "event_date": "2026-12-22",
+        "first_published_date": "2026-12-22",
+        "source_documents": [
+          {
+            "url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+            "publisher": "Anthropic",
+            "evidence_locator": "Official API release notes L93–97 dated beta launch; feature docs L179–182; Feature docs L192–195 supported stop reasons and resumption token; Feature docs L196–198 SDK cap and billing; L988–990 earlier output input cost",
+            "source_publication_date": "2026-12-22",
+            "source_class": "A",
+            "access_state": "accessible",
+            "accessed_at_hkt": "2026-12-28T07:13:19.000+08:00",
+            "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+            "limitations": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim."
+          },
+          {
+            "url": "https://platform.claude.com/docs/en/release-notes/overview",
+            "publisher": "Anthropic",
+            "source_class": "A",
+            "source_publication_date": "2026-12-22",
+            "evidence_locator": "Official release notes December22 L93–97 Resumable Messages beta",
+            "limitations": "Beta-header date is not launch date.",
+            "accessed_at_hkt": "2026-12-28T07:13:19.000+08:00",
+            "access_state": "accessible"
+          }
+        ],
+        "claims": [
+          {
+            "claim_zh": "Anthropic於12月22日推出Resumable Messages beta，讓同一回應跨多次API請求完成。",
+            "evidence_locator": "Official API release notes L93–97 dated beta launch; feature docs L179–182",
+            "support_url": "https://platform.claude.com/docs/en/release-notes/overview",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim."
+          },
+          {
+            "claim_zh": "達輸出上限、伺服器超時或pause_turn時，可回傳續接token。",
+            "evidence_locator": "Feature docs L192–195 supported stop reasons and resumption token",
+            "support_url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim."
+          },
+          {
+            "claim_zh": "SDK可限制續接次數；每次請求計費，先前輸出再計作輸入。",
+            "evidence_locator": "Feature docs L196–198 SDK cap and billing; L988–990 earlier output input cost",
+            "support_url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim."
+          }
+        ],
+        "material_claims": [
+          {
+            "claim_zh": "Anthropic於12月22日推出Resumable Messages beta，讓同一回應跨多次API請求完成。",
+            "evidence_locator": "Official API release notes L93–97 dated beta launch; feature docs L179–182",
+            "support_url": "https://platform.claude.com/docs/en/release-notes/overview",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim."
+          },
+          {
+            "claim_zh": "達輸出上限、伺服器超時或pause_turn時，可回傳續接token。",
+            "evidence_locator": "Feature docs L192–195 supported stop reasons and resumption token",
+            "support_url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim."
+          },
+          {
+            "claim_zh": "SDK可限制續接次數；每次請求計費，先前輸出再計作輸入。",
+            "evidence_locator": "Feature docs L196–198 SDK cap and billing; L988–990 earlier output input cost",
+            "support_url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim."
+          }
+        ],
+        "reviewed_by": "Codex same-assistant editorial desk",
+        "reviewed_at_hkt": "2026-12-28T07:14:00.000+08:00",
+        "independent_review": {
+          "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+          "source_reopen_reference": [
+            "turn195260946view0",
+            "turn595273461view2",
+            "turn595273461view3"
+          ],
+          "second_pass_accessed_at_hkt": "2026-12-28T07:13:19.000+08:00",
+          "finding": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim."
+        },
+        "review_notes": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim.",
+        "editorial_decision": "approved",
+        "needs_human_review": false,
+        "editorial_relevance_score": {
+          "direct_marketing_relevance": 25,
+          "business_impact": 22,
+          "actionability": 17,
+          "market_relevance": 12,
+          "novelty": 8,
+          "total": 84
+        },
+        "relevance_review": {
+          "decision": "PASS",
+          "ai_connection": "Anthropic於12月22日推出Resumable Messages beta，讓同一回應跨多次API請求完成。",
+          "source_locator": "Official API release notes L93–97 dated beta launch; feature docs L179–182; Feature docs L192–195 supported stop reasons and resumption token; Feature docs L196–198 SDK cap and billing; L988–990 earlier output input cost",
+          "source_url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+          "event_change": "Anthropic於12月22日推出Resumable Messages beta，讓同一回應跨多次API請求完成。",
+          "affected_workflow": "編輯推論：長篇市場研究可續接而不必另起回應，會改變報告生成的重試流程；工程團隊須同時限制次數及預算。",
+          "specific_decision": "用一份長報告草稿驗證續接、重複內容及總費用，設定最大續接次數。",
+          "substitution_test": "PASS",
+          "substitution_test_reason": "用一份長報告草稿驗證續接、重複內容及總費用，設定最大續接次數。",
+          "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+          "reviewed_at_hkt": "2026-12-28T07:13:19.000+08:00"
+        },
+        "impact": "Medium",
+        "recommended_response": "Test"
+      },
+      {
+        "story_id": "2026-12-28-project-messages",
+        "title_zh": "Claude項目可互傳訊息，首次連接須批准",
+        "source_story_url": "https://claude.com/changelog/projects-can-message-each-other",
+        "published_article_url": "https://claude.com/changelog/projects-can-message-each-other",
+        "source_date_display": "12月22日",
+        "event_date": "2026-12-22",
+        "first_published_date": "2026-12-22",
+        "source_documents": [
+          {
+            "url": "https://claude.com/changelog/projects-can-message-each-other",
+            "publisher": "Anthropic",
+            "evidence_locator": "Dated product changelog L14–17 beta launch and individual plans; Product changelog L36–37 cross-project messages; Product changelog L39–41 first-use permission, disable option and beta status",
+            "source_publication_date": "2026-12-22",
+            "source_class": "A",
+            "access_state": "accessible",
+            "accessed_at_hkt": "2026-12-28T07:13:19.000+08:00",
+            "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+            "limitations": "Reopened specific dated changelog. Report individual Pro/Max/Ultra beta scope; later docs mention organization controls, not retroactive all-enterprise launch. Messaging not equivalent to broad project read permissions; no autonomous sending tested."
+          }
+        ],
+        "claims": [
+          {
+            "claim_zh": "Anthropic於12月22日在Pro、Max及Ultra推出項目互傳訊息beta。",
+            "evidence_locator": "Dated product changelog L14–17 beta launch and individual plans",
+            "support_url": "https://claude.com/changelog/projects-can-message-each-other",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened specific dated changelog. Report individual Pro/Max/Ultra beta scope; later docs mention organization controls, not retroactive all-enterprise launch. Messaging not equivalent to broad project read permissions; no autonomous sending tested."
+          },
+          {
+            "claim_zh": "一個項目可向另一個用戶自有項目傳送問題或工作決定。",
+            "evidence_locator": "Product changelog L36–37 cross-project messages",
+            "support_url": "https://claude.com/changelog/projects-can-message-each-other",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened specific dated changelog. Report individual Pro/Max/Ultra beta scope; later docs mention organization controls, not retroactive all-enterprise launch. Messaging not equivalent to broad project read permissions; no autonomous sending tested."
+          },
+          {
+            "claim_zh": "首次傳送可選批准一次或持續批准，亦可在項目設定關閉。",
+            "evidence_locator": "Product changelog L39–41 first-use permission, disable option and beta status",
+            "support_url": "https://claude.com/changelog/projects-can-message-each-other",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened specific dated changelog. Report individual Pro/Max/Ultra beta scope; later docs mention organization controls, not retroactive all-enterprise launch. Messaging not equivalent to broad project read permissions; no autonomous sending tested."
+          }
+        ],
+        "material_claims": [
+          {
+            "claim_zh": "Anthropic於12月22日在Pro、Max及Ultra推出項目互傳訊息beta。",
+            "evidence_locator": "Dated product changelog L14–17 beta launch and individual plans",
+            "support_url": "https://claude.com/changelog/projects-can-message-each-other",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened specific dated changelog. Report individual Pro/Max/Ultra beta scope; later docs mention organization controls, not retroactive all-enterprise launch. Messaging not equivalent to broad project read permissions; no autonomous sending tested."
+          },
+          {
+            "claim_zh": "一個項目可向另一個用戶自有項目傳送問題或工作決定。",
+            "evidence_locator": "Product changelog L36–37 cross-project messages",
+            "support_url": "https://claude.com/changelog/projects-can-message-each-other",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened specific dated changelog. Report individual Pro/Max/Ultra beta scope; later docs mention organization controls, not retroactive all-enterprise launch. Messaging not equivalent to broad project read permissions; no autonomous sending tested."
+          },
+          {
+            "claim_zh": "首次傳送可選批准一次或持續批准，亦可在項目設定關閉。",
+            "evidence_locator": "Product changelog L39–41 first-use permission, disable option and beta status",
+            "support_url": "https://claude.com/changelog/projects-can-message-each-other",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened specific dated changelog. Report individual Pro/Max/Ultra beta scope; later docs mention organization controls, not retroactive all-enterprise launch. Messaging not equivalent to broad project read permissions; no autonomous sending tested."
+          }
+        ],
+        "reviewed_by": "Codex same-assistant editorial desk",
+        "reviewed_at_hkt": "2026-12-28T07:13:56.000+08:00",
+        "independent_review": {
+          "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+          "source_reopen_reference": [
+            "turn796719246view3",
+            "turn645616790view1"
+          ],
+          "second_pass_accessed_at_hkt": "2026-12-28T07:13:19.000+08:00",
+          "finding": "Reopened specific dated changelog. Report individual Pro/Max/Ultra beta scope; later docs mention organization controls, not retroactive all-enterprise launch. Messaging not equivalent to broad project read permissions; no autonomous sending tested."
+        },
+        "review_notes": "Reopened specific dated changelog. Report individual Pro/Max/Ultra beta scope; later docs mention organization controls, not retroactive all-enterprise launch. Messaging not equivalent to broad project read permissions; no autonomous sending tested.",
+        "editorial_decision": "approved",
+        "needs_human_review": false,
+        "editorial_relevance_score": {
+          "direct_marketing_relevance": 25,
+          "business_impact": 21,
+          "actionability": 17,
+          "market_relevance": 12,
+          "novelty": 8,
+          "total": 83
+        },
+        "relevance_review": {
+          "decision": "PASS",
+          "ai_connection": "Anthropic於12月22日在Pro、Max及Ultra推出項目互傳訊息beta。",
+          "source_locator": "Dated product changelog L14–17 beta launch and individual plans; Product changelog L36–37 cross-project messages; Product changelog L39–41 first-use permission, disable option and beta status",
+          "source_url": "https://claude.com/changelog/projects-can-message-each-other",
+          "event_change": "Anthropic於12月22日在Pro、Max及Ultra推出項目互傳訊息beta。",
+          "affected_workflow": "編輯推論：活動網站與Newsletter項目能直接交接決定，會改變跨製作流程的傳話方式；負責人應限定接收項目及持續授權。",
+          "specific_decision": "以測試項目傳一項已批准活動規格，先用單次批准檢查收件方與回覆。",
+          "substitution_test": "PASS",
+          "substitution_test_reason": "以測試項目傳一項已批准活動規格，先用單次批准檢查收件方與回覆。",
+          "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+          "reviewed_at_hkt": "2026-12-28T07:13:19.000+08:00"
+        },
+        "impact": "Medium",
+        "recommended_response": "Test"
+      },
+      {
+        "story_id": "2026-12-28-firegoat",
+        "title_zh": "Picsart Firegoat同步生成短片與聲音，提供Turbo版本",
+        "source_story_url": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
+        "published_article_url": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
+        "source_date_display": "12月23日",
+        "event_date": "2026-12-23",
+        "first_published_date": "2026-12-23",
+        "source_documents": [
+          {
+            "url": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
+            "publisher": "Picsart",
+            "evidence_locator": "Launch HTML article:published_time 2026-12-23T10:36:27Z; blog L45–60 versions and duration; Launch blog L64–65 accepted inputs; help L32–38 input types; Help article L14 cost display and L39–44 Turbo fewer credits",
+            "source_publication_date": "2026-12-23",
+            "source_class": "A",
+            "access_state": "accessible",
+            "accessed_at_hkt": "2026-12-28T07:15:57.000+08:00",
+            "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+            "limitations": "Reopened launch post and updated official help. Date checked in original HTML published_time. Blog max1080p/15 refs differs from help2K/12 refs; omit disputed maxima. Common5–15second/input/version facts retained. No unlimited-plan, quality or marketing-ROI guarantee."
+          },
+          {
+            "url": "https://support.picsart.com/hc/en-us/articles/41747782611997-How-to-make-AI-videos-with-Firegoat-in-Picsart",
+            "publisher": "Picsart",
+            "source_class": "A",
+            "source_publication_date": "2026-12-25",
+            "evidence_locator": "Updated help L5,14,32–44 input types, credit display and Turbo limits",
+            "limitations": "Updated Dec25; launch blog Dec23. Resolution/ref-count conflicts excluded.",
+            "accessed_at_hkt": "2026-12-28T07:15:57.000+08:00",
+            "access_state": "accessible"
+          }
+        ],
+        "claims": [
+          {
+            "claim_zh": "Picsart於12月23日推出Firegoat 1.0及Turbo，可生成5至15秒有聲短片。",
+            "evidence_locator": "Launch HTML article:published_time 2026-12-23T10:36:27Z; blog L45–60 versions and duration",
+            "support_url": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened launch post and updated official help. Date checked in original HTML published_time. Blog max1080p/15 refs differs from help2K/12 refs; omit disputed maxima. Common5–15second/input/version facts retained. No unlimited-plan, quality or marketing-ROI guarantee."
+          },
+          {
+            "claim_zh": "可使用文字、首尾畫面或圖片、影片及音訊參考。",
+            "evidence_locator": "Launch blog L64–65 accepted inputs; help L32–38 input types",
+            "support_url": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened launch post and updated official help. Date checked in original HTML published_time. Blog max1080p/15 refs differs from help2K/12 refs; omit disputed maxima. Common5–15second/input/version facts retained. No unlimited-plan, quality or marketing-ROI guarantee."
+          },
+          {
+            "claim_zh": "公司指Turbo耗用較少點數；生成前操作畫面顯示費用。",
+            "evidence_locator": "Help article L14 cost display and L39–44 Turbo fewer credits",
+            "support_url": "https://support.picsart.com/hc/en-us/articles/41747782611997-How-to-make-AI-videos-with-Firegoat-in-Picsart",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened launch post and updated official help. Date checked in original HTML published_time. Blog max1080p/15 refs differs from help2K/12 refs; omit disputed maxima. Common5–15second/input/version facts retained. No unlimited-plan, quality or marketing-ROI guarantee."
+          }
+        ],
+        "material_claims": [
+          {
+            "claim_zh": "Picsart於12月23日推出Firegoat 1.0及Turbo，可生成5至15秒有聲短片。",
+            "evidence_locator": "Launch HTML article:published_time 2026-12-23T10:36:27Z; blog L45–60 versions and duration",
+            "support_url": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened launch post and updated official help. Date checked in original HTML published_time. Blog max1080p/15 refs differs from help2K/12 refs; omit disputed maxima. Common5–15second/input/version facts retained. No unlimited-plan, quality or marketing-ROI guarantee."
+          },
+          {
+            "claim_zh": "可使用文字、首尾畫面或圖片、影片及音訊參考。",
+            "evidence_locator": "Launch blog L64–65 accepted inputs; help L32–38 input types",
+            "support_url": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened launch post and updated official help. Date checked in original HTML published_time. Blog max1080p/15 refs differs from help2K/12 refs; omit disputed maxima. Common5–15second/input/version facts retained. No unlimited-plan, quality or marketing-ROI guarantee."
+          },
+          {
+            "claim_zh": "公司指Turbo耗用較少點數；生成前操作畫面顯示費用。",
+            "evidence_locator": "Help article L14 cost display and L39–44 Turbo fewer credits",
+            "support_url": "https://support.picsart.com/hc/en-us/articles/41747782611997-How-to-make-AI-videos-with-Firegoat-in-Picsart",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened launch post and updated official help. Date checked in original HTML published_time. Blog max1080p/15 refs differs from help2K/12 refs; omit disputed maxima. Common5–15second/input/version facts retained. No unlimited-plan, quality or marketing-ROI guarantee."
+          }
+        ],
+        "reviewed_by": "Codex same-assistant editorial desk",
+        "reviewed_at_hkt": "2026-12-28T07:18:55.000+08:00",
+        "independent_review": {
+          "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+          "source_reopen_reference": [
+            "turn195260946view3",
+            "turn825037810view0",
+            "Python urllib HTML metadata read, published 2026-12-23T10:36:27Z"
+          ],
+          "second_pass_accessed_at_hkt": "2026-12-28T07:15:57.000+08:00",
+          "finding": "Reopened launch post and updated official help. Date checked in original HTML published_time. Blog max1080p/15 refs differs from help2K/12 refs; omit disputed maxima. Common5–15second/input/version facts retained. No unlimited-plan, quality or marketing-ROI guarantee."
+        },
+        "review_notes": "Reopened launch post and updated official help. Date checked in original HTML published_time. Blog max1080p/15 refs differs from help2K/12 refs; omit disputed maxima. Common5–15second/input/version facts retained. No unlimited-plan, quality or marketing-ROI guarantee.",
+        "editorial_decision": "approved",
+        "needs_human_review": false,
+        "editorial_relevance_score": {
+          "direct_marketing_relevance": 29,
+          "business_impact": 22,
+          "actionability": 19,
+          "market_relevance": 10,
+          "novelty": 9,
+          "total": 89
+        },
+        "relevance_review": {
+          "decision": "PASS",
+          "ai_connection": "Picsart於12月23日推出Firegoat 1.0及Turbo，可生成5至15秒有聲短片。",
+          "source_locator": "Launch HTML article:published_time 2026-12-23T10:36:27Z; blog L45–60 versions and duration; Launch blog L64–65 accepted inputs; help L32–38 input types; Help article L14 cost display and L39–44 Turbo fewer credits",
+          "source_url": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
+          "event_change": "Picsart於12月23日推出Firegoat 1.0及Turbo，可生成5至15秒有聲短片。",
+          "affected_workflow": "編輯推論：聲畫一併生成，影響產品揭示短片的試稿方式；製作團隊應比較首尾畫面保留度、聲畫對齊與修改成本。",
+          "specific_decision": "以已授權產品首尾畫面比對兩版本，保存生成點數與重做次數。",
+          "substitution_test": "PASS",
+          "substitution_test_reason": "以已授權產品首尾影格比對兩版本，保存生成點數與重做次數。",
+          "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+          "reviewed_at_hkt": "2026-12-28T07:15:57.000+08:00"
+        },
+        "impact": "High",
+        "recommended_response": "Test"
+      },
+      {
+        "story_id": "2026-12-28-claude3d",
+        "title_zh": "Claude 3D Builds把描述變成立體設計，仍屬beta",
+        "source_story_url": "https://claude.com/resources/articles/claude-3d-builds",
+        "published_article_url": "https://claude.com/resources/articles/claude-3d-builds",
+        "source_date_display": "12月21日",
+        "event_date": "2026-12-21",
+        "first_published_date": "2026-12-21",
+        "source_documents": [
+          {
+            "url": "https://claude.com/resources/articles/claude-3d-builds",
+            "publisher": "Anthropic",
+            "evidence_locator": "Product article L29–42 dated beta launch and eligible individual plans; Product article L46–47 supported starting inputs and revisions; Product article L48–49 simulation, physical testing and file exports",
+            "source_publication_date": "2026-12-21",
+            "source_class": "A",
+            "access_state": "accessible",
+            "accessed_at_hkt": "2026-12-28T07:15:56.000+08:00",
+            "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+            "limitations": "Reopened launch article and help limits. Separate feature from paired Opus/Sonnet model event; report artifact workflow rather than duplicate model gains. Beta and Pro/Max/Ultra scope retained. Simulation not safety certification; no product trial or manufacturing readiness claimed."
+          },
+          {
+            "url": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+            "publisher": "Anthropic",
+            "source_class": "A",
+            "evidence_locator": "Help article L78–85 stress-test estimates and physical safety limitations",
+            "limitations": "No physical object tested in this editorial review.",
+            "accessed_at_hkt": "2026-12-28T07:15:56.000+08:00",
+            "access_state": "accessible"
+          }
+        ],
+        "claims": [
+          {
+            "claim_zh": "Anthropic於12月21日向Pro、Max及Ultra推出Claude 3D Builds beta。",
+            "evidence_locator": "Product article L29–42 dated beta launch and eligible individual plans",
+            "support_url": "https://claude.com/resources/articles/claude-3d-builds",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened launch article and help limits. Separate feature from paired Opus/Sonnet model event; report artifact workflow rather than duplicate model gains. Beta and Pro/Max/Ultra scope retained. Simulation not safety certification; no product trial or manufacturing readiness claimed."
+          },
+          {
+            "claim_zh": "可從描述、照片、草圖或CAD檔案建立及修改3D設計。",
+            "evidence_locator": "Product article L46–47 supported starting inputs and revisions",
+            "support_url": "https://claude.com/resources/articles/claude-3d-builds",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened launch article and help limits. Separate feature from paired Opus/Sonnet model event; report artifact workflow rather than duplicate model gains. Beta and Pro/Max/Ultra scope retained. Simulation not safety certification; no product trial or manufacturing readiness claimed."
+          },
+          {
+            "claim_zh": "可模擬並匯出製作檔案；承重或安全相關部件仍需實物測試。",
+            "evidence_locator": "Product article L48–49 simulation, physical testing and file exports",
+            "support_url": "https://claude.com/resources/articles/claude-3d-builds",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened launch article and help limits. Separate feature from paired Opus/Sonnet model event; report artifact workflow rather than duplicate model gains. Beta and Pro/Max/Ultra scope retained. Simulation not safety certification; no product trial or manufacturing readiness claimed."
+          }
+        ],
+        "material_claims": [
+          {
+            "claim_zh": "Anthropic於12月21日向Pro、Max及Ultra推出Claude 3D Builds beta。",
+            "evidence_locator": "Product article L29–42 dated beta launch and eligible individual plans",
+            "support_url": "https://claude.com/resources/articles/claude-3d-builds",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened launch article and help limits. Separate feature from paired Opus/Sonnet model event; report artifact workflow rather than duplicate model gains. Beta and Pro/Max/Ultra scope retained. Simulation not safety certification; no product trial or manufacturing readiness claimed."
+          },
+          {
+            "claim_zh": "可從描述、照片、草圖或CAD檔案建立及修改3D設計。",
+            "evidence_locator": "Product article L46–47 supported starting inputs and revisions",
+            "support_url": "https://claude.com/resources/articles/claude-3d-builds",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened launch article and help limits. Separate feature from paired Opus/Sonnet model event; report artifact workflow rather than duplicate model gains. Beta and Pro/Max/Ultra scope retained. Simulation not safety certification; no product trial or manufacturing readiness claimed."
+          },
+          {
+            "claim_zh": "可模擬並匯出製作檔案；承重或安全相關部件仍需實物測試。",
+            "evidence_locator": "Product article L48–49 simulation, physical testing and file exports",
+            "support_url": "https://claude.com/resources/articles/claude-3d-builds",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened launch article and help limits. Separate feature from paired Opus/Sonnet model event; report artifact workflow rather than duplicate model gains. Beta and Pro/Max/Ultra scope retained. Simulation not safety certification; no product trial or manufacturing readiness claimed."
+          }
+        ],
+        "reviewed_by": "Codex same-assistant editorial desk",
+        "reviewed_at_hkt": "2026-12-28T07:16:33.000+08:00",
+        "independent_review": {
+          "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+          "source_reopen_reference": [
+            "turn195260946view2",
+            "turn825037810view2"
+          ],
+          "second_pass_accessed_at_hkt": "2026-12-28T07:15:56.000+08:00",
+          "finding": "Reopened launch article and help limits. Separate feature from paired Opus/Sonnet model event; report artifact workflow rather than duplicate model gains. Beta and Pro/Max/Ultra scope retained. Simulation not safety certification; no product trial or manufacturing readiness claimed."
+        },
+        "review_notes": "Reopened launch article and help limits. Separate feature from paired Opus/Sonnet model event; report artifact workflow rather than duplicate model gains. Beta and Pro/Max/Ultra scope retained. Simulation not safety certification; no product trial or manufacturing readiness claimed.",
+        "editorial_decision": "approved",
+        "needs_human_review": false,
+        "editorial_relevance_score": {
+          "direct_marketing_relevance": 29,
+          "business_impact": 22,
+          "actionability": 18,
+          "market_relevance": 10,
+          "novelty": 9,
+          "total": 88
+        },
+        "relevance_review": {
+          "decision": "PASS",
+          "ai_connection": "Anthropic於12月21日向Pro、Max及Ultra推出Claude 3D Builds beta。",
+          "source_locator": "Product article L29–42 dated beta launch and eligible individual plans; Product article L46–47 supported starting inputs and revisions; Product article L48–49 simulation, physical testing and file exports",
+          "source_url": "https://claude.com/resources/articles/claude-3d-builds",
+          "event_change": "Anthropic於12月21日向Pro、Max及Ultra推出Claude 3D Builds beta。",
+          "affected_workflow": "編輯推論：活動道具可先做可修改原型，改變設計與製作商的交接；團隊應核對尺寸、組裝與修改後檔案，再安排製作。",
+          "specific_decision": "以非承重展示道具試作，請製作商核對尺寸及組裝文件。",
+          "substitution_test": "PASS",
+          "substitution_test_reason": "以非承重展示道具試作，請製作商核對尺寸及組裝文件。",
+          "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+          "reviewed_at_hkt": "2026-12-28T07:15:56.000+08:00"
+        },
+        "impact": "High",
+        "recommended_response": "Test"
+      },
+      {
+        "story_id": "2026-12-28-chatgpt-sound",
+        "title_zh": "ChatGPT與Codex加入聲音生成，尚未提供API",
+        "source_story_url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+        "published_article_url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+        "source_date_display": "12月23日",
+        "event_date": "2026-12-23",
+        "first_published_date": "2026-12-23",
+        "source_documents": [
+          {
+            "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+            "publisher": "OpenAI",
+            "evidence_locator": "Official ChatGPT release notes December23 L18–22 dated sound-generation launch; Sound help L20–23 paid-plan global availability, higher reasoning and usage limits; Sound help L26–27 cue edits; L23,37–43 API, cloning and audio input exclusions",
+            "source_publication_date": "2026-12-23",
+            "source_class": "A",
+            "access_state": "accessible",
+            "accessed_at_hkt": "2026-12-28T07:15:57.000+08:00",
+            "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+            "limitations": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report."
+          },
+          {
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "publisher": "OpenAI",
+            "source_class": "A",
+            "source_publication_date": "2026-12-23",
+            "evidence_locator": "December23 L18–22 sound generation in Codex and Work",
+            "limitations": "Different event from December22 dot meeting notes.",
+            "accessed_at_hkt": "2026-12-28T07:15:57.000+08:00",
+            "access_state": "accessible"
+          }
+        ],
+        "claims": [
+          {
+            "claim_zh": "OpenAI於12月23日宣布，Codex及ChatGPT Work加入文字指示的聲音生成。",
+            "evidence_locator": "Official ChatGPT release notes December23 L18–22 dated sound-generation launch",
+            "support_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report."
+          },
+          {
+            "claim_zh": "全球付費方案網頁及桌面提供；ChatGPT須啟用較高推理，並受額度限制。",
+            "evidence_locator": "Sound help L20–23 paid-plan global availability, higher reasoning and usage limits",
+            "support_url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report."
+          },
+          {
+            "claim_zh": "可調整聲音時間及音量；不支援API、聲音克隆或音訊檔案輸入。",
+            "evidence_locator": "Sound help L26–27 cue edits; L23,37–43 API, cloning and audio input exclusions",
+            "support_url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report."
+          }
+        ],
+        "material_claims": [
+          {
+            "claim_zh": "OpenAI於12月23日宣布，Codex及ChatGPT Work加入文字指示的聲音生成。",
+            "evidence_locator": "Official ChatGPT release notes December23 L18–22 dated sound-generation launch",
+            "support_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report."
+          },
+          {
+            "claim_zh": "全球付費方案網頁及桌面提供；ChatGPT須啟用較高推理，並受額度限制。",
+            "evidence_locator": "Sound help L20–23 paid-plan global availability, higher reasoning and usage limits",
+            "support_url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report."
+          },
+          {
+            "claim_zh": "可調整聲音時間及音量；不支援API、聲音克隆或音訊檔案輸入。",
+            "evidence_locator": "Sound help L26–27 cue edits; L23,37–43 API, cloning and audio input exclusions",
+            "support_url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+            "status": "attributed",
+            "second_pass_checked": true,
+            "caveat": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report."
+          }
+        ],
+        "reviewed_by": "Codex same-assistant editorial desk",
+        "reviewed_at_hkt": "2026-12-28T07:16:41.000+08:00",
+        "independent_review": {
+          "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+          "source_reopen_reference": [
+            "turn195260946view1",
+            "turn195260946view4"
+          ],
+          "second_pass_accessed_at_hkt": "2026-12-28T07:15:57.000+08:00",
+          "finding": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report."
+        },
+        "review_notes": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report.",
+        "editorial_decision": "approved",
+        "needs_human_review": false,
+        "editorial_relevance_score": {
+          "direct_marketing_relevance": 28,
+          "business_impact": 22,
+          "actionability": 18,
+          "market_relevance": 11,
+          "novelty": 8,
+          "total": 87
+        },
+        "relevance_review": {
+          "decision": "PASS",
+          "ai_connection": "OpenAI於12月23日宣布，Codex及ChatGPT Work加入文字指示的聲音生成。",
+          "source_locator": "Official ChatGPT release notes December23 L18–22 dated sound-generation launch; Sound help L20–23 paid-plan global availability, higher reasoning and usage limits; Sound help L26–27 cue edits; L23,37–43 API, cloning and audio input exclusions",
+          "source_url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+          "event_change": "OpenAI於12月23日宣布，Codex及ChatGPT Work加入文字指示的聲音生成。",
+          "affected_workflow": "編輯推論：原型可在製作環境內補環境聲，會改變動畫試片的聲音交接；團隊可先按時間點驗收，再決定正式後期需求。",
+          "specific_decision": "替自有動畫原型列出環境聲時間表，核對音量、提示時間及使用額度。",
+          "substitution_test": "PASS",
+          "substitution_test_reason": "替自有動畫原型列出環境聲時間表，核對音量、提示時間及使用額度。",
+          "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+          "reviewed_at_hkt": "2026-12-28T07:15:57.000+08:00"
+        },
+        "impact": "High",
+        "recommended_response": "Test"
+      }
+    ],
+    "edition_type": "weekly",
+    "coverage_start": "2026-12-21",
+    "coverage_end": "2026-12-27",
+    "coverage_audit_path": "editorial/audit/2026-12-28-coverage.json"
+  },
+  "localization_review": {
+    "edition_date": "2026-12-28",
+    "scope": "AI-assisted Simplified Chinese editorial localization review, not independent human proofreading or product testing",
+    "method": "Per-story Chinese/English fact and caveat parity reviewed; existing OpenCC and marketing glossary build produces Simplified Chinese, with per-story lexical and risk review notes. No independent human proofreader.",
+    "quality_policy": {
+      "mandatory_languages": [
+        "en",
+        "zh-Hant",
+        "zh-Hans"
+      ],
+      "no_added_factual_claims": true,
+      "keep_original_links_and_dates": true,
+      "do_not_erase_uncertainty": true,
+      "do_not_silently_translate_urls_or_identifiers": true,
+      "legacy_archives": "Original historic snapshots, not retrospectively re-factchecked",
+      "human_editorial_review": "No human approval claimed"
+    },
+    "items": [
+      {
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "title_zh_hant": "Claude兩款5.6模型沿用token價格，API推理改為常開",
+        "review_scope": [
+          "title",
+          "summary",
+          "highlights",
+          "why",
+          "next_step",
+          "detail",
+          "dates",
+          "qualifiers"
+        ],
+        "simplified_editorial_note": "简体用“推理常开、调用、批量文案”。保留美元与每百万输入/输出token的单位顺序；单价不变不能写成总任务成本不变，Free默认与付费方案区分。",
+        "simplified_copy": {
+          "title": "Claude两款5.6模型沿用token价格，API推理改为常开",
+          "summary": "Anthropic于12月21日推出Opus 5.6与Sonnet 5.6，Sonnet成为Free默认模型。",
+          "highlights": [
+            "API每百万输入／输出token，Opus为4／20美元，Sonnet为2／10美元。",
+            "两者推理常开，要求关闭推理的API请求会报错。"
+          ],
+          "why": "编辑推论：推理设置改变，会直接影响文案批次与报告整合；升级前须修改关闭推理的请求并重新衡量成本。",
+          "next_step": "重跑一组文案批次，检查effort、max_tokens、错误处理及实际账单。",
+          "detail": "模型单价沿用，不能推论每个营销任务的总成本不变。接入团队应保存旧版本输出，检查同一批文案的完成率、延迟及输出长度，再决定切换范围。先修正与推理常开不兼容的设置，亦要确认失败请求是否被妥善记录，避免自动化把空白结果送往下一个制作步骤。供应商展示不等于本地实测。"
+        },
+        "decision": "approved_for_ai_assisted_localization",
+        "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+        "reviewed_at_hkt": "2026-12-28T07:10:54.000+08:00"
+      },
+      {
+        "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+        "title_zh_hant": "Voxtral 3.1加入粵語轉錄，四款音訊模型仍為預覽",
+        "review_scope": [
+          "title",
+          "summary",
+          "highlights",
+          "why",
+          "next_step",
+          "detail",
+          "dates",
+          "qualifiers"
+        ],
+        "simplified_editorial_note": "简体保留“粤语、转录、公开预览”。54种属离线转录，不能扩大到实时46种或TTS39种；分钟与字符计费单位分开，不把语言支持写成实际识别准确率保证。",
+        "simplified_copy": {
+          "title": "Voxtral 3.1加入粤语转录，四款音频模型仍为预览",
+          "summary": "Mistral于12月21日推出Voxtral 3.1四款音频模型，在API及AI Studio公开预览。",
+          "highlights": [
+            "语音转文字加入粤语；离线Mini与Small转录涵盖54种语言。",
+            "Mini TTS涵盖39种语言；语音合成与转录的计费单位不同。"
+          ],
+          "why": "编辑推论：粤语转录增加香港访谈整理选项；研究团队应以夹杂英语、专名及说话者分段的准确度作采用决定。",
+          "next_step": "以已取得同意的粤语访谈测试专名、转录遗漏及说话者标记。",
+          "detail": "访谈记录的价值取决于意思与说话者是否保留，而非只看支持语言数。香港团队可先用有英文品牌名及多人轮流发言的片段，逐句核对原声与转录。语音合成和语音转文字属不同工作，不能把两者的语言覆盖、价格或延迟数字混用。公开预览亦应保留在采购与交付文件中，避免客户误会已达固定服务保证。"
+        },
+        "decision": "approved_for_ai_assisted_localization",
+        "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+        "reviewed_at_hkt": "2026-12-28T07:11:09.000+08:00"
+      },
+      {
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "title_zh_hant": "Kimi K3.2 Flash進入產品，API與權重仍待開放",
+        "review_scope": [
+          "title",
+          "summary",
+          "highlights",
+          "why",
+          "next_step",
+          "detail",
+          "dates",
+          "qualifiers"
+        ],
+        "simplified_editorial_note": "简体保留“上下文、图片、视频、权重”。产品端上线与API尚未开放必须同句区分；12小时为首次分批推出窗口，不是现时等待承诺，Pro更强的限定保留。",
+        "simplified_copy": {
+          "title": "Kimi K3.2 Flash进入产品，API与权重仍待开放",
+          "summary": "Moonshot于12月22日推出Kimi K3.2 Flash，支持1M上下文及原生图片、视频输入。",
+          "highlights": [
+            "Kimi网页、应用、Work及Code提供此模型，首次推出可需12小时。",
+            "公告指API及开放权重将稍后推出，K3.1 Pro仍较适合更高难度任务。"
+          ],
+          "why": "编辑推论：较小模型提供视频理解选项，影响教学片素材分析分工；制作团队可先在产品端评估，API自动化须等正式开放。",
+          "next_step": "抽取一段已授权教学片，比对镜头描述与遗漏，再决定Flash与Pro分工。",
+          "detail": "视频素材通常包含画面、字幕及操作次序，适合拆成可逐项验收的理解任务。评估时应用相同片段和问题比较结果，记录遗漏镜头及过度延伸的解释。不要把已公告的未来API价格当作已可购买的服务，亦不宜直接把产品中的使用体验换算成接入成本；权重及API仍须按实际开放状态另作采购决定。"
+        },
+        "decision": "approved_for_ai_assisted_localization",
+        "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+        "reviewed_at_hkt": "2026-12-28T07:10:57.000+08:00"
+      },
+      {
+        "url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+        "title_zh_hant": "Ling-3.3-flash開放權重，以程式碼處理互動設計",
+        "review_scope": [
+          "title",
+          "summary",
+          "highlights",
+          "why",
+          "next_step",
+          "detail",
+          "dates",
+          "qualifiers"
+        ],
+        "simplified_editorial_note": "简体用“代码、交互式原型、可编辑海报”。保留约数、每token激活参数和1M上下文；官方演示不写成客户实绩，吞吐提升不转换为营销效率或ROI。",
+        "simplified_copy": {
+          "title": "Ling-3.3-flash开放权重，以代码处理互动设计",
+          "summary": "Ant Ling于12月26日发布Ling-3.3-flash，提供原生1M-token上下文及可下载权重。",
+          "highlights": [
+            "官方指约560B总参数，每token启用25B。",
+            "展示包括互动3D、动画及可编辑海报；示范机制不代表客户成效。"
+          ],
+          "why": "编辑推论：模型可输出互动场景代码，会改变活动原型交付；设计团队应以可编辑性及品牌元素保留度验收。",
+          "next_step": "用同一品牌版式制作互动原型，检查文字、版面与后续修改。",
+          "detail": "互动原型需要连同代码与素材一起交付，不能只以示范视频判断是否可用。营销制作可先选择已批准的版式，要求保留字体层级、标志比例及互动状态，再让另一位制作同事尝试修改。这是建议验收方法，并非本刊已完成测试；官方的吞吐量评测亦不能直接推算活动上线速度或人力节省。"
+        },
+        "decision": "approved_for_ai_assisted_localization",
+        "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+        "reviewed_at_hkt": "2026-12-28T07:11:02.000+08:00"
+      },
+      {
+        "url": "https://huggingface.co/zai-org/GLM-5.4",
+        "title_zh_hant": "GLM-5.4權重可下載，自建部署須核對授權",
+        "review_scope": [
+          "title",
+          "summary",
+          "highlights",
+          "why",
+          "next_step",
+          "detail",
+          "dates",
+          "qualifiers"
+        ],
+        "simplified_editorial_note": "简体用“权重、部署、托管、模型即服务”。本期仅计可下载权重的新里程碑，原模型首次发布日期不改；授权条件不能简化成全部用户需审查或无限制商用。",
+        "simplified_copy": {
+          "title": "GLM-5.4权重可下载，自建部署须核对授权",
+          "summary": "Z.ai于12月23日上传GLM-5.4权重；这是部署方式的新进展，并非模型首次发布。",
+          "highlights": [
+            "模型卡列出SGLang、vLLM、TokenSpeed及Transformers部署框架。",
+            "授权对符合条件的大型模型即服务业务设Z.ai安全审查要求。"
+          ],
+          "why": "编辑推论：权重开放增加自建营销数据处理的选择；采购须比较基建与授权条件，再决定沿用托管服务或自建。",
+          "next_step": "先由技术与采购团队核对框架版本、硬件预算及实际业务授权分类。",
+          "detail": "权重可下载只是自建评估的起点，不能把模型卡列出的框架等同所有稳定版本即插即用。对处理品牌素材或客户数据的团队，应把运算容量、维护责任及数据访问控制放入同一预算。授权条款须按自身业务逐项阅读；一般内嵌功能与向第三方提供模型控制权的服务有区分，不宜用一句免费商用概括。"
+        },
+        "decision": "approved_for_ai_assisted_localization",
+        "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+        "reviewed_at_hkt": "2026-12-28T07:11:06.000+08:00"
+      },
+      {
+        "url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "title_zh_hant": "Hy4.1 flash開放權重，支援圖片與長上下文",
+        "review_scope": [
+          "title",
+          "summary",
+          "highlights",
+          "why",
+          "next_step",
+          "detail",
+          "dates",
+          "qualifiers"
+        ],
+        "simplified_editorial_note": "简体用“代码库、权重、上下文、活跃参数”。12月24日为官方公开代码库里程碑；权重下载不等于公共API上线，Tencent Hy License不改写为MIT或无限制商用。",
+        "simplified_copy": {
+          "title": "Hy4.1 flash开放权重，支持图片与长上下文",
+          "summary": "Tencent在12月24日公开的Hy4.1 flash代码库提供原版及INT4权重链接。",
+          "highlights": [
+            "模型卡列约220B总参数、每token约12B活跃参数及1M上下文。",
+            "支持文字与图片输入、文字输出，采用Tencent Hy License。"
+          ],
+          "why": "编辑推论：开放权重增加内部素材分类的自建选项；技术团队须按图片处理、部署容量及授权条件决定是否评估。",
+          "next_step": "先核对官方部署容器及授权，再用少量已授权图片建立分类验收集。",
+          "detail": "模型参数与上下文容量不能单独证明素材分类适用。对品牌素材库，评估集应包含相似包装、细小标志及多语文字，逐项记录错误。自建亦需要确认部署版本与维护责任，不能把权重下载等同所有托管API已经提供。这是采用评估方向，并非已完成的产品试用或对特定硬件成本的承诺。"
+        },
+        "decision": "approved_for_ai_assisted_localization",
+        "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+        "reviewed_at_hkt": "2026-12-28T07:16:29.000+08:00"
+      },
+      {
+        "url": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539.html?type=ticker",
+        "title_zh_hant": "香港AI管治工作組納入未成年社交媒體風險審視",
+        "review_scope": [
+          "title",
+          "summary",
+          "highlights",
+          "why",
+          "next_step",
+          "detail",
+          "dates",
+          "qualifiers"
+        ],
+        "simplified_editorial_note": "简体用“未成年人、社交媒体、AI治理”。正文“管治”保留香港政策语境，不把研究潜在立法措施翻译成已出台法规或年龄禁令；官方日期12月23日高于转载日期。",
+        "simplified_copy": {
+          "title": "香港AI管治工作组纳入未成年社交媒体风险审视",
+          "summary": "香港政府12月23日公布，跨部门工作组改称AI法律与管治工作组。",
+          "highlights": [
+            "新设未成年人士使用社交媒体专责小组举行首次会议。",
+            "将研究包括AI互动的风险及可能措施，并非已通过新的使用限制。"
+          ],
+          "why": "编辑推论：社交媒体与AI互动一并进入政策研究，会影响面向青少年的活动设计；品牌须盘点聊天互动及年龄相关数据流程。",
+          "next_step": "整理青少年活动的AI互动、年龄设置及数据收集清单，留意正式措施。",
+          "detail": "这是政策工作及风险研究的进展，不能写成香港已实施新的社交媒体年龄门槛。与未成年受众互动的品牌，可先盘点活动中的聊天入口、个人化内容及数据流向，确认哪些流程需要按日后正式方案调整。盘点是编辑建议，不代表政府已要求使用某种验证工具；实际合规决定仍须对照最终公布的规则。"
+        },
+        "decision": "approved_for_ai_assisted_localization",
+        "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+        "reviewed_at_hkt": "2026-12-28T07:20:01.000+08:00"
+      },
+      {
+        "url": "https://www.oktopost.com/press/oktopost-launches-ai-agents-for-b2b-marketing-teams/",
+        "title_zh_hant": "Oktopost把部落格轉成社交帖文，預設保留人手審批",
+        "review_scope": [
+          "title",
+          "summary",
+          "highlights",
+          "why",
+          "next_step",
+          "detail",
+          "dates",
+          "qualifiers"
+        ],
+        "simplified_editorial_note": "简体用“博客、社交帖子、员工倡导、活动日志”。“全部客户”不能译成所有公众免费使用；人手审批默认开启，自动发布为可配置选项，员工自主分享及未证实ROI的限制保留。",
+        "simplified_copy": {
+          "title": "Oktopost把博客转成社交帖文，默认保留人手审批",
+          "summary": "Oktopost于12月22日向全部客户推出Blog to Post与Blog to Story两款预先建好的AI代理。",
+          "highlights": [
+            "前者按社交账户产生帖文；后者为员工倡议产生每平台1至5段建议消息。",
+            "人手审批默认开启，可为受信任来源另设自动发布，并保留活动记录。"
+          ],
+          "why": "编辑推论：新文章可同时启动品牌与员工内容流程，影响分发责任；社交团队应先设置来源、活动归属及审批人。",
+          "next_step": "选一个已批准博客来源，保留审批并核对帖文归因与活动标签。",
+          "detail": "同一内容流进入品牌账户与员工倡议，容易产生重复消息或不一致的归因。导入时可先以一篇文章检查各账户版本，确认链接、活动标签及审批责任，才考虑可信来源的自动发布设置。员工是否分享仍由本人控制；功能可用及公司引述不能代替实际触及、商机或收入成效的验证。"
+        },
+        "decision": "approved_for_ai_assisted_localization",
+        "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+        "reviewed_at_hkt": "2026-12-28T07:18:51.000+08:00"
+      },
+      {
+        "url": "https://blog.contactpigeon.com/menura-ai-image-artist/",
+        "title_zh_hant": "ContactPigeon把圖片生成與修改加入電郵製作流程",
+        "review_scope": [
+          "title",
+          "summary",
+          "highlights",
+          "why",
+          "next_step",
+          "detail",
+          "dates",
+          "qualifiers"
+        ],
+        "simplified_editorial_note": "简体用“图片生成、素材库、电子邮件编辑器、合成”。本期为Image Artist的新更新，不把旧Campaign Composer再算一次；商品细节检查属建议，不声称已实测或提升转化率。",
+        "simplified_copy": {
+          "title": "ContactPigeon把图片生成与修改加入电子邮件制作流程",
+          "summary": "ContactPigeon于12月24日推出Menura AI Image Artist，在平台内加入对话式图片生成与修改。",
+          "highlights": [
+            "可从文字建立新图、修改既有图片或把两张图片合成。",
+            "入口包括首页、素材库及电子邮件编辑器，可继续用对话调整。"
+          ],
+          "why": "编辑推论：修图入口移到电子邮件编辑器，改变促销素材交接；团队可在同一草稿检查商品细节与文字留位，才批准发送。",
+          "next_step": "用一张已授权商品照测试背景替换与双图合成，逐项核对包装及标志。",
+          "detail": "在活动编辑器内修图，有助把版式与素材修改放在同一轮审阅。验收仍应聚焦商品本身，尤其包装文字、标志比例及合成后的光影是否一致。这些检查是采用建议，并非本刊已测试的结果。公告没有提供独立的电子邮件转化率证据，亦不应把较少工具切换直接写成已证实收入增长。"
+        },
+        "decision": "approved_for_ai_assisted_localization",
+        "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+        "reviewed_at_hkt": "2026-12-28T07:13:52.000+08:00"
+      },
+      {
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "title_zh_hant": "ChatGPT dot可整理會議，先取得所有人同意",
+        "review_scope": [
+          "title",
+          "summary",
+          "highlights",
+          "why",
+          "next_step",
+          "detail",
+          "dates",
+          "qualifiers"
+        ],
+        "simplified_editorial_note": "简体用“会议转录、电脑音频、行动事项、管理员”。保留macOS及合资格Business/Enterprise的分批开放范围；不出现参会者列表不等于免录音同意，笔记保存位置保留。",
+        "simplified_copy": {
+          "title": "ChatGPT dot可整理会议，先取得所有人同意",
+          "summary": "OpenAI于12月22日把dot会议转录逐步提供给合资格Business及Enterprise的macOS用户。",
+          "highlights": [
+            "需所有人同意，通过电脑音频工作，不以参加者身份加入会议。",
+            "停止录音后，笔记及行动事项存于ChatGPT Space；Enterprise管理员须先启用。"
+          ],
+          "why": "编辑推论：客户会议可接到后续交付草稿，改变简报跟进流程；客户团队须先核对录音同意、笔记权限与待办负责人。",
+          "next_step": "在全体同意的内部演练核对决定、日期及待办，再评估客户会议用途。",
+          "detail": "系统不以参加者出现，并不免除取得会议各方同意的需要。活动简报常包含未定案选项，应把笔记与原先议程及已批准简报核对，避免把讨论中的方向当成已批准工作。后续草稿亦应经客户负责人确认才交付；这是编辑建议的流程，并非本刊已用产品完成客户会议或验证转录准确度。"
+        },
+        "decision": "approved_for_ai_assisted_localization",
+        "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+        "reviewed_at_hkt": "2026-12-28T07:17:14.000+08:00"
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+        "title_zh_hant": "Claude API可續接長回應，每次請求仍獨立計費",
+        "review_scope": [
+          "title",
+          "summary",
+          "highlights",
+          "why",
+          "next_step",
+          "detail",
+          "dates",
+          "qualifiers"
+        ],
+        "simplified_editorial_note": "简体用“续接、服务器超时、请求、输入”。保留每次请求收费及旧输出重新计为输入的事实；beta头日期不是发布日期，不把续接改写为无限免费或所有停止均可恢复。",
+        "simplified_copy": {
+          "title": "Claude API可续接长回应，每次请求仍独立计费",
+          "summary": "Anthropic于12月22日推出Resumable Messages beta，让同一回应跨多次API请求完成。",
+          "highlights": [
+            "达输出上限、服务器超时或pause_turn时，可回传续接token。",
+            "SDK可限制续接次数；每次请求计费，先前输出再计作输入。"
+          ],
+          "why": "编辑推论：长篇市场研究可续接而不必另起回应，会改变报告生成的重试流程；工程团队须同时限制次数及预算。",
+          "next_step": "用一份长报告草稿验证续接、重复内容及总费用，设置最大续接次数。",
+          "detail": "长报告若在段落或工具调用中途停止，整合程序需要分辨真正完成与暂停。续接功能提供另一条处理路径，不能因此假设每种停止都会取得token。测试时应保存完整内容区块及请求记录，检查重新组合后有没有重复段落或缺失，再把每次续接的输入与输出费用合计，决定是否适合日常报告制作。"
+        },
+        "decision": "approved_for_ai_assisted_localization",
+        "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+        "reviewed_at_hkt": "2026-12-28T07:14:00.000+08:00"
+      },
+      {
+        "url": "https://claude.com/changelog/projects-can-message-each-other",
+        "title_zh_hant": "Claude項目可互傳訊息，首次連接須批准",
+        "review_scope": [
+          "title",
+          "summary",
+          "highlights",
+          "why",
+          "next_step",
+          "detail",
+          "dates",
+          "qualifiers"
+        ],
+        "simplified_editorial_note": "简体用“项目、消息、单次批准、持续授权”。保留个人Pro/Max/Ultra beta范围，不把最新文档中组织设置扩写为首发全部企业可用；消息与跨项目读取文件不是同一权限。",
+        "simplified_copy": {
+          "title": "Claude项目可互传消息，首次连接须批准",
+          "summary": "Anthropic于12月22日在Pro、Max及Ultra推出项目互传消息beta。",
+          "highlights": [
+            "一个项目可向另一个用户自有项目传送问题或工作决定。",
+            "首次传送可选批准一次或持续批准，亦可在项目设置关闭。"
+          ],
+          "why": "编辑推论：活动网站与Newsletter项目能直接交接决定，会改变跨制作流程的传话方式；负责人应限定接收项目及持续授权。",
+          "next_step": "以测试项目传一项已批准活动规格，先用单次批准检查收件方与回复。",
+          "detail": "跨项目传话可以减少重贴规格的步骤，亦可能把尚未批准的决定带到另一份交付物。可先选择明确的活动规格测试，要求消息包含版本及来源，再检查接收项目的理解。持续批准应按需要开启；消息功能不应与全面读取另一项目的文件、记忆或指示混为一谈，两者的数据范围须分开确认。"
+        },
+        "decision": "approved_for_ai_assisted_localization",
+        "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+        "reviewed_at_hkt": "2026-12-28T07:13:56.000+08:00"
+      },
+      {
+        "url": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
+        "title_zh_hant": "Picsart Firegoat同步生成短片與聲音，提供Turbo版本",
+        "review_scope": [
+          "title",
+          "summary",
+          "highlights",
+          "why",
+          "next_step",
+          "detail",
+          "dates",
+          "qualifiers"
+        ],
+        "simplified_editorial_note": "简体用“首尾帧、分辨率、音频参考、点数”。5至15秒在两份官方资料一致；有冲突的最高分辨率及参考数不写入事实，Turbo较少点数不等于广告ROI改善。",
+        "simplified_copy": {
+          "title": "Picsart Firegoat同步生成短片与声音，提供Turbo版本",
+          "summary": "Picsart于12月23日推出Firegoat 1.0及Turbo，可生成5至15秒有声短片。",
+          "highlights": [
+            "可使用文字、首尾画面或图片、视频及音频参考。",
+            "公司指Turbo耗用较少点数；生成前操作画面显示费用。"
+          ],
+          "why": "编辑推论：声画一并生成，影响产品揭示短片的试稿方式；制作团队应比较首尾画面保留度、声画对齐与修改成本。",
+          "next_step": "以已授权产品首尾画面比对两版本，保存生成点数与重做次数。",
+          "detail": "产品揭示短片需要准确呈现包装与最后定格，不能只看第一眼的动态效果。可以同一组首尾素材比较两版本，再核对品牌文字、对象形状及声画时间。官方不同页面的最高分辨率及参考文件数量有差异，本稿不采用这些上限；实际制作前应按操作画面选项与显示点数确认，亦不把较低生成点数等同已证实广告回报。"
+        },
+        "decision": "approved_for_ai_assisted_localization",
+        "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+        "reviewed_at_hkt": "2026-12-28T07:18:55.000+08:00"
+      },
+      {
+        "url": "https://claude.com/resources/articles/claude-3d-builds",
+        "title_zh_hant": "Claude 3D Builds把描述變成立體設計，仍屬beta",
+        "review_scope": [
+          "title",
+          "summary",
+          "highlights",
+          "why",
+          "next_step",
+          "detail",
+          "dates",
+          "qualifiers"
+        ],
+        "simplified_editorial_note": "简体用“三维设计、草图、CAD文件、导出”。beta及个人方案范围保留；压力模拟属估算，不写成实物安全认证，制作商复核为建议而非已完成测试。",
+        "simplified_copy": {
+          "title": "Claude 3D Builds把描述变成立体设计，仍属beta",
+          "summary": "Anthropic于12月21日向Pro、Max及Ultra推出Claude 3D Builds beta。",
+          "highlights": [
+            "可从描述、照片、草图或CAD文件建立及修改3D设计。",
+            "可模拟并导出制作文件；承重或安全相关部件仍需实物测试。"
+          ],
+          "why": "编辑推论：活动道具可先做可修改原型，改变设计与制作商的交接；团队应核对尺寸、组装与修改后文件，再安排制作。",
+          "next_step": "以非承重展示道具试作，请制作商核对尺寸及组装文件。",
+          "detail": "立体预览能协助沟通外观，不能取代实物与制作条件的核对。活动道具团队可先用明确尺寸的展示件，测试从草图、修订到导出文件的交接，再请制作商检查材料与组装方法。模拟及压力测试只属估算，不应把画面中的通过结果当成安全证明；使用额度及修订次数亦应纳入制作预算。"
+        },
+        "decision": "approved_for_ai_assisted_localization",
+        "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+        "reviewed_at_hkt": "2026-12-28T07:16:33.000+08:00"
+      },
+      {
+        "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+        "title_zh_hant": "ChatGPT與Codex加入聲音生成，尚未提供API",
+        "review_scope": [
+          "title",
+          "summary",
+          "highlights",
+          "why",
+          "next_step",
+          "detail",
+          "dates",
+          "qualifiers"
+        ],
+        "simplified_editorial_note": "简体用“环境声、声音生成、音频输入、后期制作”。日期来自12月23日正式更新；付费方案、较高推理及额度保留，不能写成API可用或可编辑上传音轨。",
+        "simplified_copy": {
+          "title": "ChatGPT与Codex加入声音生成，尚未提供API",
+          "summary": "OpenAI于12月23日宣布，Codex及ChatGPT Work加入文字指示的声音生成。",
+          "highlights": [
+            "全球付费方案网页及桌面提供；ChatGPT须启用较高推理，并受额度限制。",
+            "可调整声音时间及音量；不支持API、声音克隆或音频文件输入。"
+          ],
+          "why": "编辑推论：原型可在制作环境内补环境声，会改变动画试片的声音交接；团队可先按时间点验收，再决定正式后期需求。",
+          "next_step": "替自有动画原型列出环境声时间表，核对音量、提示时间及使用额度。",
+          "detail": "在原型内加入环境声，能让客户较早理解节奏，仍须把试片与正式交付规格分开。声音验收可按时间表检查每个提示是否出现在正确画面，并确认后续修改是否影响其他段落。此功能从文字建立新声音，并非上传录音的修复工具；需要API接入或既有声轨处理的团队，应保留原来的后期安排。"
+        },
+        "decision": "approved_for_ai_assisted_localization",
+        "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+        "reviewed_at_hkt": "2026-12-28T07:16:41.000+08:00"
+      }
+    ],
+    "reviewed_at_hkt": "2026-12-28T07:20:05+08:00"
+  }
+}

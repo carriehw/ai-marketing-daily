@@ -392,5 +392,47 @@
     "glm54": "過往已刊GLM5.4 API；本期只報12月23日可下載權重及授權，重大新部署里程碑。",
     "other_selected": "已對所選模型/功能版本及來源URL與main存檔搜尋；無原樣重寄。"
   },
-  "next_action": "依序完成15則高價值原始來源覆核及三語正式包；達15即組裝送CI。"
+  "next_action": "本機完整packet驗證及重建後，重讀main與daily SHA，expected-SHA原子提交整期；追蹤CI及真實live驗收。",
+  "selected_count": 15,
+  "approved_count": 15,
+  "held_count": 0,
+  "reserve_count": 25,
+  "rejected_count": 5,
+  "selected_original_read_and_reopen_completed": true,
+  "semantic_relevance_review": {
+    "decision": "PASS",
+    "scope": "15 individual article evidence.relevance_review checked before submission, not inferred from structural CI.",
+    "first_section_count": 7,
+    "industry_models": 6,
+    "hong_kong_policy": 1,
+    "martech": 5,
+    "creative": 3,
+    "brand_cases": 0,
+    "substitution_test": "Per article unique event → affected workflow → concrete decision; official demos not outcome evidence.",
+    "same_event_consolidation": [
+      "Opus5.6 and Sonnet5.6 one event",
+      "Firegoat standard and Turbo one event",
+      "Voxtral four models one event",
+      "Luma Timeline/Motion combined reserve, not two counted stories"
+    ],
+    "duplicate_changelog_handling": "Dot Dec22 and sound Dec23 are distinct features, use distinct primary article URLs and exact dated source-document entries.",
+    "first_publication_dates": "CanvaCora Dec8; BenchAura November; Cathay Dec18; transcosmos Japanese Nov30 excluded despite Dec21–22 trade/English recirculation.",
+    "newsletter_snapshot": "Will build canonical full15-story payload from exact approved data; no Outlook or social publishing."
+  },
+  "completed_at_hkt": "2026-12-28T07:20:36.000+08:00",
+  "local_validation": {
+    "stored_article_packets": 15,
+    "edition_packet_check": "PASS",
+    "weekly_dates": "47 pass / 0 fail",
+    "editorial": "PASS15",
+    "unit_tests": "69 PASS",
+    "renderer_mutation_check": "PASS approved data unchanged after rebuild",
+    "corrections": [
+      "Dot detailed text119 characters extended with meaningful agenda/approved-brief check and English parity",
+      "Build normalized blog title causing proof mismatch: canonical title changed to 部落格, Mainland glossary maps to 博客",
+      "Build conjunction heuristic rewrote 同次; canonical phrase changed to 聲畫一併生成",
+      "English Newsletter publisher displayed Chinese; corrected source display to official news.gov.hk"
+    ],
+    "browser_live_validation": "Pending GitHub Actions and live receipt"
+  }
 }
