@@ -392,7 +392,7 @@
     "glm54": "過往已刊GLM5.4 API；本期只報12月23日可下載權重及授權，重大新部署里程碑。",
     "other_selected": "已對所選模型/功能版本及來源URL與main存檔搜尋；無原樣重寄。"
   },
-  "next_action": "追蹤Build & Deploy run52187361190與Editorial gate52187361187；若失敗只修具體錯誤，成功後核對release receipt、資料/證據hash及公開頁逐byte/三語與Newsletter15則。",
+  "next_action": "本期已完成；下次先讀同日共享receipt核對hash與run。符合條件即ALREADY CURRENT，不重新研究或發布。下個星期一按新刊期開下一完整星期。",
   "selected_count": 15,
   "approved_count": 15,
   "held_count": 0,
@@ -419,7 +419,7 @@
     "first_publication_dates": "CanvaCora Dec8; BenchAura November; Cathay Dec18; transcosmos Japanese Nov30 excluded despite Dec21–22 trade/English recirculation.",
     "newsletter_snapshot": "Will build canonical full15-story payload from exact approved data; no Outlook or social publishing."
   },
-  "completed_at_hkt": "2026-12-28T07:20:36.000+08:00",
+  "completed_at_hkt": "2026-12-28T07:23:46.000+08:00",
   "local_validation": {
     "stored_article_packets": 15,
     "edition_packet_check": "PASS",
@@ -452,5 +452,37 @@
       "status": "in_progress",
       "conclusion": null
     }
-  ]
+  ],
+  "release": {
+    "status": "PUBLISHED & VERIFIED",
+    "receipt_path": "editorial/releases/2026-12-28.json",
+    "workflow_run": "https://github.com/carriehw/ai-marketing-daily/actions/runs/52187361190",
+    "workflow_conclusion": "success",
+    "source_commit": "f7c61f3a846b2e0633868715acc1ef932b00740a",
+    "deployed_artifact_commit": "8fadacd513f3158353cbd1a2b8d8c08a179d022d",
+    "verified_at_hkt": "2026-12-28T07:22:38+08:00",
+    "data_sha256": "f7c6cc5952ec9c83d6aec420e2ce261b2c1a77b27b4e30165b24c3b4532bcd41",
+    "evidence_sha256": "079584047e2de20faf3b7bd8a088bb446b9632a2e7ea8b4bcb326c642512e1ef"
+  },
+  "independent_live_recheck": {
+    "method": "Same-assistant direct public Pages fetch separate from CI, compare all25 asset bytes to receipt SHA256, parse actual article and unique newsletter markers; not human independent review.",
+    "checked_at_hkt": "2026-12-28T07:23:46.000+08:00",
+    "asset_count": 25,
+    "mismatches": 0,
+    "language_article_counts": {
+      "en": 15,
+      "zh-hant": 15,
+      "zh-hans": 15
+    },
+    "newsletter_full_story_count": 15,
+    "newsletter_unique_story_count": 15
+  },
+  "ci_validation": {
+    "editorial_gate": "success",
+    "build_deploy": "success",
+    "chromium_locale_viewport_cases": 12,
+    "share_image": "1200x630 JPEG 78303 bytes",
+    "weekly_full_newsletter_stories": 15,
+    "all_gates_preserved": true
+  }
 }
