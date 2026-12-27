@@ -1,0 +1,190 @@
+{
+  "edition_date_hkt": "2026-12-28",
+  "state": "APPROVED",
+  "article": {
+    "title": "Claude兩款5.6模型沿用token價格，API推理改為常開",
+    "title_en": "Claude 5.6 models retain token prices and require thinking",
+    "summary": "Anthropic於12月21日推出Opus 5.6與Sonnet 5.6，Sonnet成為Free預設模型。",
+    "summary_en": "Anthropic launched Opus 5.6 and Sonnet 5.6 on December 21; Sonnet becomes the Free default.",
+    "highlights": [
+      "API每百萬輸入／輸出token，Opus為4／20美元，Sonnet為2／10美元。",
+      "兩者推理常開，要求關閉推理的API請求會報錯。"
+    ],
+    "highlights_en": [
+      "Per million input/output tokens: Opus $4/$20; Sonnet $2/$10.",
+      "Thinking is always on; API requests disabling it fail."
+    ],
+    "why": "編輯推論：推理設定改變，會直接影響文案批次與報告整合；升級前須修改關閉推理的請求並重新量度成本。",
+    "why_en": "Editorial inference: changed thinking settings affect copy batches and reporting integrations. Update requests and remeasure costs.",
+    "next_step": "重跑一組文案批次，檢查effort、max_tokens、錯誤處理及實際帳單。",
+    "next_step_en": "Replay a copy batch, checking effort, max_tokens, errors and billing.",
+    "detail": "模型單價沿用，不能推論每個行銷任務的總成本不變。接入團隊應保存舊版本輸出，檢查同一批文案的完成率、延遲及輸出長度，再決定切換範圍。先修正與推理常開不相容的設定，亦要確認失敗請求是否被妥善記錄，避免自動化把空白結果送往下一個製作步驟。供應商展示不等於本地實測。",
+    "detail_en": "Stable token prices do not establish stable task costs. Compare saved copy outputs, latency and length before switching. Record failed requests so empty results cannot silently enter production. Supplier demonstrations do not substitute for your own acceptance checks.",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "time": "12月21日",
+    "section": "AI 大模型 & 市場動態",
+    "region": "國際",
+    "action": "可即用",
+    "action_en": "Ready to Use",
+    "source_kind": "official",
+    "editorial_slug": "opus-sonnet56"
+  },
+  "evidence": {
+    "story_id": "2026-12-28-opus-sonnet56",
+    "title_zh": "Claude兩款5.6模型沿用token價格，API推理改為常開",
+    "source_story_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "published_article_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "source_date_display": "12月21日",
+    "event_date": "2026-12-21",
+    "first_published_date": "2026-12-21",
+    "source_documents": [
+      {
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "publisher": "Anthropic",
+        "evidence_locator": "Announcement L21–32 launch date and Free default; Availability L523–524 API USD input/output token prices; Availability L524–525 always-on thinking and request errors",
+        "source_publication_date": "2026-12-21",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-28T07:10:23.000+08:00",
+        "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+        "limitations": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded."
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "Anthropic於12月21日推出Opus 5.6與Sonnet 5.6，Sonnet成為Free預設模型。",
+        "evidence_locator": "Announcement L21–32 launch date and Free default",
+        "support_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded."
+      },
+      {
+        "claim_zh": "API每百萬輸入／輸出token，Opus為4／20美元，Sonnet為2／10美元。",
+        "evidence_locator": "Availability L523–524 API USD input/output token prices",
+        "support_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded."
+      },
+      {
+        "claim_zh": "兩者推理常開，要求關閉推理的API請求會報錯。",
+        "evidence_locator": "Availability L524–525 always-on thinking and request errors",
+        "support_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "Anthropic於12月21日推出Opus 5.6與Sonnet 5.6，Sonnet成為Free預設模型。",
+        "evidence_locator": "Announcement L21–32 launch date and Free default",
+        "support_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded."
+      },
+      {
+        "claim_zh": "API每百萬輸入／輸出token，Opus為4／20美元，Sonnet為2／10美元。",
+        "evidence_locator": "Availability L523–524 API USD input/output token prices",
+        "support_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded."
+      },
+      {
+        "claim_zh": "兩者推理常開，要求關閉推理的API請求會報錯。",
+        "evidence_locator": "Availability L524–525 always-on thinking and request errors",
+        "support_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-28T07:10:54.000+08:00",
+    "independent_review": {
+      "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+      "source_reopen_reference": [
+        "turn364001398view0"
+      ],
+      "second_pass_accessed_at_hkt": "2026-12-28T07:10:23.000+08:00",
+      "finding": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded."
+    },
+    "review_notes": "Reopened availability. Combined two models into one event. Token prices unchanged, not guaranteed unchanged per-task costs. Always-on thinking rejects disabling requests. Benchmarks, holidays and universal performance claims excluded.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 28,
+      "business_impact": 24,
+      "actionability": 18,
+      "market_relevance": 13,
+      "novelty": 9,
+      "total": 92
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "Anthropic於12月21日推出Opus 5.6與Sonnet 5.6，Sonnet成為Free預設模型。",
+      "source_locator": "Announcement L21–32 launch date and Free default; Availability L523–524 API USD input/output token prices; Availability L524–525 always-on thinking and request errors",
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "event_change": "Anthropic於12月21日推出Opus 5.6與Sonnet 5.6，Sonnet成為Free預設模型。",
+      "affected_workflow": "編輯推論：推理設定改變，會直接影響文案批次與報告整合；升級前須修改關閉推理的請求並重新量度成本。",
+      "specific_decision": "重跑一組文案批次，檢查effort、max_tokens、錯誤處理及實際帳單。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "重跑一組文案批次，檢查effort、max_tokens、錯誤處理及實際帳單。",
+      "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+      "reviewed_at_hkt": "2026-12-28T07:10:23.000+08:00"
+    },
+    "impact": "High",
+    "recommended_response": "Test"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "Anthropic於12月21日推出Opus 5.6與Sonnet 5.6，Sonnet成為Free預設模型。",
+    "source_locator": "Announcement L21–32 launch date and Free default; Availability L523–524 API USD input/output token prices; Availability L524–525 always-on thinking and request errors",
+    "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "event_change": "Anthropic於12月21日推出Opus 5.6與Sonnet 5.6，Sonnet成為Free預設模型。",
+    "affected_workflow": "編輯推論：推理設定改變，會直接影響文案批次與報告整合；升級前須修改關閉推理的請求並重新量度成本。",
+    "specific_decision": "重跑一組文案批次，檢查effort、max_tokens、錯誤處理及實際帳單。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "重跑一組文案批次，檢查effort、max_tokens、錯誤處理及實際帳單。",
+    "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+    "reviewed_at_hkt": "2026-12-28T07:10:23.000+08:00"
+  },
+  "localization_review": {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "title_zh_hant": "Claude兩款5.6模型沿用token價格，API推理改為常開",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "dates",
+      "qualifiers"
+    ],
+    "simplified_editorial_note": "简体用“推理常开、调用、批量文案”。保留美元与每百万输入/输出token的单位顺序；单价不变不能写成总任务成本不变，Free默认与付费方案区分。",
+    "simplified_copy": {
+      "title": "Claude两款5.6模型沿用token价格，API推理改为常开",
+      "summary": "Anthropic于12月21日推出Opus 5.6与Sonnet 5.6，Sonnet成为Free默认模型。",
+      "highlights": [
+        "API每百万输入／输出token，Opus为4／20美元，Sonnet为2／10美元。",
+        "两者推理常开，要求关闭推理的API请求会报错。"
+      ],
+      "why": "编辑推论：推理设置改变，会直接影响文案批次与报告整合；升级前须修改关闭推理的请求并重新衡量成本。",
+      "next_step": "重跑一组文案批次，检查effort、max_tokens、错误处理及实际账单。",
+      "detail": "模型单价沿用，不能推论每个营销任务的总成本不变。接入团队应保存旧版本输出，检查同一批文案的完成率、延迟及输出长度，再决定切换范围。先修正与推理常开不兼容的设置，亦要确认失败请求是否被妥善记录，避免自动化把空白结果送往下一个制作步骤。供应商展示不等于本地实测。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+    "reviewed_at_hkt": "2026-12-28T07:10:54.000+08:00"
+  },
+  "wording_review": {
+    "decision": "PASS",
+    "method": "Same-assistant Traditional/English editorial factual parity check and actual generated Simplified copy read and reviewed; no independent human approval or product trial.",
+    "reviewed_at_hkt": "2026-12-28T07:10:54.000+08:00"
+  }
+}
