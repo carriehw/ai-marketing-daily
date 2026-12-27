@@ -1,0 +1,203 @@
+{
+  "edition_date_hkt": "2026-12-28",
+  "state": "APPROVED",
+  "article": {
+    "title": "Hy4.1 flash開放權重，支援圖片與長上下文",
+    "title_en": "Hy4.1 flash opens weights with vision and long context",
+    "summary": "Tencent在12月24日公開的Hy4.1 flash程式碼庫提供原版及INT4權重連結。",
+    "summary_en": "Tencent's December 24 Hy4.1 flash repository provides original and INT4 weight links.",
+    "highlights": [
+      "模型卡列約220B總參數、每token約12B活躍參數及1M上下文。",
+      "支援文字與圖片輸入、文字輸出，採用Tencent Hy License。"
+    ],
+    "highlights_en": [
+      "The card specifies about 220B total and 12B active parameters per token, with 1M context.",
+      "It accepts text/images, generates text and uses the Tencent Hy License."
+    ],
+    "why": "編輯推論：開放權重增加內部素材分類的自建選項；技術團隊須按圖片處理、部署容量及授權條件決定是否評估。",
+    "why_en": "Editorial inference: weights add a self-hosted asset-classification option. Assess image handling, capacity and licensing.",
+    "next_step": "先核對官方部署容器及授權，再用少量已授權圖片建立分類驗收集。",
+    "next_step_en": "Check official serving images and license before building a small licensed-image evaluation set.",
+    "detail": "模型參數與上下文容量不能單獨證明素材分類適用。對品牌素材庫，評估集應包含相似包裝、細小標誌及多語文字，逐項記錄錯誤。自建亦需要確認部署版本與維護責任，不能把權重下載等同所有託管API已經提供。這是採用評估方向，並非已完成的產品試用或對特定硬件成本的承諾。",
+    "detail_en": "Parameters and context do not establish classification suitability. Include similar packaging, small logos and multilingual text in an evaluation set. Check serving versions and maintenance ownership. Downloadable weights do not establish hosted API availability or hardware economics.",
+    "source": "Tencent Hy",
+    "url": "https://huggingface.co/tencent/Hy4.1-flash",
+    "time": "12月24日",
+    "section": "AI 大模型 & 市場動態",
+    "region": "中國",
+    "action": "要留意",
+    "action_en": "Watch",
+    "source_kind": "official",
+    "editorial_slug": "hy41",
+    "verification_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+  },
+  "evidence": {
+    "story_id": "2026-12-28-hy41",
+    "title_zh": "Hy4.1 flash開放權重，支援圖片與長上下文",
+    "source_story_url": "https://huggingface.co/tencent/Hy4.1-flash",
+    "published_article_url": "https://huggingface.co/tencent/Hy4.1-flash",
+    "source_date_display": "12月24日",
+    "event_date": "2026-12-24",
+    "first_published_date": "2026-12-24",
+    "source_documents": [
+      {
+        "url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "publisher": "Tencent Hy",
+        "evidence_locator": "Official GitHub initial commit 8ab6f5e Dec24 04:03:17Z; README News/Model Links weights; Official model card L282–300 parameter scale, input/output and context; Official model card L284 input/output and L529–531 Tencent Hy License",
+        "source_publication_date": "2026-12-24",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-28T07:15:56.000+08:00",
+        "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+        "limitations": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed."
+      },
+      {
+        "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+        "publisher": "Tencent Hy",
+        "source_class": "A",
+        "source_publication_date": "2026-12-24",
+        "evidence_locator": "Initial commit 8ab6f5e62d8311290ccc467c8e1bdd13dc4a1ce3 Dec24 04:03:17Z; README News and Model Links",
+        "limitations": "GitHub history read and reopened via connector; model hub created earlier for preparation, so do not label its creation timestamp the public release.",
+        "accessed_at_hkt": "2026-12-28T07:15:56.000+08:00",
+        "access_state": "accessible"
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "Tencent在12月24日公開的Hy4.1 flash程式碼庫提供原版及INT4權重連結。",
+        "evidence_locator": "Official GitHub initial commit 8ab6f5e Dec24 04:03:17Z; README News/Model Links weights",
+        "support_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed."
+      },
+      {
+        "claim_zh": "模型卡列約220B總參數、每token約12B活躍參數及1M上下文。",
+        "evidence_locator": "Official model card L282–300 parameter scale, input/output and context",
+        "support_url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed."
+      },
+      {
+        "claim_zh": "支援文字與圖片輸入、文字輸出，採用Tencent Hy License。",
+        "evidence_locator": "Official model card L284 input/output and L529–531 Tencent Hy License",
+        "support_url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "Tencent在12月24日公開的Hy4.1 flash程式碼庫提供原版及INT4權重連結。",
+        "evidence_locator": "Official GitHub initial commit 8ab6f5e Dec24 04:03:17Z; README News/Model Links weights",
+        "support_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed."
+      },
+      {
+        "claim_zh": "模型卡列約220B總參數、每token約12B活躍參數及1M上下文。",
+        "evidence_locator": "Official model card L282–300 parameter scale, input/output and context",
+        "support_url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed."
+      },
+      {
+        "claim_zh": "支援文字與圖片輸入、文字輸出，採用Tencent Hy License。",
+        "evidence_locator": "Official model card L284 input/output and L529–531 Tencent Hy License",
+        "support_url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-28T07:16:29.000+08:00",
+    "independent_review": {
+      "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+      "source_reopen_reference": [
+        "turn364001398view3",
+        "turn830547415view0",
+        "GitHub connector second read commits?per_page=5, initial 8ab6f5e62d8311290ccc467c8e1bdd13dc4a1ce3"
+      ],
+      "second_pass_accessed_at_hkt": "2026-12-28T07:15:56.000+08:00",
+      "finding": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed."
+    },
+    "review_notes": "Tencent update-log page empty; same-event official HF card/raw README plus Tencent GitHub history used. Official public repository starts Dec24; hub metadata creation Dec22 is not asserted as release date. Reopened license and deployment images. No public API, task-cost ratio or blanket open-source-license guarantee claimed.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 24,
+      "business_impact": 22,
+      "actionability": 15,
+      "market_relevance": 13,
+      "novelty": 8,
+      "total": 82
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "Tencent在12月24日公開的Hy4.1 flash程式庫提供原版及INT4權重連結。",
+      "source_locator": "Official GitHub initial commit 8ab6f5e Dec24 04:03:17Z; README News/Model Links weights; Official model card L282–300 parameter scale, input/output and context; Official model card L284 input/output and L529–531 Tencent Hy License",
+      "source_url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "event_change": "Tencent在12月24日公開的Hy4.1 flash程式碼庫提供原版及INT4權重連結。",
+      "affected_workflow": "編輯推論：開放權重增加內部素材分類的自建選項；技術團隊須按圖片處理、部署容量及授權條件決定是否評估。",
+      "specific_decision": "先核對官方部署容器及授權，再用少量已授權圖片建立分類驗收集。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "先核對官方部署映像及授權，再用少量已授權圖片建立分類驗收集。",
+      "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+      "reviewed_at_hkt": "2026-12-28T07:15:56.000+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Monitor"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "Tencent在12月24日公開的Hy4.1 flash程式庫提供原版及INT4權重連結。",
+    "source_locator": "Official GitHub initial commit 8ab6f5e Dec24 04:03:17Z; README News/Model Links weights; Official model card L282–300 parameter scale, input/output and context; Official model card L284 input/output and L529–531 Tencent Hy License",
+    "source_url": "https://huggingface.co/tencent/Hy4.1-flash",
+    "event_change": "Tencent在12月24日公開的Hy4.1 flash程式碼庫提供原版及INT4權重連結。",
+    "affected_workflow": "編輯推論：開放權重增加內部素材分類的自建選項；技術團隊須按圖片處理、部署容量及授權條件決定是否評估。",
+    "specific_decision": "先核對官方部署容器及授權，再用少量已授權圖片建立分類驗收集。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "先核對官方部署映像及授權，再用少量已授權圖片建立分類驗收集。",
+    "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+    "reviewed_at_hkt": "2026-12-28T07:15:56.000+08:00"
+  },
+  "localization_review": {
+    "url": "https://huggingface.co/tencent/Hy4.1-flash",
+    "title_zh_hant": "Hy4.1 flash開放權重，支援圖片與長上下文",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "dates",
+      "qualifiers"
+    ],
+    "simplified_editorial_note": "简体用“代码库、权重、上下文、活跃参数”。12月24日为官方公开代码库里程碑；权重下载不等于公共API上线，Tencent Hy License不改写为MIT或无限制商用。",
+    "simplified_copy": {
+      "title": "Hy4.1 flash开放权重，支持图片与长上下文",
+      "summary": "Tencent在12月24日公开的Hy4.1 flash代码库提供原版及INT4权重链接。",
+      "highlights": [
+        "模型卡列约220B总参数、每token约12B活跃参数及1M上下文。",
+        "支持文字与图片输入、文字输出，采用Tencent Hy License。"
+      ],
+      "why": "编辑推论：开放权重增加内部素材分类的自建选项；技术团队须按图片处理、部署容量及授权条件决定是否评估。",
+      "next_step": "先核对官方部署容器及授权，再用少量已授权图片建立分类验收集。",
+      "detail": "模型参数与上下文容量不能单独证明素材分类适用。对品牌素材库，评估集应包含相似包装、细小标志及多语文字，逐项记录错误。自建亦需要确认部署版本与维护责任，不能把权重下载等同所有托管API已经提供。这是采用评估方向，并非已完成的产品试用或对特定硬件成本的承诺。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+    "reviewed_at_hkt": "2026-12-28T07:16:29.000+08:00"
+  },
+  "wording_review": {
+    "decision": "PASS",
+    "method": "Same-assistant Traditional/English editorial factual parity check and actual generated Simplified copy read and reviewed; no independent human approval or product trial.",
+    "reviewed_at_hkt": "2026-12-28T07:16:29.000+08:00"
+  }
+}
