@@ -6,7 +6,7 @@
   "candidate_count": 45,
   "approved_count": 15,
   "held_count": 0,
-  "status": "editorial_approved_pending_ci",
+  "status": "CI_IN_PROGRESS",
   "items": [
     {
       "slug": "opus-sonnet56",
@@ -702,5 +702,22 @@
   "reserve_count": 25,
   "rejected_count": 5,
   "coverage_audit_path": "editorial/audit/2026-12-28-coverage.json",
-  "next_action": "本機完整packet驗證及重建後，重讀main與daily SHA，expected-SHA原子提交整期；追蹤CI及真實live驗收。"
+  "next_action": "追蹤Build & Deploy run52187361190與Editorial gate52187361187；若失敗只修具體錯誤，成功後核對release receipt、資料/證據hash及公開頁逐byte/三語與Newsletter15則。",
+  "main_packet_sha": "f7c61f3a846b2e0633868715acc1ef932b00740a",
+  "workflow_runs": [
+    {
+      "id": 52187361187,
+      "name": "Editorial evidence gate tests",
+      "url": "https://github.com/carriehw/ai-marketing-daily/actions/runs/52187361187",
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "id": 52187361190,
+      "name": "Verified AI Marketing Daily Build & Deploy",
+      "url": "https://github.com/carriehw/ai-marketing-daily/actions/runs/52187361190",
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ]
 }

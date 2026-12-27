@@ -392,7 +392,7 @@
     "glm54": "過往已刊GLM5.4 API；本期只報12月23日可下載權重及授權，重大新部署里程碑。",
     "other_selected": "已對所選模型/功能版本及來源URL與main存檔搜尋；無原樣重寄。"
   },
-  "next_action": "本機完整packet驗證及重建後，重讀main與daily SHA，expected-SHA原子提交整期；追蹤CI及真實live驗收。",
+  "next_action": "追蹤Build & Deploy run52187361190與Editorial gate52187361187；若失敗只修具體錯誤，成功後核對release receipt、資料/證據hash及公開頁逐byte/三語與Newsletter15則。",
   "selected_count": 15,
   "approved_count": 15,
   "held_count": 0,
@@ -433,6 +433,24 @@
       "Build conjunction heuristic rewrote 同次; canonical phrase changed to 聲畫一併生成",
       "English Newsletter publisher displayed Chinese; corrected source display to official news.gov.hk"
     ],
-    "browser_live_validation": "Pending GitHub Actions and live receipt"
-  }
+    "browser_live_validation": "Pending GitHub Actions and live receipt",
+    "simplified_copy_parity": "PASS all15 copies match renderer for six fields"
+  },
+  "submitted_main_sha": "f7c61f3a846b2e0633868715acc1ef932b00740a",
+  "workflow_runs": [
+    {
+      "id": 52187361187,
+      "name": "Editorial evidence gate tests",
+      "url": "https://github.com/carriehw/ai-marketing-daily/actions/runs/52187361187",
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "id": 52187361190,
+      "name": "Verified AI Marketing Daily Build & Deploy",
+      "url": "https://github.com/carriehw/ai-marketing-daily/actions/runs/52187361190",
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ]
 }
