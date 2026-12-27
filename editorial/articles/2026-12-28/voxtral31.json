@@ -1,0 +1,191 @@
+{
+  "edition_date_hkt": "2026-12-28",
+  "state": "APPROVED",
+  "article": {
+    "title": "Voxtral 3.1加入粵語轉錄，四款音訊模型仍為預覽",
+    "title_en": "Voxtral 3.1 adds Cantonese transcription in public preview",
+    "summary": "Mistral於12月21日推出Voxtral 3.1四款音訊模型，在API及AI Studio公開預覽。",
+    "summary_en": "Mistral introduced four Voxtral 3.1 audio models on December 21 in public preview on API and AI Studio.",
+    "highlights": [
+      "語音轉文字加入粵語；離線Mini與Small轉錄涵蓋54種語言。",
+      "Mini TTS涵蓋39種語言；語音合成與轉錄的計費單位不同。"
+    ],
+    "highlights_en": [
+      "Speech-to-text adds Cantonese; offline Mini and Small transcription cover 54 languages.",
+      "Mini TTS covers 39 languages; synthesis and transcription use different billing units."
+    ],
+    "why": "編輯推論：粵語轉錄增加香港訪談整理選項；研究團隊應以夾雜英語、專名及說話者分段的準確度作採用決定。",
+    "why_en": "Editorial inference: Cantonese transcription adds an interview-processing option. Evaluate code-switching, names and speaker segmentation.",
+    "next_step": "以已取得同意的粵語訪談測試專名、轉錄遺漏及說話者標記。",
+    "next_step_en": "Test consented Cantonese interviews for names, omissions and speaker labels.",
+    "detail": "訪談紀錄的價值取決於意思與說話者是否保留，而非只看支援語言數。香港團隊可先用有英文品牌名及多人輪流發言的片段，逐句核對原聲與轉錄。語音合成和語音轉文字屬不同工作，不能把兩者的語言覆蓋、價格或延遲數字混用。公開預覽亦應保留在採購與交付文件中，避免客戶誤會已達固定服務保證。",
+    "detail_en": "Interview value depends on preserved meaning and speaker identity. Compare audio with transcripts containing English brand names and multiple speakers. Keep synthesis and transcription coverage, rates and latency separate, and retain public-preview status in delivery expectations.",
+    "source": "Mistral AI",
+    "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+    "time": "12月21日",
+    "section": "AI 大模型 & 市場動態",
+    "region": "國際",
+    "action": "可即用",
+    "action_en": "Ready to Use",
+    "source_kind": "official",
+    "editorial_slug": "voxtral31"
+  },
+  "evidence": {
+    "story_id": "2026-12-28-voxtral31",
+    "title_zh": "Voxtral 3.1加入粵語轉錄，四款音訊模型仍為預覽",
+    "source_story_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+    "published_article_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+    "source_date_display": "12月21日",
+    "event_date": "2026-12-21",
+    "first_published_date": "2026-12-21",
+    "source_documents": [
+      {
+        "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+        "publisher": "Mistral AI",
+        "evidence_locator": "Dated release-note URL and L79–81 four models in Public Preview; Release note L83–88 offline transcription languages and Cantonese support; Release note L83–86 transcription per-minute versus TTS per-million-character units",
+        "source_publication_date": "2026-12-21",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-28T07:10:24.000+08:00",
+        "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+        "limitations": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted."
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "Mistral於12月21日推出Voxtral 3.1四款音訊模型，在API及AI Studio公開預覽。",
+        "evidence_locator": "Dated release-note URL and L79–81 four models in Public Preview",
+        "support_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted."
+      },
+      {
+        "claim_zh": "語音轉文字加入粵語；離線Mini與Small轉錄涵蓋54種語言。",
+        "evidence_locator": "Release note L83–88 offline transcription languages and Cantonese support",
+        "support_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted."
+      },
+      {
+        "claim_zh": "Mini TTS涵蓋39種語言；語音合成與轉錄的計費單位不同。",
+        "evidence_locator": "Release note L83–86 transcription per-minute versus TTS per-million-character units",
+        "support_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "Mistral於12月21日推出Voxtral 3.1四款音訊模型，在API及AI Studio公開預覽。",
+        "evidence_locator": "Dated release-note URL and L79–81 four models in Public Preview",
+        "support_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted."
+      },
+      {
+        "claim_zh": "語音轉文字加入粵語；離線Mini與Small轉錄涵蓋54種語言。",
+        "evidence_locator": "Release note L83–88 offline transcription languages and Cantonese support",
+        "support_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted."
+      },
+      {
+        "claim_zh": "Mini TTS涵蓋39種語言；語音合成與轉錄的計費單位不同。",
+        "evidence_locator": "Release note L83–86 transcription per-minute versus TTS per-million-character units",
+        "support_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-28T07:11:09.000+08:00",
+    "independent_review": {
+      "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+      "source_reopen_reference": [
+        "turn830547415view3",
+        "turn334538329view0"
+      ],
+      "second_pass_accessed_at_hkt": "2026-12-28T07:10:24.000+08:00",
+      "finding": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted."
+    },
+    "review_notes": "Reopened exact 3.1 note. Cantonese is speech-to-text; do not assign all 54 languages to realtime (46), nor TTS (39). API/Studio public preview retained. No transcript accuracy or conversion uplift asserted.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 28,
+      "business_impact": 22,
+      "actionability": 18,
+      "market_relevance": 13,
+      "novelty": 9,
+      "total": 90
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "Mistral於12月21日推出Voxtral 3.1四款音訊模型，在API及AI Studio公開預覽。",
+      "source_locator": "Dated release-note URL and L79–81 four models in Public Preview; Release note L83–88 offline transcription languages and Cantonese support; Release note L83–86 transcription per-minute versus TTS per-million-character units",
+      "source_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+      "event_change": "Mistral於12月21日推出Voxtral 3.1四款音訊模型，在API及AI Studio公開預覽。",
+      "affected_workflow": "編輯推論：粵語轉錄增加香港訪談整理選項；研究團隊應以夾雜英語、專名及說話者分段的準確度作採用決定。",
+      "specific_decision": "以已取得同意的粵語訪談測試專名、轉錄遺漏及說話者標記。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "以已取得同意的粵語訪談測試專名、轉錄遺漏及說話者標記。",
+      "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+      "reviewed_at_hkt": "2026-12-28T07:10:24.000+08:00"
+    },
+    "impact": "High",
+    "recommended_response": "Test"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "Mistral於12月21日推出Voxtral 3.1四款音訊模型，在API及AI Studio公開預覽。",
+    "source_locator": "Dated release-note URL and L79–81 four models in Public Preview; Release note L83–88 offline transcription languages and Cantonese support; Release note L83–86 transcription per-minute versus TTS per-million-character units",
+    "source_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+    "event_change": "Mistral於12月21日推出Voxtral 3.1四款音訊模型，在API及AI Studio公開預覽。",
+    "affected_workflow": "編輯推論：粵語轉錄增加香港訪談整理選項；研究團隊應以夾雜英語、專名及說話者分段的準確度作採用決定。",
+    "specific_decision": "以已取得同意的粵語訪談測試專名、轉錄遺漏及說話者標記。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "以已取得同意的粵語訪談測試專名、轉錄遺漏及說話者標記。",
+    "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+    "reviewed_at_hkt": "2026-12-28T07:10:24.000+08:00"
+  },
+  "localization_review": {
+    "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+    "title_zh_hant": "Voxtral 3.1加入粵語轉錄，四款音訊模型仍為預覽",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "dates",
+      "qualifiers"
+    ],
+    "simplified_editorial_note": "简体保留“粤语、转录、公开预览”。54种属离线转录，不能扩大到实时46种或TTS39种；分钟与字符计费单位分开，不把语言支持写成实际识别准确率保证。",
+    "simplified_copy": {
+      "title": "Voxtral 3.1加入粤语转录，四款音频模型仍为预览",
+      "summary": "Mistral于12月21日推出Voxtral 3.1四款音频模型，在API及AI Studio公开预览。",
+      "highlights": [
+        "语音转文字加入粤语；离线Mini与Small转录涵盖54种语言。",
+        "Mini TTS涵盖39种语言；语音合成与转录的计费单位不同。"
+      ],
+      "why": "编辑推论：粤语转录增加香港访谈整理选项；研究团队应以夹杂英语、专名及说话者分段的准确度作采用决定。",
+      "next_step": "以已取得同意的粤语访谈测试专名、转录遗漏及说话者标记。",
+      "detail": "访谈记录的价值取决于意思与说话者是否保留，而非只看支持语言数。香港团队可先用有英文品牌名及多人轮流发言的片段，逐句核对原声与转录。语音合成和语音转文字属不同工作，不能把两者的语言覆盖、价格或延迟数字混用。公开预览亦应保留在采购与交付文件中，避免客户误会已达固定服务保证。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+    "reviewed_at_hkt": "2026-12-28T07:11:09.000+08:00"
+  },
+  "wording_review": {
+    "decision": "PASS",
+    "method": "Same-assistant Traditional/English editorial factual parity check and actual generated Simplified copy read and reviewed; no independent human approval or product trial.",
+    "reviewed_at_hkt": "2026-12-28T07:11:09.000+08:00"
+  }
+}
