@@ -1,0 +1,203 @@
+{
+  "edition_date_hkt": "2026-12-28",
+  "state": "APPROVED",
+  "article": {
+    "title": "Claude API可續接長回應，每次請求仍獨立計費",
+    "title_en": "Claude API resumes long responses with per-request billing",
+    "summary": "Anthropic於12月22日推出Resumable Messages beta，讓同一回應跨多次API請求完成。",
+    "summary_en": "Anthropic launched Resumable Messages beta on December 22, allowing one response across multiple API requests.",
+    "highlights": [
+      "達輸出上限、伺服器超時或pause_turn時，可回傳續接token。",
+      "SDK可限制續接次數；每次請求計費，先前輸出再計作輸入。"
+    ],
+    "highlights_en": [
+      "Output limits, server timeouts or pause_turn can return a resumption token.",
+      "SDKs can cap resumptions; every request is billed and prior output counts as input."
+    ],
+    "why": "編輯推論：長篇市場研究可續接而不必另起回應，會改變報告生成的重試流程；工程團隊須同時限制次數及預算。",
+    "why_en": "Editorial inference: long research reports gain a continuation path. Bound retries and budget together.",
+    "next_step": "用一份長報告草稿驗證續接、重複內容及總費用，設定最大續接次數。",
+    "next_step_en": "Check continuity, duplicated content and total billing on a long draft with capped resumptions.",
+    "detail": "長報告若在段落或工具呼叫中途停止，整合程式需要分辨真正完成與暫停。續接功能提供另一條處理路徑，不能因此假設每種停止都會取得token。測試時應保存完整內容區塊及請求紀錄，檢查重新組合後有沒有重複段落或缺失，再把每次續接的輸入與輸出費用合計，決定是否適合日常報告製作。",
+    "detail_en": "Distinguish completion from a pause and do not assume every stop supplies a token. Preserve blocks and request logs, check assembled reports for repetitions or gaps, and total input/output costs across resumptions before adopting the workflow.",
+    "source": "Anthropic",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+    "time": "12月22日",
+    "section": "廣告平台 & 行銷科技",
+    "region": "國際",
+    "action": "可即用",
+    "action_en": "Ready to Use",
+    "source_kind": "official",
+    "editorial_slug": "resumable",
+    "verification_url": "https://platform.claude.com/docs/en/release-notes/overview"
+  },
+  "evidence": {
+    "story_id": "2026-12-28-resumable",
+    "title_zh": "Claude API可續接長回應，每次請求仍獨立計費",
+    "source_story_url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+    "published_article_url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+    "source_date_display": "12月22日",
+    "event_date": "2026-12-22",
+    "first_published_date": "2026-12-22",
+    "source_documents": [
+      {
+        "url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+        "publisher": "Anthropic",
+        "evidence_locator": "Official API release notes L93–97 dated beta launch; feature docs L179–182; Feature docs L192–195 supported stop reasons and resumption token; Feature docs L196–198 SDK cap and billing; L988–990 earlier output input cost",
+        "source_publication_date": "2026-12-22",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-28T07:13:19.000+08:00",
+        "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+        "limitations": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim."
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/release-notes/overview",
+        "publisher": "Anthropic",
+        "source_class": "A",
+        "source_publication_date": "2026-12-22",
+        "evidence_locator": "Official release notes December22 L93–97 Resumable Messages beta",
+        "limitations": "Beta-header date is not launch date.",
+        "accessed_at_hkt": "2026-12-28T07:13:19.000+08:00",
+        "access_state": "accessible"
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "Anthropic於12月22日推出Resumable Messages beta，讓同一回應跨多次API請求完成。",
+        "evidence_locator": "Official API release notes L93–97 dated beta launch; feature docs L179–182",
+        "support_url": "https://platform.claude.com/docs/en/release-notes/overview",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim."
+      },
+      {
+        "claim_zh": "達輸出上限、伺服器超時或pause_turn時，可回傳續接token。",
+        "evidence_locator": "Feature docs L192–195 supported stop reasons and resumption token",
+        "support_url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim."
+      },
+      {
+        "claim_zh": "SDK可限制續接次數；每次請求計費，先前輸出再計作輸入。",
+        "evidence_locator": "Feature docs L196–198 SDK cap and billing; L988–990 earlier output input cost",
+        "support_url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "Anthropic於12月22日推出Resumable Messages beta，讓同一回應跨多次API請求完成。",
+        "evidence_locator": "Official API release notes L93–97 dated beta launch; feature docs L179–182",
+        "support_url": "https://platform.claude.com/docs/en/release-notes/overview",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim."
+      },
+      {
+        "claim_zh": "達輸出上限、伺服器超時或pause_turn時，可回傳續接token。",
+        "evidence_locator": "Feature docs L192–195 supported stop reasons and resumption token",
+        "support_url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim."
+      },
+      {
+        "claim_zh": "SDK可限制續接次數；每次請求計費，先前輸出再計作輸入。",
+        "evidence_locator": "Feature docs L196–198 SDK cap and billing; L988–990 earlier output input cost",
+        "support_url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-28T07:14:00.000+08:00",
+    "independent_review": {
+      "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+      "source_reopen_reference": [
+        "turn195260946view0",
+        "turn595273461view2",
+        "turn595273461view3"
+      ],
+      "second_pass_accessed_at_hkt": "2026-12-28T07:13:19.000+08:00",
+      "finding": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim."
+    },
+    "review_notes": "Reopened feature docs plus launch notes. Beta-header 2026-10-08 is not launch date. Not every short response receives token. Resuming is billed per request and includes earlier output as input; no unlimited free continuation or reduced-ROI claim.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 25,
+      "business_impact": 22,
+      "actionability": 17,
+      "market_relevance": 12,
+      "novelty": 8,
+      "total": 84
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "Anthropic於12月22日推出Resumable Messages beta，讓同一回應跨多次API請求完成。",
+      "source_locator": "Official API release notes L93–97 dated beta launch; feature docs L179–182; Feature docs L192–195 supported stop reasons and resumption token; Feature docs L196–198 SDK cap and billing; L988–990 earlier output input cost",
+      "source_url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+      "event_change": "Anthropic於12月22日推出Resumable Messages beta，讓同一回應跨多次API請求完成。",
+      "affected_workflow": "編輯推論：長篇市場研究可續接而不必另起回應，會改變報告生成的重試流程；工程團隊須同時限制次數及預算。",
+      "specific_decision": "用一份長報告草稿驗證續接、重複內容及總費用，設定最大續接次數。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "用一份長報告草稿驗證續接、重複內容及總費用，設定最大續接次數。",
+      "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+      "reviewed_at_hkt": "2026-12-28T07:13:19.000+08:00"
+    },
+    "impact": "Medium",
+    "recommended_response": "Test"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "Anthropic於12月22日推出Resumable Messages beta，讓同一回應跨多次API請求完成。",
+    "source_locator": "Official API release notes L93–97 dated beta launch; feature docs L179–182; Feature docs L192–195 supported stop reasons and resumption token; Feature docs L196–198 SDK cap and billing; L988–990 earlier output input cost",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+    "event_change": "Anthropic於12月22日推出Resumable Messages beta，讓同一回應跨多次API請求完成。",
+    "affected_workflow": "編輯推論：長篇市場研究可續接而不必另起回應，會改變報告生成的重試流程；工程團隊須同時限制次數及預算。",
+    "specific_decision": "用一份長報告草稿驗證續接、重複內容及總費用，設定最大續接次數。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "用一份長報告草稿驗證續接、重複內容及總費用，設定最大續接次數。",
+    "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+    "reviewed_at_hkt": "2026-12-28T07:13:19.000+08:00"
+  },
+  "localization_review": {
+    "url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+    "title_zh_hant": "Claude API可續接長回應，每次請求仍獨立計費",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "dates",
+      "qualifiers"
+    ],
+    "simplified_editorial_note": "简体用“续接、服务器超时、请求、输入”。保留每次请求收费及旧输出重新计为输入的事实；beta头日期不是发布日期，不把续接改写为无限免费或所有停止均可恢复。",
+    "simplified_copy": {
+      "title": "Claude API可续接长回应，每次请求仍独立计费",
+      "summary": "Anthropic于12月22日推出Resumable Messages beta，让同一回应跨多次API请求完成。",
+      "highlights": [
+        "达输出上限、服务器超时或pause_turn时，可回传续接token。",
+        "SDK可限制续接次数；每次请求计费，先前输出再计作输入。"
+      ],
+      "why": "编辑推论：长篇市场研究可续接而不必另起回应，会改变报告生成的重试流程；工程团队须同时限制次数及预算。",
+      "next_step": "用一份长报告草稿验证续接、重复内容及总费用，设置最大续接次数。",
+      "detail": "长报告若在段落或工具调用中途停止，整合程序需要分辨真正完成与暂停。续接功能提供另一条处理路径，不能因此假设每种停止都会取得token。测试时应保存完整内容区块及请求记录，检查重新组合后有没有重复段落或缺失，再把每次续接的输入与输出费用合计，决定是否适合日常报告制作。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+    "reviewed_at_hkt": "2026-12-28T07:14:00.000+08:00"
+  },
+  "wording_review": {
+    "decision": "PASS",
+    "method": "Same-assistant Traditional/English editorial factual parity check and actual generated Simplified copy read and reviewed; no independent human approval or product trial.",
+    "reviewed_at_hkt": "2026-12-28T07:14:00.000+08:00"
+  }
+}

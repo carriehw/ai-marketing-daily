@@ -1,0 +1,202 @@
+{
+  "edition_date_hkt": "2026-12-28",
+  "state": "APPROVED",
+  "article": {
+    "title": "ChatGPT與Codex加入聲音生成，尚未提供API",
+    "title_en": "ChatGPT and Codex add sound generation without API access",
+    "summary": "OpenAI於12月23日宣布，Codex及ChatGPT Work加入文字指示的聲音生成。",
+    "summary_en": "OpenAI announced text-directed sound generation in Codex and ChatGPT Work on December 23.",
+    "highlights": [
+      "全球付費方案網頁及桌面提供；ChatGPT須啟用較高推理，並受額度限制。",
+      "可調整聲音時間及音量；不支援API、聲音克隆或音訊檔案輸入。"
+    ],
+    "highlights_en": [
+      "It covers paid plans globally on web/desktop; ChatGPT requires higher reasoning and usage limits apply.",
+      "Timing and volume are adjustable; API access, voice cloning and audio-file inputs are unsupported."
+    ],
+    "why": "編輯推論：原型可在製作環境內補環境聲，會改變動畫試片的聲音交接；團隊可先按時間點驗收，再決定正式後期需求。",
+    "why_en": "Editorial inference: in-project ambience changes animation sound handoffs. Validate cue timing before deciding final post-production needs.",
+    "next_step": "替自有動畫原型列出環境聲時間表，核對音量、提示時間及使用額度。",
+    "next_step_en": "Create a cue sheet for an owned animation prototype and check volume, timing and allowances.",
+    "detail": "在原型內加入環境聲，能讓客戶較早理解節奏，仍須把試片與正式交付規格分開。聲音驗收可按時間表檢查每個提示是否出現在正確畫面，並確認後續修改是否影響其他段落。此功能從文字建立新聲音，並非上載錄音的修復工具；需要API接入或既有聲軌處理的團隊，應保留原來的後期安排。",
+    "detail_en": "Use cue sheets to review sound against picture and inspect whether revisions disturb other segments. Prototype audio and final delivery specifications remain distinct. Text-based generation is not uploaded-recording repair, so retain existing post-production arrangements where API or track editing is required.",
+    "source": "OpenAI",
+    "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "time": "12月23日",
+    "section": "創意生產工具",
+    "region": "國際",
+    "action": "可即用",
+    "action_en": "Ready to Use",
+    "source_kind": "official",
+    "editorial_slug": "chatgpt-sound",
+    "verification_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  "evidence": {
+    "story_id": "2026-12-28-chatgpt-sound",
+    "title_zh": "ChatGPT與Codex加入聲音生成，尚未提供API",
+    "source_story_url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "published_article_url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "source_date_display": "12月23日",
+    "event_date": "2026-12-23",
+    "first_published_date": "2026-12-23",
+    "source_documents": [
+      {
+        "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+        "publisher": "OpenAI",
+        "evidence_locator": "Official ChatGPT release notes December23 L18–22 dated sound-generation launch; Sound help L20–23 paid-plan global availability, higher reasoning and usage limits; Sound help L26–27 cue edits; L23,37–43 API, cloning and audio input exclusions",
+        "source_publication_date": "2026-12-23",
+        "source_class": "A",
+        "access_state": "accessible",
+        "accessed_at_hkt": "2026-12-28T07:15:57.000+08:00",
+        "access_method": "Original source read with web retrieval, separately reopened for a factual challenge.",
+        "limitations": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report."
+      },
+      {
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "publisher": "OpenAI",
+        "source_class": "A",
+        "source_publication_date": "2026-12-23",
+        "evidence_locator": "December23 L18–22 sound generation in Codex and Work",
+        "limitations": "Different event from December22 dot meeting notes.",
+        "accessed_at_hkt": "2026-12-28T07:15:57.000+08:00",
+        "access_state": "accessible"
+      }
+    ],
+    "claims": [
+      {
+        "claim_zh": "OpenAI於12月23日宣布，Codex及ChatGPT Work加入文字指示的聲音生成。",
+        "evidence_locator": "Official ChatGPT release notes December23 L18–22 dated sound-generation launch",
+        "support_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report."
+      },
+      {
+        "claim_zh": "全球付費方案網頁及桌面提供；ChatGPT須啟用較高推理，並受額度限制。",
+        "evidence_locator": "Sound help L20–23 paid-plan global availability, higher reasoning and usage limits",
+        "support_url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report."
+      },
+      {
+        "claim_zh": "可調整聲音時間及音量；不支援API、聲音克隆或音訊檔案輸入。",
+        "evidence_locator": "Sound help L26–27 cue edits; L23,37–43 API, cloning and audio input exclusions",
+        "support_url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report."
+      }
+    ],
+    "material_claims": [
+      {
+        "claim_zh": "OpenAI於12月23日宣布，Codex及ChatGPT Work加入文字指示的聲音生成。",
+        "evidence_locator": "Official ChatGPT release notes December23 L18–22 dated sound-generation launch",
+        "support_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report."
+      },
+      {
+        "claim_zh": "全球付費方案網頁及桌面提供；ChatGPT須啟用較高推理，並受額度限制。",
+        "evidence_locator": "Sound help L20–23 paid-plan global availability, higher reasoning and usage limits",
+        "support_url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report."
+      },
+      {
+        "claim_zh": "可調整聲音時間及音量；不支援API、聲音克隆或音訊檔案輸入。",
+        "evidence_locator": "Sound help L26–27 cue edits; L23,37–43 API, cloning and audio input exclusions",
+        "support_url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+        "status": "attributed",
+        "second_pass_checked": true,
+        "caveat": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report."
+      }
+    ],
+    "reviewed_by": "Codex same-assistant editorial desk",
+    "reviewed_at_hkt": "2026-12-28T07:16:41.000+08:00",
+    "independent_review": {
+      "method": "Same assistant original-source reading followed by separate reopening and adversarial scope/date/number check. No independent human reviewer or product trial is claimed.",
+      "source_reopen_reference": [
+        "turn195260946view1",
+        "turn195260946view4"
+      ],
+      "second_pass_accessed_at_hkt": "2026-12-28T07:15:57.000+08:00",
+      "finding": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report."
+    },
+    "review_notes": "Reopened both dated release notes and detailed help. Distinct Dec23 creative sound feature, not Dec22 meeting notes despite shared changelog. Paid web/desktop, higher reasoning; noAPI, cloning or audio inputs. No music/audio generated for this report.",
+    "editorial_decision": "approved",
+    "needs_human_review": false,
+    "editorial_relevance_score": {
+      "direct_marketing_relevance": 28,
+      "business_impact": 22,
+      "actionability": 18,
+      "market_relevance": 11,
+      "novelty": 8,
+      "total": 87
+    },
+    "relevance_review": {
+      "decision": "PASS",
+      "ai_connection": "OpenAI於12月23日宣布，Codex及ChatGPT Work加入文字指示的聲音生成。",
+      "source_locator": "Official ChatGPT release notes December23 L18–22 dated sound-generation launch; Sound help L20–23 paid-plan global availability, higher reasoning and usage limits; Sound help L26–27 cue edits; L23,37–43 API, cloning and audio input exclusions",
+      "source_url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "event_change": "OpenAI於12月23日宣布，Codex及ChatGPT Work加入文字指示的聲音生成。",
+      "affected_workflow": "編輯推論：原型可在製作環境內補環境聲，會改變動畫試片的聲音交接；團隊可先按時間點驗收，再決定正式後期需求。",
+      "specific_decision": "替自有動畫原型列出環境聲時間表，核對音量、提示時間及使用額度。",
+      "substitution_test": "PASS",
+      "substitution_test_reason": "替自有動畫原型列出環境聲時間表，核對音量、提示時間及使用額度。",
+      "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+      "reviewed_at_hkt": "2026-12-28T07:15:57.000+08:00"
+    },
+    "impact": "High",
+    "recommended_response": "Test"
+  },
+  "relevance_review": {
+    "decision": "PASS",
+    "ai_connection": "OpenAI於12月23日宣布，Codex及ChatGPT Work加入文字指示的聲音生成。",
+    "source_locator": "Official ChatGPT release notes December23 L18–22 dated sound-generation launch; Sound help L20–23 paid-plan global availability, higher reasoning and usage limits; Sound help L26–27 cue edits; L23,37–43 API, cloning and audio input exclusions",
+    "source_url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "event_change": "OpenAI於12月23日宣布，Codex及ChatGPT Work加入文字指示的聲音生成。",
+    "affected_workflow": "編輯推論：原型可在製作環境內補環境聲，會改變動畫試片的聲音交接；團隊可先按時間點驗收，再決定正式後期需求。",
+    "specific_decision": "替自有動畫原型列出環境聲時間表，核對音量、提示時間及使用額度。",
+    "substitution_test": "PASS",
+    "substitution_test_reason": "替自有動畫原型列出環境聲時間表，核對音量、提示時間及使用額度。",
+    "inference_label": "why, next_step and analytical detail are editorial inference, not observed campaign outcomes.",
+    "reviewed_at_hkt": "2026-12-28T07:15:57.000+08:00"
+  },
+  "localization_review": {
+    "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "title_zh_hant": "ChatGPT與Codex加入聲音生成，尚未提供API",
+    "review_scope": [
+      "title",
+      "summary",
+      "highlights",
+      "why",
+      "next_step",
+      "detail",
+      "dates",
+      "qualifiers"
+    ],
+    "simplified_editorial_note": "简体用“环境声、声音生成、音频输入、后期制作”。日期来自12月23日正式更新；付费方案、较高推理及额度保留，不能写成API可用或可编辑上传音轨。",
+    "simplified_copy": {
+      "title": "ChatGPT与Codex加入声音生成，尚未提供API",
+      "summary": "OpenAI于12月23日宣布，Codex及ChatGPT Work加入文字指示的声音生成。",
+      "highlights": [
+        "全球付费方案网页及桌面提供；ChatGPT须启用较高推理，并受额度限制。",
+        "可调整声音时间及音量；不支持API、声音克隆或音频文件输入。"
+      ],
+      "why": "编辑推论：原型可在制作环境内补环境声，会改变动画试片的声音交接；团队可先按时间点验收，再决定正式后期需求。",
+      "next_step": "替自有动画原型列出环境声时间表，核对音量、提示时间及使用额度。",
+      "detail": "在原型内加入环境声，能让客户较早理解节奏，仍须把试片与正式交付规格分开。声音验收可按时间表检查每个提示是否出现在正确画面，并确认后续修改是否影响其他段落。此功能从文字建立新声音，并非上传录音的修复工具；需要API接入或既有声轨处理的团队，应保留原来的后期安排。"
+    },
+    "decision": "approved_for_ai_assisted_localization",
+    "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+    "reviewed_at_hkt": "2026-12-28T07:16:41.000+08:00"
+  },
+  "wording_review": {
+    "decision": "PASS",
+    "method": "Same-assistant Traditional/English editorial factual parity check and actual generated Simplified copy read and reviewed; no independent human approval or product trial.",
+    "reviewed_at_hkt": "2026-12-28T07:16:41.000+08:00"
+  }
+}
