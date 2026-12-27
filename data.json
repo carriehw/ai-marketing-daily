@@ -1,509 +1,512 @@
 {
- "site_title": "AI・行銷情報",
- "site_title_en": "AI Marketing Daily",
- "site_tagline": "WEEKLY AI MARKETING INTELLIGENCE",
- "site_url": "https://carriehw.github.io/ai-marketing-daily/",
- "date": "2026-12-21",
- "date_display": "2026年12月21日",
- "date_display_en": "21 December 2026",
- "sources_note": "逐篇原始公告或直接報道及第二輪覆核；公司聲稱保留歸因，未宣稱獨立人手批准或產品實測。",
- "sources_note_en": "Original announcements or direct reporting, separately reopened for a factual challenge. Company claims remain attributed; no independent human approval or product trial is claimed.",
- "thesis": "固定選項判斷、同步影音及桌面代理擴大分工；行銷採用須核對語言能力、身份權限與修訂成本。",
- "thesis_en": "Fixed-choice decisions, real-time audiovisual models and desktop agents expand task choices. Evaluate language scope, identity permissions and revision costs.",
- "thesis_note": "以下三項跨新聞判讀屬編輯推論，不計入15則已核實新聞。",
- "thesis_note_en": "These three cross-story editorial inferences do not count toward the 15 verified stories.",
- "sections": [
-  "AI 大模型 & 市場動態",
-  "廣告平台 & 行銷科技",
-  "創意生產工具",
-  "行業影響 & 品牌案例",
-  "即學技巧 & 玩法"
- ],
- "sections_en": [
-  "AI Models & Market Moves",
-  "Ad Platforms & MarTech",
-  "Creative Production Tools",
-  "Industry Impact & Brand Cases",
-  "Tips, Tactics & Tools"
- ],
- "items": [
-  {
-   "title": "DeepSeek更新Flash-1214，保留API名稱與價格",
-   "title_en": "DeepSeek updates Flash-1214 while retaining API identifier and pricing",
-   "summary": "DeepSeek於12月14日更新V4.1-Flash-1214，網頁、應用及API均已提供，仍以deepseek-flash呼叫。",
-   "summary_en": "DeepSeek updated V4.1-Flash-1214 on December 14 across web, app and API, retaining the deepseek-flash identifier.",
-   "highlights": [
-    "API呼叫方式及價格不變，工具可平行呼叫。",
-    "電腦操作需配合代理框架、清晰指示及相應權限。"
-   ],
-   "highlights_en": [
-    "API calling conventions and prices are unchanged, with parallel tool calls.",
-    "Computer use needs an agent harness, clear instructions and appropriate permissions."
-   ],
-   "why": "編輯推論：同一API名稱指向新版本，會改變既有自動化的實際行為；營運團隊應重跑已保存任務，確認平行查詢及寫入次序。",
-   "why_en": "Editorial inference: a new version behind the same identifier changes existing automation. Replay saved tasks to inspect parallel queries and write ordering.",
-   "next_step": "用既有報告流程做回歸檢查，逐項比對資料查詢、畫面操作及最終輸出。",
-   "next_step_en": "Replay an existing reporting workflow and compare data queries, screen actions and final output.",
-   "detail": "價格與名稱沿用並不代表行為完全相同，長流程尤其需要檢查依賴關係。可以平行取得的資料，與必須按次序完成的修改應分開處理。供應商評測採用特定框架與測試集，不能直接推算代理商的交付時間；實際採用時宜保存任務輸入、工具記錄及結果，確認更新沒有改變重要報告的含義。",
-   "detail_en": "An unchanged identifier and price do not imply identical behavior. Separate independent retrieval from ordered changes and retain task inputs and tool logs. Supplier benchmarks use particular harnesses and datasets, so they do not establish agency delivery times. Regression checks should confirm that the update preserves the meaning of important reports.",
-   "source": "DeepSeek",
-   "url": "https://api-docs.deepseek.com/updates/",
-   "time": "12月14日",
-   "section": "AI 大模型 & 市場動態",
-   "region": "中國",
-   "action": "可即用",
-   "action_en": "Ready to Use",
-   "source_kind": "official",
-   "editorial_slug": "deepseek1214",
-   "verification_url": "https://api-docs.deepseek.com/news/news261214/"
-  },
-  {
-   "title": "Gemini Decision 2以機率回答固定問題，企業入口仍為預覽",
-   "title_en": "Gemini Decision 2 scores fixed choices, with enterprise access in preview",
-   "summary": "Google於12月15日推出Gemini Decision 2，針對指定問題回傳各選項機率，透過Decisions API提供。",
-   "summary_en": "Google released Gemini Decision 2 on December 15, returning option probabilities for specified questions through the Decisions API.",
-   "highlights": [
-    "輸入可包括文字、圖像、音訊、影片及PDF。",
-    "每百萬輸入token為0.10美元，輸出不收費；Gemini for business屬公開預覽。"
-   ],
-   "highlights_en": [
-    "Inputs include text, images, audio, video and PDFs.",
-    "Pricing is $0.10 per million input tokens with no output charge; Gemini for business is in public preview."
-   ],
-   "why": "編輯推論：固定問題可直接評分，改變素材分類與查詢路由；團隊應先定義可接受錯判率，再決定哪些低風險判斷可自動完成。",
-   "why_en": "Editorial inference: direct scoring changes asset classification and query routing. Define acceptable error rates before automating low-risk judgments.",
-   "next_step": "以已有人手標籤的素材測試分類，另設低信心分數的覆核門檻。",
-   "next_step_en": "Test classification against human-labeled assets and set review thresholds for low-confidence results.",
-   "detail": "這種模型適合從明確選項作判斷，不能用分數取代問題設計。行銷團隊需要先界定素材是否符合某項條件，再比較模型與既有標籤的差異；涉及合規或重要品牌判斷時，仍應保留覆核。輸入計費及預覽資格亦要放進成本估算，不能把沒有生成文字的費用理解為整套分類服務完全免費。",
-   "detail_en": "Fixed-choice scoring depends on a well-defined question. Compare outputs with existing labels before delegating classification, and retain review for consequential brand or compliance judgments. Input billing and preview eligibility remain part of deployment costs; the absence of generated-text charges does not make the entire classification workflow free.",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "time": "12月15日",
-   "section": "AI 大模型 & 市場動態",
-   "region": "國際",
-   "action": "可即用",
-   "action_en": "Ready to Use",
-   "source_kind": "official",
-   "editorial_slug": "gemini-decision2"
-  },
-  {
-   "title": "NVIDIA推出開放Nemotron決策模型，兩種模式處理固定選項",
-   "title_en": "NVIDIA releases open Nemotron decision model with two scoring modes",
-   "summary": "NVIDIA於12月15日推出Nemotron 3.5 Decision，這款可定制的8B模型以機率回覆固定選項。",
-   "summary_en": "NVIDIA launched Nemotron 3.5 Decision on December 15, a customizable open 8B model that returns probabilities over fixed options.",
-   "highlights": [
-    "輸入由狀態、問題及選項組成，不需生成解釋段落。",
-    "提供fast及accurate模式，權重可下載並支援自建部署。"
-   ],
-   "highlights_en": [
-    "Inputs comprise state, question and options, without generating explanatory prose.",
-    "Fast and accurate modes are available, with downloadable weights for self-hosting."
-   ],
-   "why": "編輯推論：可自行部署的判斷模型增加路由選擇，改變名單分級系統；資料團隊應比較兩種模式在自有標籤上的錯判與延遲。",
-   "why_en": "Editorial inference: a self-hosted decision model expands lead-routing options. Compare both modes on errors and latency using internal labels.",
-   "next_step": "選一項固定名單分級問題，測試兩模式與既有規則的差異，保留低信心轉交人工。",
-   "next_step_en": "Test one fixed lead-classification task against existing rules in both modes, escalating low-confidence cases.",
-   "detail": "fast模式可在同一輸入上一次處理多個問題，accurate模式則把問題與背景一起重新讀取。兩種方式的取捨須在實際資料上檢查，不能只看模型大小或供應商示範。合作伙伴使用不同任務與衡量標準，結果並不可直接互比；自行部署還需估算運行與維護責任，再判斷是否適合現有名單分級流程。",
-   "detail_en": "Fast mode handles multiple questions over shared input in one pass; accurate mode reads the evidence with each question. Evaluate that tradeoff on actual data. Partner results use different tasks and metrics and cannot be combined into one score. Self-hosting also entails operating and maintenance costs before it can replace a lead-classification workflow.",
-   "source": "NVIDIA",
-   "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-   "time": "12月15日",
-   "section": "AI 大模型 & 市場動態",
-   "region": "國際",
-   "action": "可即用",
-   "action_en": "Ready to Use",
-   "source_kind": "official",
-   "editorial_slug": "nemotron-decision"
-  },
-  {
-   "title": "Claude帳戶可登入支援插件，功能仍屬beta",
-   "title_en": "Claude account sign-in reaches supported plugins in beta",
-   "summary": "Anthropic於12月16日推出Sign in with Claude beta，用戶可用Claude帳戶註冊或登入支援插件。",
-   "summary_en": "Anthropic introduced Sign in with Claude beta on December 16 for account creation and login in supported plugins.",
-   "highlights": [
-    "適用Free、Pro、Max、Ultra及Team方案，僅處理註冊與登入。",
-    "開發者可在Claude Console建立應用；HubSpot及Plaud列為待推出。"
-   ],
-   "highlights_en": [
-    "Free, Pro, Max, Ultra and Team are listed; scope is account creation and login only.",
-    "Developers configure an app in Claude Console; HubSpot and Plaud are listed as forthcoming."
-   ],
-   "why": "編輯推論：插件登入步驟減少，改變工具試用入口；行銷營運應分開核對身份登入與資料授權，避免把帳戶連上視為全部權限已批准。",
-   "why_en": "Editorial inference: simpler login changes tool onboarding. Verify identity and data authorization separately rather than treating sign-in as blanket approval.",
-   "next_step": "在一個支援插件檢查登入、資料授權及付費步驟，記錄取消連接後的帳戶處理方式。",
-   "next_step_en": "Inspect login, data consent and payment separately in a supported plugin, recording disconnection behavior.",
-   "detail": "這項更新處理的是帳戶入口，並未表示插件的所有功能都包含在Claude訂閱內。對需要管理多個行銷工具的團隊，採用時應分清誰建立帳戶、哪個工作區持有資料，以及後續由誰管理授權。beta及合作伙伴名單亦有邊界，實際導入宜從已支援服務開始，不宜按待推出項目制定交付承諾。",
-   "detail_en": "The update concerns account access, not inclusion of every partner feature in a Claude subscription. Teams should identify account ownership, workspace data ownership and authorization responsibilities. Beta and partner scope remain bounded, so implementation commitments should use supported services rather than forthcoming integrations.",
-   "source": "Anthropic",
-   "url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
-   "time": "12月16日",
-   "section": "AI 大模型 & 市場動態",
-   "region": "國際",
-   "action": "可即用",
-   "action_en": "Ready to Use",
-   "source_kind": "official",
-   "editorial_slug": "sign-in-claude"
-  },
-  {
-   "title": "Skydive把文字與語音變成桌面操作，沿用既有使用額度",
-   "title_en": "Skydive turns text and voice into desktop actions within existing usage limits",
-   "summary": "OpenAI於12月14日推出Skydive，從ChatGPT桌面應用讀取畫面及操作軟體，首發於macOS。",
-   "summary_en": "OpenAI launched Skydive on December 14 to read screens and operate software through the ChatGPT desktop app, initially on macOS.",
-   "highlights": [
-    "公告更新已加入Windows；用戶可用文字或語音指示並隨時中斷。",
-    "首發Pro有部分歐洲地區排除，Business Premium全球提供，操作沿用ChatGPT及Codex額度。"
-   ],
-   "highlights_en": [
-    "An update adds Windows; users can direct it by text or voice and interrupt.",
-    "Launch Pro access excludes specified European regions; Business Premium is global, using ChatGPT and Codex limits."
-   ],
-   "why": "編輯推論：桌面操作跨越沒有API的步驟，改變素材整理與工具教學；團隊應先驗證人工接管和耗額，再評估可重複任務。",
-   "why_en": "Editorial inference: desktop actions span steps without APIs. Validate human takeover and usage costs before adopting repeated asset-management tasks.",
-   "next_step": "用測試資料夾演練素材分類，觀察中斷、軟件延遲與使用額度消耗。",
-   "next_step_en": "Practice asset sorting in a test folder, checking interruption, app delays and allowance consumption.",
-   "detail": "這種互動方式可協助執行畫面上的操作，仍受軟件載入與網站反應速度限制。對活動素材管理，應先測試分類及搬移等可回復步驟，再考慮更重要的寫入工作。用戶可透過滑鼠或停止操作接管，團隊驗收時亦應確認實際行為，而非只採用供應商速度示範。地區資格、方案及既有額度均會影響可用時間。",
-   "detail_en": "Screen-driven work remains constrained by app and website response times. Begin with reversible asset sorting before consequential writes. Verify takeover behavior in the actual environment rather than extrapolating from supplier speed demonstrations. Region, subscription and existing usage allowances affect the amount of work available.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/meet-skydive/",
-   "time": "12月14日",
-   "section": "AI 大模型 & 市場動態",
-   "region": "國際",
-   "action": "可即用",
-   "action_en": "Ready to Use",
-   "source_kind": "official",
-   "editorial_slug": "skydive"
-  },
-  {
-   "title": "Gemini Live雙模型分工：多語代理與英語優先全雙工",
-   "title_en": "Gemini Live splits multilingual production and English-focused full duplex",
-   "summary": "Google於12月16日公布Gemini Live 1與Live Duplex 1，分別面向大規模語音代理及同步影音對話。",
-   "summary_en": "Google announced Gemini Live 1 and Live Duplex 1 on December 16 for scaled voice agents and simultaneous audiovisual conversation.",
-   "highlights": [
-    "Live 1涵蓋70多種語言；Duplex 1主要針對英語優化。",
-    "兩者可在AI Studio及Live Interactions API使用，手機端公告指向Live 1。"
-   ],
-   "highlights_en": [
-    "Live 1 covers over 70 languages; Duplex 1 is primarily optimized for English.",
-    "Both are accessible in AI Studio and the Live Interactions API; the mobile announcement names Live 1."
-   ],
-   "why": "編輯推論：對話模式與語言能力分開，改變多語客服選型；香港團隊應先決定需要同步插話還是多語任務，再分別驗證。",
-   "why_en": "Editorial inference: dialogue mode and language scope change multilingual service selection. Decide between overlapping conversation and multilingual tasks, then test separately.",
-   "next_step": "以英語插話及粵英混合任務分開測試，記錄錯聽、工具交接及中斷情況。",
-   "next_step_en": "Separately test English interruptions and Cantonese-English tasks, recording recognition errors and tool handoffs.",
-   "detail": "同步聆聽、觀看與說話是互動設計的新選擇，不等於所有語言都有相同品質。把兩個模型合看成一張能力清單，容易把手機可用範圍或多語支援讀錯。客服試點宜保留原來的轉人工路徑，針對門店噪音、產品名稱及自然插話檢查任務是否完成，不能單靠聲音自然度或供應商排名選型。",
-   "detail_en": "Simultaneous listening, seeing and speaking does not imply equal quality in every language. Avoid combining both models into one capability list. Service pilots should retain human escalation and test store noise, product names and interruptions against task completion, rather than choosing from voice naturalness or supplier rankings alone.",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "time": "12月16日",
-   "section": "AI 大模型 & 市場動態",
-   "region": "國際",
-   "action": "可即用",
-   "action_en": "Ready to Use",
-   "source_kind": "official",
-   "editorial_slug": "gemini-live"
-  },
-  {
-   "title": "GPT-Live-1.2加入同步影音，手機視訊限指定付費方案",
-   "title_en": "GPT-Live-1.2 adds simultaneous audiovisual conversation on paid mobile plans",
-   "summary": "OpenAI於12月18日推出GPT-Live-1.2，可同步聆聽、說話及觀看；開發者亦可經API使用。",
-   "summary_en": "OpenAI released GPT-Live-1.2 on December 18 for simultaneous listening, speaking and seeing, with developer API access.",
-   "highlights": [
-    "iOS及Android的即時視訊與畫面分享提供予Plus、Pro、Business及Enterprise。",
-    "Free與Go預設為Quip；模型仍可能看錯細字、漏掉快速動作或誤判步驟完成。"
-   ],
-   "highlights_en": [
-    "Live video and screen sharing on iOS and Android serve Plus, Pro, Business and Enterprise.",
-    "Free and Go default to Quip; small text, fast motion and completion judgments can be wrong."
-   ],
-   "why": "編輯推論：畫面能加入語音指導，改變產品示範與遠端支援；品牌應先測試文字及步驟辨識，再決定哪些指示可交給視訊代理。",
-   "why_en": "Editorial inference: visual context changes product demonstrations and remote support. Test text and step recognition before delegating instructions to a video agent.",
-   "next_step": "用非敏感產品示範測試包裝細字及漏做步驟，核對代理會否錯稱完成。",
-   "next_step_en": "Test packaging text and skipped steps in a non-sensitive product demonstration, checking false completion claims.",
-   "detail": "相機只有在用戶開啟視訊時使用，分享的畫面仍需控制客戶及個人資料。對零售教學而言，說得流暢並不能證明模型已看清產品或動作；應以具體步驟及錯誤類型作驗收。供應商亦明列誤讀及漏看限制，因此重要承諾與完成確認仍需另行核對，不能把示範中的成功經驗推廣到所有商品與環境。",
-   "detail_en": "Users control activation of live video and should manage personal or customer information in view. Fluent speech does not establish that a product or action was correctly recognized. Evaluate specific steps and error types. The supplier lists reading and motion limitations, so consequential commitments and completion claims still need confirmation.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-   "time": "12月18日",
-   "section": "AI 大模型 & 市場動態",
-   "region": "國際",
-   "action": "可即用",
-   "action_en": "Ready to Use",
-   "source_kind": "official",
-   "editorial_slug": "gpt-live1-2"
-  },
-  {
-   "title": "ChatGPT推出Marketing插件，把品牌背景接入活動流程",
-   "title_en": "ChatGPT launches Marketing plugin with brand context across campaign workflows",
-   "summary": "OpenAI於12月18日公布ChatGPT for Marketing，以Marketing插件連接團隊工具及既有品牌資料。",
-   "summary_en": "OpenAI announced ChatGPT for Marketing on December 18, connecting team tools and existing brand context through a Marketing plugin.",
-   "highlights": [
-    "合作插件涵蓋研究、設計、影片及成效分析等流程。",
-    "使用範圍按方案、地區及工作區設定而異，需連接相應工具。"
-   ],
-   "highlights_en": [
-    "Partner plugins span research, design, video and performance analysis.",
-    "Access varies by plan, region and workspace settings; relevant tools must be connected."
-   ],
-   "why": "編輯推論：品牌背景跨工具重用，改變brief到素材的交接；團隊應先確認每步使用哪個批准版本，再測試整條活動流程。",
-   "why_en": "Editorial inference: reused brand context changes brief-to-asset handoffs. Identify the approved version at each step before testing the campaign workflow.",
-   "next_step": "以一個舊活動brief測試品牌指南引用與素材修改，核對各合作插件的權限和費用。",
-   "next_step_en": "Test guideline citations and asset revisions on an existing brief, checking each partner plugin's permissions and costs.",
-   "detail": "團隊可把指南、模板與歷史活動整理成可重用背景，連接設計與衡量工具時仍要核對實際資料來源。對代理商而言，最適合先測試的是跨工具交接是否保留客戶批准版本，而非直接把自動生成結果投入正式活動。公告中的客戶證言及示範各有特定環境，並未證明其他組織有相同節省時間或投放回報。",
-   "detail_en": "Reusable guidelines, templates and previous campaigns provide context across tools. Agencies can first test whether handoffs preserve client-approved versions and traceable inputs. Partner access still requires configuration. Customer testimonials and illustrative demonstrations reflect particular settings, not established time savings or advertising returns for every organization.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/market-beyond-your-means/",
-   "time": "12月18日",
-   "section": "廣告平台 & 行銷科技",
-   "region": "國際",
-   "action": "可即用",
-   "action_en": "Ready to Use",
-   "source_kind": "official",
-   "editorial_slug": "chatgpt-marketing"
-  },
-  {
-   "title": "Adobe新增個人代理流量與交易工具，商戶控制可售商品",
-   "title_en": "Adobe introduces personal-agent traffic and commerce tools with merchant controls",
-   "summary": "Adobe於12月16日公布CX Enterprise新功能，協助品牌觀察個人AI代理的探索、網站互動及交易。",
-   "summary_en": "Adobe announced CX Enterprise capabilities on December 16 to observe personal AI-agent discovery, site interactions and transactions.",
-   "highlights": [
-    "Personal Agent Optimization顯示代理流量及尋找內容，Sites Optimizer找出任務阻力。",
-    "Commerce Business Agent讓商戶控制商品、價格及可授權操作，交易保留同意要求。"
-   ],
-   "highlights_en": [
-    "Personal Agent Optimization surfaces agent traffic and intent; Sites Optimizer identifies task friction.",
-    "Commerce Business Agent gives merchants product, pricing and action controls, retaining consent requirements."
-   ],
-   "why": "編輯推論：代理訪客可獨立觀察，改變電商漏斗診斷；品牌應先找出驗證及結帳阻力，再決定哪些代理可獲哪些商品與操作。",
-   "why_en": "Editorial inference: observable agent visits change funnel diagnosis. Identify verification and checkout friction before authorizing products and actions for agents.",
-   "next_step": "盤點代理訪客的搜尋與結帳路徑，向供應商確認帳戶可用功能及商品／價格控制。",
-   "next_step_en": "Map agent search and checkout paths and confirm account availability plus product and price controls.",
-   "detail": "品牌過往可能把代理與其他自動流量混在一起，新工具的重點是觀察任務而非只累計造訪。實際導入仍需確認識別方式與商戶允許的交易範圍，避免把顯示商品理解為同意自動成交。供應商的流量趨勢及相關轉換比較不等於工具帶來增量回報，預算應按可觀察任務與可驗證摩擦改善安排。",
-   "detail_en": "The mechanism focuses on agent tasks rather than visit totals alone. Confirm identification and authorized transaction scope: displaying a product is different from permitting a sale. Supplier traffic trends and conversion comparisons do not establish incremental return from the tools. Budget against observable tasks and verified reductions in friction.",
-   "source": "Adobe",
-   "url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
-   "time": "12月16日",
-   "section": "廣告平台 & 行銷科技",
-   "region": "國際",
-   "action": "影響生意",
-   "action_en": "Business Impact",
-   "source_kind": "official",
-   "editorial_slug": "adobe-agent-optimization"
-  },
-  {
-   "title": "Invoca Agent Studio加入模擬買家測試，代理須經發布才上線",
-   "title_en": "Invoca Agent Studio adds simulated-buyer tests with a publication gate",
-   "summary": "Invoca於12月15日更新Agent Studio，加入協助建立及測試電話、短訊與網頁名單代理的工具。",
-   "summary_en": "Invoca updated Agent Studio on December 15 with tools to build and test agents for calls, messages and web leads.",
-   "highlights": [
-    "Scout可建立代理草稿，一次可執行最多50次模擬對話。",
-    "語音角色及護欄可預先審閱，代理須由行銷人員發布才上線。"
-   ],
-   "highlights_en": [
-    "Scout creates agent drafts, with up to 50 simulated conversations in a test run.",
-    "Voice personas and guardrails can be reviewed before a marketer publishes the agent."
-   ],
-   "why": "編輯推論：名單代理可先接受模擬壓力測試，改變付費流量交付前驗收；團隊應把產品承諾及轉人工情境加入測試，再接真實名單。",
-   "why_en": "Editorial inference: simulated tests change acceptance before paid leads arrive. Include product promises and escalation cases before connecting real leads.",
-   "next_step": "建立缺貨、無法報價與客戶要求真人三種情境，檢查代理是否正確限制承諾。",
-   "next_step_en": "Test unavailable stock, unquotable prices and human-agent requests, checking limits on promises.",
-   "detail": "模擬測試讓團隊在接觸真實客戶前觀察代理回應，仍不能取代正式流量中的監察。語音與護欄設定亦需由負責品牌及產品資訊的人審閱，尤其涉及價格、服務範圍與轉交真人。最多模擬次數屬工具容量，不是已證明的轉換結果；試點應保留既有流程作比較，再決定是否擴大接入名單。",
-   "detail_en": "Simulation exposes behavior before real customer contact, while production monitoring remains necessary. Brand and product owners should review prices, service limits and escalation behavior. Test capacity is not a conversion result. Retain the existing process as a comparison before extending the pilot to more leads.",
-   "source": "Invoca",
-   "url": "https://www.invoca.com/press-release/invoca-empowers-marketers-to-build-lead-converting-ai-agents-that-win-the-speed-to-lead-race",
-   "time": "12月15日",
-   "section": "廣告平台 & 行銷科技",
-   "region": "國際",
-   "action": "可即用",
-   "action_en": "Ready to Use",
-   "source_kind": "official",
-   "editorial_slug": "invoca-agent-studio"
-  },
-  {
-   "title": "Salesforce in Claude正式提供，擴展至行銷、營收與商務技能",
-   "title_en": "Salesforce in Claude reaches GA across marketing, revenue and commerce",
-   "summary": "Salesforce於12月15日宣布其Claude插件正式提供，從銷售擴展至行銷、營收及商務團隊。",
-   "summary_en": "Salesforce announced general availability of its Claude plugin on December 15, expanding beyond sales into marketing, revenue and commerce.",
-   "highlights": [
-    "活動、報價及B2B採購技能沿用Salesforce權限與業務規則。",
-    "須Claude Team或Enterprise及相應Salesforce產品授權；Agent Tracing仍為beta。"
-   ],
-   "highlights_en": [
-    "Campaign, quoting and B2B buying skills follow Salesforce permissions and business rules.",
-    "Claude Team or Enterprise plus relevant Salesforce licenses are required; Agent Tracing remains beta."
-   ],
-   "why": "編輯推論：CRM寫入可在Claude完成，改變活動與報價交接；營運主管應按技能逐項核對產品授權及負責人，再擴大代理權限。",
-   "why_en": "Editorial inference: CRM writes inside Claude change campaign and quote handoffs. Check licenses and ownership per skill before extending authority.",
-   "next_step": "先用一個測試活動驗證既有權限、代理身份與改動批准，確認追蹤beta可見範圍。",
-   "next_step_en": "Validate permissions, agent identity and change approval on a test campaign, checking tracing-beta visibility.",
-   "detail": "正式提供及新增業務技能是這次公告的進展，不能與其他AI平台合作視為同一個入口。行銷與商務操作涉及不同產品授權及既有規則，連接成功仍不足以確認所有功能可用。團隊宜先列出誰能建立受眾、修改活動或批准價格，並保留改動紀錄，再按可見的實際功能安排跨部門交付。",
-   "detail_en": "General availability and expanded skills are the new developments, distinct from partnerships with other AI platforms. Different business operations require relevant product licenses and existing rules. Connection alone does not establish full access. Define who may create audiences, modify campaigns or approve prices, retaining records before cross-team rollout.",
-   "source": "Salesforce",
-   "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
-   "time": "12月15日",
-   "section": "廣告平台 & 行銷科技",
-   "region": "國際",
-   "action": "影響生意",
-   "action_en": "Business Impact",
-   "source_kind": "official",
-   "editorial_slug": "salesforce-claude-ga"
-  },
-  {
-   "title": "Marketing Cloud擴展AI探索與研究，Campaign Agent正式提供",
-   "title_en": "Marketing Cloud expands AI discovery and research with Campaign Agent GA",
-   "summary": "Salesforce於12月16日擴展Marketing Cloud組合，加入AI品牌探索、客戶研究及按目標運作的活動代理。",
-   "summary_en": "Salesforce expanded its Marketing Cloud portfolio on December 16 across AI brand discovery, customer research and goal-driven campaigns.",
-   "highlights": [
-    "Palmata及Listen Labs已提供，Campaign Agent在Marketing Cloud Next正式提供。",
-    "ChatGPT插件的15項行銷技能仍為beta，其他連接及細分能力部分屬規劃。"
-   ],
-   "highlights_en": [
-    "Palmata and Listen Labs are available; Campaign Agent is GA in Marketing Cloud Next.",
-    "The ChatGPT plugin's 15 marketing skills remain beta, with some connectors and segmentation features still planned."
-   ],
-   "why": "編輯推論：AI探索、研究與活動執行進入同一組合，改變採購邊界；CMO應分清現有可用流程與路線圖，先確認要解決哪個決策缺口。",
-   "why_en": "Editorial inference: discovery, research and execution in one portfolio change procurement boundaries. Identify the decision gap and separate available workflows from roadmap.",
-   "next_step": "把AI品牌觀測、客戶訪問及活動執行列成三項需求，逐項核對授權、輸入資料及開放階段。",
-   "next_step_en": "Separate brand observation, customer interviews and campaign execution requirements, then check licenses, inputs and release stage.",
-   "detail": "組合擴展並不表示每項功能有相同推出時間或都在現有合約內。品牌觀測與客戶研究產生的訊號，亦不能直接當成活動帶來的增量收入。團隊可先選一個明確問題比較新舊流程，確認資料如何進入活動決策，再考慮擴大採購；公告中的個別客戶成效未構成對其他公司的回報保證。",
-   "detail_en": "Portfolio expansion does not give every feature the same release date or contract entitlement. Brand observations and research signals are not incremental campaign revenue. Compare old and new workflows on a defined question, tracing inputs into campaign decisions before expanding procurement. Individual supplier case results do not guarantee returns elsewhere.",
-   "source": "Salesforce",
-   "url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
-   "time": "12月16日",
-   "section": "廣告平台 & 行銷科技",
-   "region": "國際",
-   "action": "影響生意",
-   "action_en": "Business Impact",
-   "source_kind": "official",
-   "editorial_slug": "salesforce-marketing-cloud"
-  },
-  {
-   "title": "Muse Image 2與Video 2同時推出，30秒片段可延伸與拼接",
-   "title_en": "Muse Image 2 and Video 2 launch with extendable 30-second clips",
-   "summary": "Meta於12月16日公布Muse Image 2與Video 2，整合圖像編輯及同步音訊影片生成。",
-   "summary_en": "Meta announced Muse Image 2 and Video 2 on December 16 for image editing and synchronized-audio video generation.",
-   "highlights": [
-    "Video 2單段最長30秒，可延伸片段或以多場景組成較長故事。",
-    "可用參考圖或影片及指定時間點修改；開發入口為Meta Model API與Muse Code。"
-   ],
-   "highlights_en": [
-    "Video 2 supports clips up to 30 seconds, with extension and multi-scene assembly.",
-    "References and timestamp-specific edits are supported; developers use Meta Model API and Muse Code."
-   ],
-   "why": "編輯推論：參考素材與時間點修改改變廣告修片方式；製作人可先測同一產品跨鏡頭是否一致，再評估多場景版本成本。",
-   "why_en": "Editorial inference: references and timestamp edits change ad revisions. Test product continuity across shots before estimating multi-scene production costs.",
-   "next_step": "用一套已授權產品參考生成兩個鏡頭，檢查延伸後的標籤、聲音及外形。",
-   "next_step_en": "Generate two shots from licensed product references and inspect labels, audio and shape after extension.",
-   "detail": "單段生成、延伸及多場景拼接是不同製作步驟，不能只以最後成片長度判斷模型能力。Meta描述了多個應用入口，功能亦按產品分開；廣告團隊導入前應確認實際帳戶可見範圍。品牌外形與聲音一致性仍需逐鏡驗收，供應商展示的敘事作品不代表所有商品包裝或中文字都能準確保留。",
-   "detail_en": "Single-clip generation, extension and scene assembly are distinct steps. Final runtime alone does not describe model limits. App features also differ, so advertisers should confirm account access. Product shape, voice and labels require shot-level review; supplier narrative examples do not establish reliable preservation of every package or Chinese character.",
-   "source": "Meta",
-   "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-   "time": "12月16日",
-   "section": "創意生產工具",
-   "region": "國際",
-   "action": "可即用",
-   "action_en": "Ready to Use",
-   "source_kind": "official",
-   "editorial_slug": "muse-imagevideo2"
-  },
-  {
-   "title": "Lyria 4加入分軌及旋律保留修詞，配樂可局部改寫",
-   "title_en": "Lyria 4 adds stem and melody-preserving lyric edits for targeted revisions",
-   "summary": "Google於12月15日在Flow Music推出Lyria 4，支援音訊參考及不重做全曲的局部修改。",
-   "summary_en": "Google released Lyria 4 in Flow Music on December 15, adding audio references and targeted revisions without rebuilding a whole track.",
-   "highlights": [
-    "可隔離或替換樂器與人聲分軌，改寫特定歌詞或段落。",
-    "輸出帶SynthID音訊水印；人聲上載可用範圍按地區而異。"
-   ],
-   "highlights_en": [
-    "Users can isolate or replace instrument and vocal stems and revise lyrics or sections.",
-    "Outputs carry SynthID audio watermarks; vocal-upload availability varies by region."
-   ],
-   "why": "編輯推論：局部配樂修訂減少全曲重做的需要，改變多市場版本交接；音樂製作人應先驗證品牌發音及原旋律保留程度。",
-   "why_en": "Editorial inference: targeted music edits change regional-version handoffs. Validate brand pronunciation and melody preservation before adopting the workflow.",
-   "next_step": "用已獲授權旋律測一段不同語言歌詞，檢查發音、節奏及分軌匯出需求。",
-   "next_step_en": "Test alternate-language lyrics on a licensed melody, checking pronunciation, rhythm and stem-delivery needs.",
-   "detail": "分軌與局部修改提供更細的創作控制，並不等於可以任意使用第三方歌曲或人聲。廣告製作宜先確認參考錄音及旋律的使用權，再檢查生成段落是否符合品牌語氣與市場用語。音訊水印有助標示來源，仍不能取代授權及品質驗收；人聲上載亦須依實際地區與帳戶所開放功能安排。",
-   "detail_en": "Stem and section edits provide finer control without permission to reuse arbitrary recordings or voices. Confirm reference rights and inspect market language, pronunciation and tone. Watermarking supports provenance rather than replacing rights checks or quality acceptance. Plan vocal uploads around the features actually available to the account and region.",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
-   "time": "12月15日",
-   "section": "創意生產工具",
-   "region": "國際",
-   "action": "可即用",
-   "action_en": "Ready to Use",
-   "source_kind": "official",
-   "editorial_slug": "lyria4"
-  },
-  {
-   "title": "Google Flow代理預覽可組裝60秒多鏡頭影片，生成仍扣點數",
-   "title_en": "Google Flow agent preview assembles 60-second videos while media still uses credits",
-   "summary": "Google於12月15日開放重設Flow代理的早期體驗，在同一對話規劃、生成及修改多鏡頭影片。",
-   "summary_en": "Google opened early access to its redesigned Flow agent on December 15 for planning, generating and revising multi-shot videos in one conversation.",
-   "highlights": [
-    "成片最長60秒，可局部換鏡、修改文字及旁白時間。",
-    "限合資格18歲以上Ultra桌面用戶；預覽規劃不額外收費，生成素材仍用標準點數。"
-   ],
-   "highlights_en": [
-    "Assembled videos reach 60 seconds, with targeted shot, title and narration changes.",
-    "Eligible adult Ultra desktop users get preview access; planning has no extra charge while media uses standard credits."
-   ],
-   "why": "編輯推論：分鏡到剪輯留在同一對話，改變產品短片製作交接；團隊應先驗證局部修改與點數成本，再估算正式版本預算。",
-   "why_en": "Editorial inference: a continuous shot-to-edit conversation changes production handoffs. Validate targeted changes and credit costs before budgeting final versions.",
-   "next_step": "以已批准分鏡測一條多鏡頭短片，記錄每次換鏡與改旁白是否重生其他素材及扣點。",
-   "next_step_en": "Test an approved storyboard and record whether shot or narration edits regenerate other assets and consume credits.",
-   "detail": "代理處理的是整個製作專案，單段影片能力與最後成片長度需要分開理解。品牌標誌、旁白與鏡頭可分別修訂，團隊仍須檢查修改是否影響其他片段。預覽期間的規劃費用與實際生成素材費用亦不同；先記錄重做次數和點數，再判斷這條流程是否適合現有短片交付及客戶審批方式。",
-   "detail_en": "Project-level orchestration differs from single-clip generation. Inspect whether revisions to logos, narration or shots affect other parts of the edit. Preview planning costs and media-generation costs also differ. Record reruns and credits before deciding whether the workflow suits existing short-video delivery and client approvals.",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "time": "12月15日",
-   "section": "創意生產工具",
-   "region": "國際",
-   "action": "要留意",
-   "action_en": "Watch",
-   "source_kind": "official",
-   "editorial_slug": "google-flow"
-  }
- ],
- "edition_type": "weekly",
- "coverage_start": "2026-12-14",
- "coverage_end": "2026-12-20",
- "headline": "判斷模型分工。\n代理走進活動與創意流程。",
- "headline_en": "Decision models specialize.\nAgents connect campaigns and creative.",
- "standfirst": "星期一週報 · 覆蓋2026年12月14日至20日。15則完整新聞，保留原始來源日期與開放階段。",
- "standfirst_en": "Monday weekly briefing · Covering December 14–20, 2026. 15 complete stories with original source dates and release stages.",
- "weekly_takeaways": [
-  {
-   "title": "推論一：分類判斷與長文生成開始分工",
-   "title_en": "Inference 1: classification separates from prose generation",
-   "body": "Gemini Decision與Nemotron把固定問題變成機率輸出，DeepSeek改變工具等待方式。共同影響是流程不必每步都生成長文；團隊應按錯判、延遲及輸入費用設計路由。",
-   "body_en": "Gemini Decision and Nemotron score fixed choices while DeepSeek changes tool waiting. Not every step needs long prose. Design routing around errors, latency and input costs.",
-   "story_slugs": [
-    "gemini-decision2",
-    "nemotron-decision",
-    "deepseek1214"
-   ]
-  },
-  {
-   "title": "推論二：身份登入與操作授權要分開",
-   "title_en": "Inference 2: identity and action authorization stay separate",
-   "body": "Claude登入簡化帳戶入口，Salesforce把CRM操作帶到Claude，Adobe讓商戶設定代理交易範圍。連接成功不等於全部可執行；導入須逐項界定身份、授權及寫入責任。",
-   "body_en": "Claude simplifies login, Salesforce brings CRM actions into Claude, and Adobe adds merchant-controlled commerce. Connectivity does not establish unrestricted execution. Define identity, licensing and write ownership separately.",
-   "story_slugs": [
-    "sign-in-claude",
-    "salesforce-claude-ga",
-    "adobe-agent-optimization"
-   ]
-  },
-  {
-   "title": "推論三：創意工具要在修訂流程驗收",
-   "title_en": "Inference 3: creative tools need revision-level acceptance",
-   "body": "Muse提供延伸與時間點修改，Flow串連多鏡頭，Lyria支援局部音樂修訂。共同機制是減少重做整件作品；製作預算仍應按品牌保留程度、重做次數、點數及參考授權估算。",
-   "body_en": "Muse extends clips, Flow orchestrates shots and Lyria revises music sections. The common mechanism is targeted revision. Budget against brand preservation, reruns, credits and reference rights.",
-   "story_slugs": [
-    "muse-imagevideo2",
-    "google-flow",
-    "lyria4"
-   ]
-  }
- ]
+  "site_title": "AI・行銷情報",
+  "site_title_en": "AI Marketing Daily",
+  "site_tagline": "WEEKLY AI MARKETING INTELLIGENCE",
+  "site_url": "https://carriehw.github.io/ai-marketing-daily/",
+  "date": "2026-12-28",
+  "date_display": "2026年12月28日",
+  "date_display_en": "28 December 2026",
+  "sources_note": "逐篇原始公告或直接報道及第二輪覆核；公司聲稱保留歸因，未宣稱獨立人手批准或產品實測。",
+  "sources_note_en": "Original announcements or direct reporting, separately reopened for a factual challenge. Company claims remain attributed; no independent human approval or product trial is claimed.",
+  "thesis": "權重、API與產品入口分開評估；把成本、授權及審批放進行銷製作驗收。",
+  "thesis_en": "Evaluate weights, APIs and product access separately; include costs, permissions and approvals in production acceptance.",
+  "thesis_note": "以下三項跨新聞判讀屬編輯推論，不計入15則已核實新聞。",
+  "thesis_note_en": "These three cross-story editorial inferences do not count toward the 15 verified stories.",
+  "sections": [
+    "AI 大模型 & 市場動態",
+    "廣告平台 & 行銷科技",
+    "創意生產工具",
+    "行業影響 & 品牌案例",
+    "即學技巧 & 玩法"
+  ],
+  "sections_en": [
+    "AI Models & Market Moves",
+    "Ad Platforms & MarTech",
+    "Creative Production Tools",
+    "Industry Impact & Brand Cases",
+    "Tips, Tactics & Tools"
+  ],
+  "items": [
+    {
+      "title": "Claude兩款5.6模型沿用token價格，API推理改為常開",
+      "title_en": "Claude 5.6 models retain token prices and require thinking",
+      "summary": "Anthropic於12月21日推出Opus 5.6與Sonnet 5.6，Sonnet成為Free預設模型。",
+      "summary_en": "Anthropic launched Opus 5.6 and Sonnet 5.6 on December 21; Sonnet becomes the Free default.",
+      "highlights": [
+        "API每百萬輸入／輸出token，Opus為4／20美元，Sonnet為2／10美元。",
+        "兩者推理常開，要求關閉推理的API請求會報錯。"
+      ],
+      "highlights_en": [
+        "Per million input/output tokens: Opus $4/$20; Sonnet $2/$10.",
+        "Thinking is always on; API requests disabling it fail."
+      ],
+      "why": "編輯推論：推理設定改變，會直接影響文案批次與報告整合；升級前須修改關閉推理的請求並重新量度成本。",
+      "why_en": "Editorial inference: changed thinking settings affect copy batches and reporting integrations. Update requests and remeasure costs.",
+      "next_step": "重跑一組文案批次，檢查effort、max_tokens、錯誤處理及實際帳單。",
+      "next_step_en": "Replay a copy batch, checking effort, max_tokens, errors and billing.",
+      "detail": "模型單價沿用，不能推論每個行銷任務的總成本不變。接入團隊應保存舊版本輸出，檢查同一批文案的完成率、延遲及輸出長度，再決定切換範圍。先修正與推理常開不相容的設定，亦要確認失敗請求是否被妥善記錄，避免自動化把空白結果送往下一個製作步驟。供應商展示不等於本地實測。",
+      "detail_en": "Stable token prices do not establish stable task costs. Compare saved copy outputs, latency and length before switching. Record failed requests so empty results cannot silently enter production. Supplier demonstrations do not substitute for your own acceptance checks.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "time": "12月21日",
+      "section": "AI 大模型 & 市場動態",
+      "region": "國際",
+      "action": "可即用",
+      "action_en": "Ready to Use",
+      "source_kind": "official",
+      "editorial_slug": "opus-sonnet56"
+    },
+    {
+      "title": "Voxtral 3.1加入粵語轉錄，四款音訊模型仍為預覽",
+      "title_en": "Voxtral 3.1 adds Cantonese transcription in public preview",
+      "summary": "Mistral於12月21日推出Voxtral 3.1四款音訊模型，在API及AI Studio公開預覽。",
+      "summary_en": "Mistral introduced four Voxtral 3.1 audio models on December 21 in public preview on API and AI Studio.",
+      "highlights": [
+        "語音轉文字加入粵語；離線Mini與Small轉錄涵蓋54種語言。",
+        "Mini TTS涵蓋39種語言；語音合成與轉錄的計費單位不同。"
+      ],
+      "highlights_en": [
+        "Speech-to-text adds Cantonese; offline Mini and Small transcription cover 54 languages.",
+        "Mini TTS covers 39 languages; synthesis and transcription use different billing units."
+      ],
+      "why": "編輯推論：粵語轉錄增加香港訪談整理選項；研究團隊應以夾雜英語、專名及說話者分段的準確度作採用決定。",
+      "why_en": "Editorial inference: Cantonese transcription adds an interview-processing option. Evaluate code-switching, names and speaker segmentation.",
+      "next_step": "以已取得同意的粵語訪談測試專名、轉錄遺漏及說話者標記。",
+      "next_step_en": "Test consented Cantonese interviews for names, omissions and speaker labels.",
+      "detail": "訪談紀錄的價值取決於意思與說話者是否保留，而非只看支援語言數。香港團隊可先用有英文品牌名及多人輪流發言的片段，逐句核對原聲與轉錄。語音合成和語音轉文字屬不同工作，不能把兩者的語言覆蓋、價格或延遲數字混用。公開預覽亦應保留在採購與交付文件中，避免客戶誤會已達固定服務保證。",
+      "detail_en": "Interview value depends on preserved meaning and speaker identity. Compare audio with transcripts containing English brand names and multiple speakers. Keep synthesis and transcription coverage, rates and latency separate, and retain public-preview status in delivery expectations.",
+      "source": "Mistral AI",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+      "time": "12月21日",
+      "section": "AI 大模型 & 市場動態",
+      "region": "國際",
+      "action": "可即用",
+      "action_en": "Ready to Use",
+      "source_kind": "official",
+      "editorial_slug": "voxtral31"
+    },
+    {
+      "title": "Kimi K3.2 Flash進入產品，API與權重仍待開放",
+      "title_en": "Kimi K3.2 Flash reaches products; API and weights remain forthcoming",
+      "summary": "Moonshot於12月22日推出Kimi K3.2 Flash，支援1M上下文及原生圖片、影片輸入。",
+      "summary_en": "Moonshot introduced Kimi K3.2 Flash on December 22 with 1M context and native image/video input.",
+      "highlights": [
+        "Kimi網頁、應用、Work及Code提供此模型，首次推出可需12小時。",
+        "公告指API及開放權重將稍後推出，K3.1 Pro仍較適合更高難度任務。"
+      ],
+      "highlights_en": [
+        "It reaches Kimi web, app, Work and Code; initial rollout may take 12 hours.",
+        "API and weights are forthcoming; K3.1 Pro remains stronger on demanding tasks."
+      ],
+      "why": "編輯推論：較小模型提供影片理解選項，影響教學片素材分析分工；製作團隊可先在產品端評估，API自動化須等正式開放。",
+      "why_en": "Editorial inference: a smaller multimodal model changes tutorial-footage triage. Evaluate the product before planning API automation.",
+      "next_step": "抽取一段已授權教學片，比對鏡頭描述與遺漏，再決定Flash與Pro分工。",
+      "next_step_en": "Compare shot descriptions and omissions on a licensed tutorial clip.",
+      "detail": "影片素材通常包含畫面、字幕及操作次序，適合拆成可逐項驗收的理解任務。評估時應用相同片段和問題比較結果，記錄遺漏鏡頭及過度延伸的解釋。不要把已公告的未來API價格當作已可購買的服務，亦不宜直接把產品中的使用體驗換算成接入成本；權重及API仍須按實際開放狀態另作採購決定。",
+      "detail_en": "Use identical footage and questions to compare omissions and over-explanation. Product access does not establish API availability or integration economics. Treat the announced API and weight release as forthcoming when deciding procurement.",
+      "source": "Moonshot AI",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "time": "12月22日",
+      "section": "AI 大模型 & 市場動態",
+      "region": "中國",
+      "action": "可即用",
+      "action_en": "Ready to Use",
+      "source_kind": "official",
+      "editorial_slug": "kimi-flash"
+    },
+    {
+      "title": "Ling-3.3-flash開放權重，以程式碼處理互動設計",
+      "title_en": "Ling-3.3-flash opens weights for code-driven interactive design",
+      "summary": "Ant Ling於12月26日發布Ling-3.3-flash，提供原生1M-token上下文及可下載權重。",
+      "summary_en": "Ant Ling released Ling-3.3-flash on December 26 with native 1M-token context and downloadable weights.",
+      "highlights": [
+        "官方指約560B總參數，每token啟用25B。",
+        "展示包括互動3D、動畫及可編輯海報；示範機制不代表客戶成效。"
+      ],
+      "highlights_en": [
+        "The vendor specifies about 560B total and 25B active parameters per token.",
+        "Demonstrations include interactive 3D, animation and editable posters; these do not establish customer outcomes."
+      ],
+      "why": "編輯推論：模型可輸出互動場景程式碼，會改變活動原型交付；設計團隊應以可編輯性及品牌元素保留度驗收。",
+      "why_en": "Editorial inference: code-based scenes change campaign prototyping. Assess editability and preservation of brand elements.",
+      "next_step": "用同一品牌版式製作互動原型，檢查文字、版面與後續修改。",
+      "next_step_en": "Check text, layout and subsequent edits on one brand-layout prototype.",
+      "detail": "互動原型需要連同程式碼與素材一起交付，不能只以示範影片判斷是否可用。行銷製作可先選擇已批准的版式，要求保留字體層級、標誌比例及互動狀態，再讓另一位製作同事嘗試修改。這是建議驗收方法，並非本刊已完成測試；官方的吞吐量評測亦不能直接推算活動上線速度或人力節省。",
+      "detail_en": "Deliver code and assets with the prototype. Ask a production colleague to revise typography, logo proportions and interaction states. This is a proposed acceptance method, not a trial performed for this report; supplier throughput figures do not establish campaign savings.",
+      "source": "Ant Ling",
+      "url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+      "time": "12月26日",
+      "section": "AI 大模型 & 市場動態",
+      "region": "中國",
+      "action": "可即用",
+      "action_en": "Ready to Use",
+      "source_kind": "official",
+      "editorial_slug": "ling33"
+    },
+    {
+      "title": "GLM-5.4權重可下載，自建部署須核對授權",
+      "title_en": "GLM-5.4 weights become downloadable with license conditions",
+      "summary": "Z.ai於12月23日上載GLM-5.4權重；這是部署方式的新進展，並非模型首次發布。",
+      "summary_en": "Z.ai uploaded GLM-5.4 weights on December 23, a new deployment milestone rather than its first model release.",
+      "highlights": [
+        "模型卡列出SGLang、vLLM、TokenSpeed及Transformers部署框架。",
+        "授權對符合條件的大型模型即服務業務設Z.ai安全審查要求。"
+      ],
+      "highlights_en": [
+        "The card lists SGLang, vLLM, TokenSpeed and Transformers deployment frameworks.",
+        "The license requires Z.ai security review for qualifying large model-as-a-service businesses."
+      ],
+      "why": "編輯推論：權重開放增加自建行銷資料處理的選擇；採購須比較基建與授權條件，再決定沿用託管服務或自建。",
+      "why_en": "Editorial inference: downloadable weights add a self-hosting option. Compare infrastructure and license conditions with hosted service.",
+      "next_step": "先由技術與採購團隊核對框架版本、硬件預算及實際業務授權分類。",
+      "next_step_en": "Review framework versions, hardware budgets and business classification before deployment.",
+      "detail": "權重可下載只是自建評估的起點，不能把模型卡列出的框架等同所有穩定版本即插即用。對處理品牌素材或客戶資料的團隊，應把運算容量、維護責任及資料存取控制放入同一預算。授權條款須按自身業務逐項閱讀；一般內嵌功能與向第三方提供模型控制權的服務有區分，不宜用一句免費商用概括。",
+      "detail_en": "Downloads begin an evaluation; listed frameworks do not establish compatibility with every stable version. Budget capacity, maintenance and data access together. Read the license for the actual business: embedded features and third-party model control are distinguished, so avoid blanket commercial-use assurances.",
+      "source": "Z.ai",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "time": "12月23日",
+      "section": "AI 大模型 & 市場動態",
+      "region": "中國",
+      "action": "要留意",
+      "action_en": "Watch",
+      "source_kind": "official",
+      "editorial_slug": "glm54-weights",
+      "verification_url": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE"
+    },
+    {
+      "title": "Hy4.1 flash開放權重，支援圖片與長上下文",
+      "title_en": "Hy4.1 flash opens weights with vision and long context",
+      "summary": "Tencent在12月24日公開的Hy4.1 flash程式碼庫提供原版及INT4權重連結。",
+      "summary_en": "Tencent's December 24 Hy4.1 flash repository provides original and INT4 weight links.",
+      "highlights": [
+        "模型卡列約220B總參數、每token約12B活躍參數及1M上下文。",
+        "支援文字與圖片輸入、文字輸出，採用Tencent Hy License。"
+      ],
+      "highlights_en": [
+        "The card specifies about 220B total and 12B active parameters per token, with 1M context.",
+        "It accepts text/images, generates text and uses the Tencent Hy License."
+      ],
+      "why": "編輯推論：開放權重增加內部素材分類的自建選項；技術團隊須按圖片處理、部署容量及授權條件決定是否評估。",
+      "why_en": "Editorial inference: weights add a self-hosted asset-classification option. Assess image handling, capacity and licensing.",
+      "next_step": "先核對官方部署容器及授權，再用少量已授權圖片建立分類驗收集。",
+      "next_step_en": "Check official serving images and license before building a small licensed-image evaluation set.",
+      "detail": "模型參數與上下文容量不能單獨證明素材分類適用。對品牌素材庫，評估集應包含相似包裝、細小標誌及多語文字，逐項記錄錯誤。自建亦需要確認部署版本與維護責任，不能把權重下載等同所有託管API已經提供。這是採用評估方向，並非已完成的產品試用或對特定硬件成本的承諾。",
+      "detail_en": "Parameters and context do not establish classification suitability. Include similar packaging, small logos and multilingual text in an evaluation set. Check serving versions and maintenance ownership. Downloadable weights do not establish hosted API availability or hardware economics.",
+      "source": "Tencent Hy",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "time": "12月24日",
+      "section": "AI 大模型 & 市場動態",
+      "region": "中國",
+      "action": "要留意",
+      "action_en": "Watch",
+      "source_kind": "official",
+      "editorial_slug": "hy41",
+      "verification_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+    },
+    {
+      "title": "香港AI管治工作組納入未成年社交媒體風險審視",
+      "title_en": "Hong Kong AI governance group reviews minors' social-media risks",
+      "summary": "香港政府12月23日公布，跨部門工作組改稱AI法律與管治工作組。",
+      "summary_en": "Hong Kong announced on December 23 that its interdepartmental group was renamed to cover AI law and governance.",
+      "highlights": [
+        "新設未成年人士使用社交媒體專責小組舉行首次會議。",
+        "將研究包括AI互動的風險及可能措施，並非已通過新的使用限制。"
+      ],
+      "highlights_en": [
+        "A new task force on minors' social-media use held its first meeting.",
+        "It will study AI interactions and possible measures; no new use restriction was enacted."
+      ],
+      "why": "編輯推論：社交媒體與AI互動一併進入政策研究，會影響面向青少年的活動設計；品牌須盤點聊天互動及年齡相關資料流程。",
+      "why_en": "Editorial inference: studying AI alongside social media affects youth campaigns. Map chatbot interactions and age-related data flows.",
+      "next_step": "整理青少年活動的AI互動、年齡設定及資料收集清單，留意正式措施。",
+      "next_step_en": "Inventory campaign AI interactions, age settings and data collection; monitor formal measures.",
+      "detail": "這是政策工作及風險研究的進展，不能寫成香港已實施新的社交媒體年齡門檻。與未成年受眾互動的品牌，可先盤點活動中的聊天入口、個人化內容及資料流向，確認哪些流程需要按日後正式方案調整。盤點是編輯建議，不代表政府已要求使用某種驗證工具；實際合規決定仍須對照最終公布的規則。",
+      "detail_en": "This is policy development, not a newly enacted social-media age threshold. Brands can map chat entry points, personalized content and data flows for later assessment. The inventory is editorial advice, not a government mandate for a particular verification product.",
+      "source": "news.gov.hk",
+      "url": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539.html?type=ticker",
+      "time": "12月23日",
+      "section": "AI 大模型 & 市場動態",
+      "region": "香港",
+      "action": "要留意",
+      "action_en": "Watch",
+      "source_kind": "official",
+      "editorial_slug": "hk-ai-governance"
+    },
+    {
+      "title": "Oktopost把部落格轉成社交帖文，預設保留人手審批",
+      "title_en": "Oktopost agents turn blogs into social content with approval by default",
+      "summary": "Oktopost於12月22日向全部客戶推出Blog to Post與Blog to Story兩款預先建好的AI代理。",
+      "summary_en": "Oktopost launched Blog to Post and Blog to Story agents for all its customers on December 22.",
+      "highlights": [
+        "前者按社交帳戶產生帖文；後者為員工倡議產生每平台1至5段建議訊息。",
+        "人手審批預設開啟，可為受信任來源另設自動發布，並保留活動紀錄。"
+      ],
+      "highlights_en": [
+        "One adapts posts to profiles; the other suggests 1–5 messages per network for employee advocacy.",
+        "Human approval is on by default; trusted-source autopublishing is configurable, with activity logs."
+      ],
+      "why": "編輯推論：新文章可同時啟動品牌與員工內容流程，影響分發責任；社交團隊應先設定來源、活動歸屬及審批人。",
+      "why_en": "Editorial inference: articles can trigger corporate and employee workflows. Define sources, campaign assignment and approvers.",
+      "next_step": "選一個已批准部落格來源，保留審批並核對帖文歸因與活動標籤。",
+      "next_step_en": "Test one approved blog source with approval enabled, checking attribution and campaign tags.",
+      "detail": "同一內容流進入品牌帳戶與員工倡議，容易產生重複訊息或不一致的歸因。導入時可先以一篇文章檢查各帳戶版本，確認連結、活動標籤及審批責任，才考慮可信來源的自動發布設定。員工是否分享仍由本人控制；功能可用及公司引述不能代替實際觸及、商機或收入成效的驗證。",
+      "detail_en": "Check each profile's version for duplicate messaging, attribution, links and campaign tags before enabling trusted-source autopublishing. Employees retain sharing control. Availability and company testimonials do not establish reach, pipeline or revenue gains.",
+      "source": "Oktopost",
+      "url": "https://www.oktopost.com/press/oktopost-launches-ai-agents-for-b2b-marketing-teams/",
+      "time": "12月22日",
+      "section": "廣告平台 & 行銷科技",
+      "region": "國際",
+      "action": "可即用",
+      "action_en": "Ready to Use",
+      "source_kind": "official",
+      "editorial_slug": "oktopost"
+    },
+    {
+      "title": "ContactPigeon把圖片生成與修改加入電郵製作流程",
+      "title_en": "ContactPigeon adds image generation and editing to email production",
+      "summary": "ContactPigeon於12月24日推出Menura AI Image Artist，在平台內加入對話式圖片生成與修改。",
+      "summary_en": "ContactPigeon introduced conversational image generation and editing with Menura AI Image Artist on December 24.",
+      "highlights": [
+        "可從文字建立新圖、修改既有圖片或把兩張圖片合成。",
+        "入口包括首頁、素材庫及電郵編輯器，可繼續用對話調整。"
+      ],
+      "highlights_en": [
+        "It creates images, edits existing ones or combines two images.",
+        "It is accessible through the homepage, asset library and email editor, with conversational refinement."
+      ],
+      "why": "編輯推論：修圖入口移到電郵編輯器，改變促銷素材交接；團隊可在同一草稿檢查商品細節與文字留位，才批准發送。",
+      "why_en": "Editorial inference: in-editor image work changes email handoffs. Check product fidelity and text space within the draft.",
+      "next_step": "用一張已授權商品照測試背景替換與雙圖合成，逐項核對包裝及標誌。",
+      "next_step_en": "Check packaging and logos after background replacement and two-image compositing.",
+      "detail": "在活動編輯器內修圖，有助把版式與素材修改放在同一輪審閱。驗收仍應聚焦商品本身，尤其包裝文字、標誌比例及合成後的光影是否一致。這些檢查是採用建議，並非本刊已測試的結果。公告沒有提供獨立的電郵轉化率證據，亦不應把較少工具切換直接寫成已證實收入增長。",
+      "detail_en": "Review layout and imagery together, focusing on packaging text, logo proportions and composited lighting. These are proposed checks, not tests performed for this report. The announcement supplies no independent email-conversion evidence or demonstrated revenue gain.",
+      "source": "ContactPigeon",
+      "url": "https://blog.contactpigeon.com/menura-ai-image-artist/",
+      "time": "12月24日",
+      "section": "廣告平台 & 行銷科技",
+      "region": "國際",
+      "action": "可即用",
+      "action_en": "Ready to Use",
+      "source_kind": "official",
+      "editorial_slug": "image-artist"
+    },
+    {
+      "title": "ChatGPT dot可整理會議，先取得所有人同意",
+      "title_en": "ChatGPT dots add meeting notes with everyone's permission",
+      "summary": "OpenAI於12月22日把dot會議轉錄逐步提供予合資格Business及Enterprise的macOS用戶。",
+      "summary_en": "OpenAI began rolling out dot meeting transcription on December 22 to eligible Business and Enterprise macOS users.",
+      "highlights": [
+        "需所有人同意，透過電腦音訊工作，不以參加者身份加入會議。",
+        "停止錄音後，筆記及行動事項存於ChatGPT Space；Enterprise管理員須先啟用。"
+      ],
+      "highlights_en": [
+        "It requires everyone's permission and uses computer audio without joining as a participant.",
+        "Notes and actions are saved in ChatGPT Space after recording; Enterprise admins must enable access."
+      ],
+      "why": "編輯推論：客戶會議可接到後續交付草稿，改變簡報跟進流程；客戶團隊須先核對錄音同意、筆記權限與待辦負責人。",
+      "why_en": "Editorial inference: meeting follow-ups connect to delivery drafts. Check consent, note access and task ownership.",
+      "next_step": "在全體同意的內部演練核對決定、日期及待辦，再評估客戶會議用途。",
+      "next_step_en": "In a consented internal trial, verify decisions, dates and task owners before client use.",
+      "detail": "系統不以參加者出現，並不免除取得會議各方同意的需要。活動簡報常包含未定案選項，應把筆記與原先議程及已批准簡報核對，避免把討論中的方向當成已批准工作。後續草稿亦應經客戶負責人確認才交付；這是編輯建議的流程，並非本刊已用產品完成客戶會議或驗證轉錄準確度。",
+      "detail_en": "Absence from the participant list does not remove consent requirements. Check notes against the agenda and approved brief, separating tentative options from approved work. Have the account owner review follow-up drafts. This is a proposed workflow, not a client meeting or transcription test conducted for this report.",
+      "source": "OpenAI",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "time": "12月22日",
+      "section": "廣告平台 & 行銷科技",
+      "region": "國際",
+      "action": "可即用",
+      "action_en": "Ready to Use",
+      "source_kind": "official",
+      "editorial_slug": "dot-meetings"
+    },
+    {
+      "title": "Claude API可續接長回應，每次請求仍獨立計費",
+      "title_en": "Claude API resumes long responses with per-request billing",
+      "summary": "Anthropic於12月22日推出Resumable Messages beta，讓同一回應跨多次API請求完成。",
+      "summary_en": "Anthropic launched Resumable Messages beta on December 22, allowing one response across multiple API requests.",
+      "highlights": [
+        "達輸出上限、伺服器超時或pause_turn時，可回傳續接token。",
+        "SDK可限制續接次數；每次請求計費，先前輸出再計作輸入。"
+      ],
+      "highlights_en": [
+        "Output limits, server timeouts or pause_turn can return a resumption token.",
+        "SDKs can cap resumptions; every request is billed and prior output counts as input."
+      ],
+      "why": "編輯推論：長篇市場研究可續接而不必另起回應，會改變報告生成的重試流程；工程團隊須同時限制次數及預算。",
+      "why_en": "Editorial inference: long research reports gain a continuation path. Bound retries and budget together.",
+      "next_step": "用一份長報告草稿驗證續接、重複內容及總費用，設定最大續接次數。",
+      "next_step_en": "Check continuity, duplicated content and total billing on a long draft with capped resumptions.",
+      "detail": "長報告若在段落或工具呼叫中途停止，整合程式需要分辨真正完成與暫停。續接功能提供另一條處理路徑，不能因此假設每種停止都會取得token。測試時應保存完整內容區塊及請求紀錄，檢查重新組合後有沒有重複段落或缺失，再把每次續接的輸入與輸出費用合計，決定是否適合日常報告製作。",
+      "detail_en": "Distinguish completion from a pause and do not assume every stop supplies a token. Preserve blocks and request logs, check assembled reports for repetitions or gaps, and total input/output costs across resumptions before adopting the workflow.",
+      "source": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+      "time": "12月22日",
+      "section": "廣告平台 & 行銷科技",
+      "region": "國際",
+      "action": "可即用",
+      "action_en": "Ready to Use",
+      "source_kind": "official",
+      "editorial_slug": "resumable",
+      "verification_url": "https://platform.claude.com/docs/en/release-notes/overview"
+    },
+    {
+      "title": "Claude項目可互傳訊息，首次連接須批准",
+      "title_en": "Claude projects gain messaging with initial approval",
+      "summary": "Anthropic於12月22日在Pro、Max及Ultra推出項目互傳訊息beta。",
+      "summary_en": "Anthropic launched project-to-project messaging in beta on Pro, Max and Ultra on December 22.",
+      "highlights": [
+        "一個項目可向另一個用戶自有項目傳送問題或工作決定。",
+        "首次傳送可選批准一次或持續批准，亦可在項目設定關閉。"
+      ],
+      "highlights_en": [
+        "A project can send questions or decisions to another of the user's projects.",
+        "Initial sending offers one-time or standing permission; project settings can disable messaging."
+      ],
+      "why": "編輯推論：活動網站與Newsletter項目能直接交接決定，會改變跨製作流程的傳話方式；負責人應限定接收項目及持續授權。",
+      "why_en": "Editorial inference: website and newsletter projects can exchange decisions directly. Limit recipients and standing permissions.",
+      "next_step": "以測試項目傳一項已批准活動規格，先用單次批准檢查收件方與回覆。",
+      "next_step_en": "Send one approved campaign specification between test projects using one-time approval.",
+      "detail": "跨項目傳話可以減少重貼規格的步驟，亦可能把尚未批准的決定帶到另一份交付物。可先選擇明確的活動規格測試，要求訊息包含版本及來源，再檢查接收項目的理解。持續批准應按需要開啟；訊息功能不應與全面讀取另一項目的檔案、記憶或指示混為一談，兩者的資料範圍須分開確認。",
+      "detail_en": "Messages can also propagate unapproved decisions. Include version and source in a test specification and inspect the recipient's interpretation. Enable standing permission deliberately. Messaging and broad access to another project's files, memory and instructions are distinct scopes.",
+      "source": "Anthropic",
+      "url": "https://claude.com/changelog/projects-can-message-each-other",
+      "time": "12月22日",
+      "section": "廣告平台 & 行銷科技",
+      "region": "國際",
+      "action": "可即用",
+      "action_en": "Ready to Use",
+      "source_kind": "official",
+      "editorial_slug": "project-messages"
+    },
+    {
+      "title": "Picsart Firegoat同步生成短片與聲音，提供Turbo版本",
+      "title_en": "Picsart Firegoat generates short video with sound and a Turbo option",
+      "summary": "Picsart於12月23日推出Firegoat 1.0及Turbo，可生成5至15秒有聲短片。",
+      "summary_en": "Picsart launched Firegoat 1.0 and Turbo on December 23 for 5–15-second videos with sound.",
+      "highlights": [
+        "可使用文字、首尾畫面或圖片、影片及音訊參考。",
+        "公司指Turbo耗用較少點數；生成前操作畫面顯示費用。"
+      ],
+      "highlights_en": [
+        "Inputs include text, start/end frames and image, video or audio references.",
+        "Picsart says Turbo uses fewer credits; the interface shows costs before generation."
+      ],
+      "why": "編輯推論：聲畫一併生成，影響產品揭示短片的試稿方式；製作團隊應比較首尾畫面保留度、聲畫對齊與修改成本。",
+      "why_en": "Editorial inference: joint audiovisual generation changes product-reveal drafting. Compare frame fidelity, sync and revision costs.",
+      "next_step": "以已授權產品首尾畫面比對兩版本，保存生成點數與重做次數。",
+      "next_step_en": "Compare both versions on licensed product frames, recording credits and reruns.",
+      "detail": "產品揭示短片需要準確呈現包裝與最後定格，不能只看第一眼的動態效果。可以同一組首尾素材比較兩版本，再核對品牌文字、物件形狀及聲畫時間。官方不同頁面的最高解像度及參考檔案數量有差異，本稿不採用這些上限；實際製作前應按操作畫面選項與顯示點數確認，亦不把較低生成點數等同已證實廣告回報。",
+      "detail_en": "Inspect packaging, final frames, shapes and timing with identical inputs. Official pages differ on maximum resolution and reference counts, so this report excludes those limits. Confirm live settings and credits before production; fewer credits do not establish advertising returns.",
+      "source": "Picsart",
+      "url": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
+      "time": "12月23日",
+      "section": "創意生產工具",
+      "region": "國際",
+      "action": "可即用",
+      "action_en": "Ready to Use",
+      "source_kind": "official",
+      "editorial_slug": "firegoat",
+      "verification_url": "https://support.picsart.com/hc/en-us/articles/41747782611997-How-to-make-AI-videos-with-Firegoat-in-Picsart"
+    },
+    {
+      "title": "Claude 3D Builds把描述變成立體設計，仍屬beta",
+      "title_en": "Claude 3D Builds turns descriptions into 3D designs in beta",
+      "summary": "Anthropic於12月21日向Pro、Max及Ultra推出Claude 3D Builds beta。",
+      "summary_en": "Anthropic launched Claude 3D Builds beta on Pro, Max and Ultra on December 21.",
+      "highlights": [
+        "可從描述、照片、草圖或CAD檔案建立及修改3D設計。",
+        "可模擬並匯出製作檔案；承重或安全相關部件仍需實物測試。"
+      ],
+      "highlights_en": [
+        "It builds and edits designs from descriptions, photos, sketches or CAD files.",
+        "It offers simulation and fabrication exports; load-bearing or safety-related parts still need physical tests."
+      ],
+      "why": "編輯推論：活動道具可先做可修改原型，改變設計與製作商的交接；團隊應核對尺寸、組裝與修改後檔案，再安排製作。",
+      "why_en": "Editorial inference: editable prop prototypes change fabricator handoffs. Check dimensions, assembly and revised files.",
+      "next_step": "以非承重展示道具試作，請製作商核對尺寸及組裝文件。",
+      "next_step_en": "Ask a fabricator to check dimensions and assembly files for a non-load-bearing display prop.",
+      "detail": "立體預覽能協助溝通外觀，不能取代實物與製作條件的核對。活動道具團隊可先用明確尺寸的展示件，測試從草圖、修訂到匯出檔案的交接，再請製作商檢查材料與組裝方法。模擬及壓力測試只屬估算，不應把畫面中的通過結果當成安全證明；使用額度及修訂次數亦應納入製作預算。",
+      "detail_en": "A 3D preview aids discussion but does not establish fabrication safety. Test a dimensioned display prototype through revision and export, then obtain fabricator review of materials and assembly. Simulation is an estimate; include allowance consumption and revisions in budgeting.",
+      "source": "Anthropic",
+      "url": "https://claude.com/resources/articles/claude-3d-builds",
+      "time": "12月21日",
+      "section": "創意生產工具",
+      "region": "國際",
+      "action": "可即用",
+      "action_en": "Ready to Use",
+      "source_kind": "official",
+      "editorial_slug": "claude3d"
+    },
+    {
+      "title": "ChatGPT與Codex加入聲音生成，尚未提供API",
+      "title_en": "ChatGPT and Codex add sound generation without API access",
+      "summary": "OpenAI於12月23日宣布，Codex及ChatGPT Work加入文字指示的聲音生成。",
+      "summary_en": "OpenAI announced text-directed sound generation in Codex and ChatGPT Work on December 23.",
+      "highlights": [
+        "全球付費方案網頁及桌面提供；ChatGPT須啟用較高推理，並受額度限制。",
+        "可調整聲音時間及音量；不支援API、聲音克隆或音訊檔案輸入。"
+      ],
+      "highlights_en": [
+        "It covers paid plans globally on web/desktop; ChatGPT requires higher reasoning and usage limits apply.",
+        "Timing and volume are adjustable; API access, voice cloning and audio-file inputs are unsupported."
+      ],
+      "why": "編輯推論：原型可在製作環境內補環境聲，會改變動畫試片的聲音交接；團隊可先按時間點驗收，再決定正式後期需求。",
+      "why_en": "Editorial inference: in-project ambience changes animation sound handoffs. Validate cue timing before deciding final post-production needs.",
+      "next_step": "替自有動畫原型列出環境聲時間表，核對音量、提示時間及使用額度。",
+      "next_step_en": "Create a cue sheet for an owned animation prototype and check volume, timing and allowances.",
+      "detail": "在原型內加入環境聲，能讓客戶較早理解節奏，仍須把試片與正式交付規格分開。聲音驗收可按時間表檢查每個提示是否出現在正確畫面，並確認後續修改是否影響其他段落。此功能從文字建立新聲音，並非上載錄音的修復工具；需要API接入或既有聲軌處理的團隊，應保留原來的後期安排。",
+      "detail_en": "Use cue sheets to review sound against picture and inspect whether revisions disturb other segments. Prototype audio and final delivery specifications remain distinct. Text-based generation is not uploaded-recording repair, so retain existing post-production arrangements where API or track editing is required.",
+      "source": "OpenAI",
+      "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "time": "12月23日",
+      "section": "創意生產工具",
+      "region": "國際",
+      "action": "可即用",
+      "action_en": "Ready to Use",
+      "source_kind": "official",
+      "editorial_slug": "chatgpt-sound",
+      "verification_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    }
+  ],
+  "edition_type": "weekly",
+  "coverage_start": "2026-12-21",
+  "coverage_end": "2026-12-27",
+  "headline": "模型接入要重驗。\nAI串起內容交接。",
+  "headline_en": "Recheck model integrations.\nAI connects content handoffs.",
+  "standfirst": "星期一週報 · 覆蓋2026年12月21日至27日。15則完整新聞，保留原始日期、開放階段與授權限制。",
+  "standfirst_en": "Monday weekly briefing · Covering December 21–27, 2026. 15 complete stories with original dates, access stages and licensing limits.",
+  "weekly_takeaways": [
+    {
+      "title": "推論一：權重、API與產品上線是不同採購決定",
+      "title_en": "Inference 1: weights, APIs and products are separate procurement decisions",
+      "body": "GLM及Hy提供權重部署選擇，Kimi的API與權重仍待開放。團隊應按資料處理需求、維護容量與授權評估，不能把產品可用直接當成API可接入。",
+      "body_en": "GLM and Hy offer weight-deployment options while Kimi API access and weights remain forthcoming. Assess data needs, maintenance capacity and licenses; product availability does not establish API access.",
+      "story_slugs": [
+        "glm54-weights",
+        "hy41",
+        "kimi-flash"
+      ]
+    },
+    {
+      "title": "推論二：單價不變，整合與預算仍要重驗",
+      "title_en": "Inference 2: stable unit prices still require integration and budget checks",
+      "body": "Claude 5.6推理常開，Resumable Messages每次續接計費，兩者都會影響報告自動化的失敗處理與費用。應保存請求紀錄並按完整任務計算成本，不只比較單一token價格。",
+      "body_en": "Claude 5.6 requires thinking and Resumable Messages bills each continuation. Both affect reporting automation and budgets. Preserve request logs and compare complete task costs, not token prices alone.",
+      "story_slugs": [
+        "opus-sonnet56",
+        "resumable"
+      ]
+    },
+    {
+      "title": "推論三：AI進入交接點，審閱亦要跟進",
+      "title_en": "Inference 3: review must follow AI into workflow handoffs",
+      "body": "Oktopost把博客接到社交分發，Image Artist進入電郵編輯器，dot把會議轉成筆記。共同影響是內容在原工具內進入下一步；團隊應在來源、商品細節與待辦批准處設驗收。",
+      "body_en": "Oktopost connects blogs to distribution, Image Artist enters the email editor, and dots turn meetings into notes. Review source attribution, product details and task approval where content enters the next step.",
+      "story_slugs": [
+        "oktopost",
+        "image-artist",
+        "dot-meetings"
+      ]
+    }
+  ]
 }

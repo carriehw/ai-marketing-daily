@@ -1,0 +1,456 @@
+{
+  "edition_date": "2026-12-28",
+  "scope": "AI-assisted Simplified Chinese editorial localization review, not independent human proofreading or product testing",
+  "method": "Per-story Chinese/English fact and caveat parity reviewed; existing OpenCC and marketing glossary build produces Simplified Chinese, with per-story lexical and risk review notes. No independent human proofreader.",
+  "quality_policy": {
+    "mandatory_languages": [
+      "en",
+      "zh-Hant",
+      "zh-Hans"
+    ],
+    "no_added_factual_claims": true,
+    "keep_original_links_and_dates": true,
+    "do_not_erase_uncertainty": true,
+    "do_not_silently_translate_urls_or_identifiers": true,
+    "legacy_archives": "Original historic snapshots, not retrospectively re-factchecked",
+    "human_editorial_review": "No human approval claimed"
+  },
+  "items": [
+    {
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title_zh_hant": "Claude兩款5.6模型沿用token價格，API推理改為常開",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“推理常开、调用、批量文案”。保留美元与每百万输入/输出token的单位顺序；单价不变不能写成总任务成本不变，Free默认与付费方案区分。",
+      "simplified_copy": {
+        "title": "Claude两款5.6模型沿用token价格，API推理改为常开",
+        "summary": "Anthropic于12月21日推出Opus 5.6与Sonnet 5.6，Sonnet成为Free默认模型。",
+        "highlights": [
+          "API每百万输入／输出token，Opus为4／20美元，Sonnet为2／10美元。",
+          "两者推理常开，要求关闭推理的API请求会报错。"
+        ],
+        "why": "编辑推论：推理设置改变，会直接影响文案批次与报告整合；升级前须修改关闭推理的请求并重新衡量成本。",
+        "next_step": "重跑一组文案批次，检查effort、max_tokens、错误处理及实际账单。",
+        "detail": "模型单价沿用，不能推论每个营销任务的总成本不变。接入团队应保存旧版本输出，检查同一批文案的完成率、延迟及输出长度，再决定切换范围。先修正与推理常开不兼容的设置，亦要确认失败请求是否被妥善记录，避免自动化把空白结果送往下一个制作步骤。供应商展示不等于本地实测。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+      "reviewed_at_hkt": "2026-12-28T07:10:54.000+08:00"
+    },
+    {
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+      "title_zh_hant": "Voxtral 3.1加入粵語轉錄，四款音訊模型仍為預覽",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体保留“粤语、转录、公开预览”。54种属离线转录，不能扩大到实时46种或TTS39种；分钟与字符计费单位分开，不把语言支持写成实际识别准确率保证。",
+      "simplified_copy": {
+        "title": "Voxtral 3.1加入粤语转录，四款音频模型仍为预览",
+        "summary": "Mistral于12月21日推出Voxtral 3.1四款音频模型，在API及AI Studio公开预览。",
+        "highlights": [
+          "语音转文字加入粤语；离线Mini与Small转录涵盖54种语言。",
+          "Mini TTS涵盖39种语言；语音合成与转录的计费单位不同。"
+        ],
+        "why": "编辑推论：粤语转录增加香港访谈整理选项；研究团队应以夹杂英语、专名及说话者分段的准确度作采用决定。",
+        "next_step": "以已取得同意的粤语访谈测试专名、转录遗漏及说话者标记。",
+        "detail": "访谈记录的价值取决于意思与说话者是否保留，而非只看支持语言数。香港团队可先用有英文品牌名及多人轮流发言的片段，逐句核对原声与转录。语音合成和语音转文字属不同工作，不能把两者的语言覆盖、价格或延迟数字混用。公开预览亦应保留在采购与交付文件中，避免客户误会已达固定服务保证。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+      "reviewed_at_hkt": "2026-12-28T07:11:09.000+08:00"
+    },
+    {
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "title_zh_hant": "Kimi K3.2 Flash進入產品，API與權重仍待開放",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体保留“上下文、图片、视频、权重”。产品端上线与API尚未开放必须同句区分；12小时为首次分批推出窗口，不是现时等待承诺，Pro更强的限定保留。",
+      "simplified_copy": {
+        "title": "Kimi K3.2 Flash进入产品，API与权重仍待开放",
+        "summary": "Moonshot于12月22日推出Kimi K3.2 Flash，支持1M上下文及原生图片、视频输入。",
+        "highlights": [
+          "Kimi网页、应用、Work及Code提供此模型，首次推出可需12小时。",
+          "公告指API及开放权重将稍后推出，K3.1 Pro仍较适合更高难度任务。"
+        ],
+        "why": "编辑推论：较小模型提供视频理解选项，影响教学片素材分析分工；制作团队可先在产品端评估，API自动化须等正式开放。",
+        "next_step": "抽取一段已授权教学片，比对镜头描述与遗漏，再决定Flash与Pro分工。",
+        "detail": "视频素材通常包含画面、字幕及操作次序，适合拆成可逐项验收的理解任务。评估时应用相同片段和问题比较结果，记录遗漏镜头及过度延伸的解释。不要把已公告的未来API价格当作已可购买的服务，亦不宜直接把产品中的使用体验换算成接入成本；权重及API仍须按实际开放状态另作采购决定。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+      "reviewed_at_hkt": "2026-12-28T07:10:57.000+08:00"
+    },
+    {
+      "url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+      "title_zh_hant": "Ling-3.3-flash開放權重，以程式碼處理互動設計",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“代码、交互式原型、可编辑海报”。保留约数、每token激活参数和1M上下文；官方演示不写成客户实绩，吞吐提升不转换为营销效率或ROI。",
+      "simplified_copy": {
+        "title": "Ling-3.3-flash开放权重，以代码处理互动设计",
+        "summary": "Ant Ling于12月26日发布Ling-3.3-flash，提供原生1M-token上下文及可下载权重。",
+        "highlights": [
+          "官方指约560B总参数，每token启用25B。",
+          "展示包括互动3D、动画及可编辑海报；示范机制不代表客户成效。"
+        ],
+        "why": "编辑推论：模型可输出互动场景代码，会改变活动原型交付；设计团队应以可编辑性及品牌元素保留度验收。",
+        "next_step": "用同一品牌版式制作互动原型，检查文字、版面与后续修改。",
+        "detail": "互动原型需要连同代码与素材一起交付，不能只以示范视频判断是否可用。营销制作可先选择已批准的版式，要求保留字体层级、标志比例及互动状态，再让另一位制作同事尝试修改。这是建议验收方法，并非本刊已完成测试；官方的吞吐量评测亦不能直接推算活动上线速度或人力节省。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+      "reviewed_at_hkt": "2026-12-28T07:11:02.000+08:00"
+    },
+    {
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "title_zh_hant": "GLM-5.4權重可下載，自建部署須核對授權",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“权重、部署、托管、模型即服务”。本期仅计可下载权重的新里程碑，原模型首次发布日期不改；授权条件不能简化成全部用户需审查或无限制商用。",
+      "simplified_copy": {
+        "title": "GLM-5.4权重可下载，自建部署须核对授权",
+        "summary": "Z.ai于12月23日上传GLM-5.4权重；这是部署方式的新进展，并非模型首次发布。",
+        "highlights": [
+          "模型卡列出SGLang、vLLM、TokenSpeed及Transformers部署框架。",
+          "授权对符合条件的大型模型即服务业务设Z.ai安全审查要求。"
+        ],
+        "why": "编辑推论：权重开放增加自建营销数据处理的选择；采购须比较基建与授权条件，再决定沿用托管服务或自建。",
+        "next_step": "先由技术与采购团队核对框架版本、硬件预算及实际业务授权分类。",
+        "detail": "权重可下载只是自建评估的起点，不能把模型卡列出的框架等同所有稳定版本即插即用。对处理品牌素材或客户数据的团队，应把运算容量、维护责任及数据访问控制放入同一预算。授权条款须按自身业务逐项阅读；一般内嵌功能与向第三方提供模型控制权的服务有区分，不宜用一句免费商用概括。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+      "reviewed_at_hkt": "2026-12-28T07:11:06.000+08:00"
+    },
+    {
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "title_zh_hant": "Hy4.1 flash開放權重，支援圖片與長上下文",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“代码库、权重、上下文、活跃参数”。12月24日为官方公开代码库里程碑；权重下载不等于公共API上线，Tencent Hy License不改写为MIT或无限制商用。",
+      "simplified_copy": {
+        "title": "Hy4.1 flash开放权重，支持图片与长上下文",
+        "summary": "Tencent在12月24日公开的Hy4.1 flash代码库提供原版及INT4权重链接。",
+        "highlights": [
+          "模型卡列约220B总参数、每token约12B活跃参数及1M上下文。",
+          "支持文字与图片输入、文字输出，采用Tencent Hy License。"
+        ],
+        "why": "编辑推论：开放权重增加内部素材分类的自建选项；技术团队须按图片处理、部署容量及授权条件决定是否评估。",
+        "next_step": "先核对官方部署容器及授权，再用少量已授权图片建立分类验收集。",
+        "detail": "模型参数与上下文容量不能单独证明素材分类适用。对品牌素材库，评估集应包含相似包装、细小标志及多语文字，逐项记录错误。自建亦需要确认部署版本与维护责任，不能把权重下载等同所有托管API已经提供。这是采用评估方向，并非已完成的产品试用或对特定硬件成本的承诺。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+      "reviewed_at_hkt": "2026-12-28T07:16:29.000+08:00"
+    },
+    {
+      "url": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539.html?type=ticker",
+      "title_zh_hant": "香港AI管治工作組納入未成年社交媒體風險審視",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“未成年人、社交媒体、AI治理”。正文“管治”保留香港政策语境，不把研究潜在立法措施翻译成已出台法规或年龄禁令；官方日期12月23日高于转载日期。",
+      "simplified_copy": {
+        "title": "香港AI管治工作组纳入未成年社交媒体风险审视",
+        "summary": "香港政府12月23日公布，跨部门工作组改称AI法律与管治工作组。",
+        "highlights": [
+          "新设未成年人士使用社交媒体专责小组举行首次会议。",
+          "将研究包括AI互动的风险及可能措施，并非已通过新的使用限制。"
+        ],
+        "why": "编辑推论：社交媒体与AI互动一并进入政策研究，会影响面向青少年的活动设计；品牌须盘点聊天互动及年龄相关数据流程。",
+        "next_step": "整理青少年活动的AI互动、年龄设置及数据收集清单，留意正式措施。",
+        "detail": "这是政策工作及风险研究的进展，不能写成香港已实施新的社交媒体年龄门槛。与未成年受众互动的品牌，可先盘点活动中的聊天入口、个人化内容及数据流向，确认哪些流程需要按日后正式方案调整。盘点是编辑建议，不代表政府已要求使用某种验证工具；实际合规决定仍须对照最终公布的规则。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+      "reviewed_at_hkt": "2026-12-28T07:20:01.000+08:00"
+    },
+    {
+      "url": "https://www.oktopost.com/press/oktopost-launches-ai-agents-for-b2b-marketing-teams/",
+      "title_zh_hant": "Oktopost把部落格轉成社交帖文，預設保留人手審批",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“博客、社交帖子、员工倡导、活动日志”。“全部客户”不能译成所有公众免费使用；人手审批默认开启，自动发布为可配置选项，员工自主分享及未证实ROI的限制保留。",
+      "simplified_copy": {
+        "title": "Oktopost把博客转成社交帖文，默认保留人手审批",
+        "summary": "Oktopost于12月22日向全部客户推出Blog to Post与Blog to Story两款预先建好的AI代理。",
+        "highlights": [
+          "前者按社交账户产生帖文；后者为员工倡议产生每平台1至5段建议消息。",
+          "人手审批默认开启，可为受信任来源另设自动发布，并保留活动记录。"
+        ],
+        "why": "编辑推论：新文章可同时启动品牌与员工内容流程，影响分发责任；社交团队应先设置来源、活动归属及审批人。",
+        "next_step": "选一个已批准博客来源，保留审批并核对帖文归因与活动标签。",
+        "detail": "同一内容流进入品牌账户与员工倡议，容易产生重复消息或不一致的归因。导入时可先以一篇文章检查各账户版本，确认链接、活动标签及审批责任，才考虑可信来源的自动发布设置。员工是否分享仍由本人控制；功能可用及公司引述不能代替实际触及、商机或收入成效的验证。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+      "reviewed_at_hkt": "2026-12-28T07:18:51.000+08:00"
+    },
+    {
+      "url": "https://blog.contactpigeon.com/menura-ai-image-artist/",
+      "title_zh_hant": "ContactPigeon把圖片生成與修改加入電郵製作流程",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“图片生成、素材库、电子邮件编辑器、合成”。本期为Image Artist的新更新，不把旧Campaign Composer再算一次；商品细节检查属建议，不声称已实测或提升转化率。",
+      "simplified_copy": {
+        "title": "ContactPigeon把图片生成与修改加入电子邮件制作流程",
+        "summary": "ContactPigeon于12月24日推出Menura AI Image Artist，在平台内加入对话式图片生成与修改。",
+        "highlights": [
+          "可从文字建立新图、修改既有图片或把两张图片合成。",
+          "入口包括首页、素材库及电子邮件编辑器，可继续用对话调整。"
+        ],
+        "why": "编辑推论：修图入口移到电子邮件编辑器，改变促销素材交接；团队可在同一草稿检查商品细节与文字留位，才批准发送。",
+        "next_step": "用一张已授权商品照测试背景替换与双图合成，逐项核对包装及标志。",
+        "detail": "在活动编辑器内修图，有助把版式与素材修改放在同一轮审阅。验收仍应聚焦商品本身，尤其包装文字、标志比例及合成后的光影是否一致。这些检查是采用建议，并非本刊已测试的结果。公告没有提供独立的电子邮件转化率证据，亦不应把较少工具切换直接写成已证实收入增长。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+      "reviewed_at_hkt": "2026-12-28T07:13:52.000+08:00"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "title_zh_hant": "ChatGPT dot可整理會議，先取得所有人同意",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“会议转录、电脑音频、行动事项、管理员”。保留macOS及合资格Business/Enterprise的分批开放范围；不出现参会者列表不等于免录音同意，笔记保存位置保留。",
+      "simplified_copy": {
+        "title": "ChatGPT dot可整理会议，先取得所有人同意",
+        "summary": "OpenAI于12月22日把dot会议转录逐步提供给合资格Business及Enterprise的macOS用户。",
+        "highlights": [
+          "需所有人同意，通过电脑音频工作，不以参加者身份加入会议。",
+          "停止录音后，笔记及行动事项存于ChatGPT Space；Enterprise管理员须先启用。"
+        ],
+        "why": "编辑推论：客户会议可接到后续交付草稿，改变简报跟进流程；客户团队须先核对录音同意、笔记权限与待办负责人。",
+        "next_step": "在全体同意的内部演练核对决定、日期及待办，再评估客户会议用途。",
+        "detail": "系统不以参加者出现，并不免除取得会议各方同意的需要。活动简报常包含未定案选项，应把笔记与原先议程及已批准简报核对，避免把讨论中的方向当成已批准工作。后续草稿亦应经客户负责人确认才交付；这是编辑建议的流程，并非本刊已用产品完成客户会议或验证转录准确度。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+      "reviewed_at_hkt": "2026-12-28T07:17:14.000+08:00"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+      "title_zh_hant": "Claude API可續接長回應，每次請求仍獨立計費",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“续接、服务器超时、请求、输入”。保留每次请求收费及旧输出重新计为输入的事实；beta头日期不是发布日期，不把续接改写为无限免费或所有停止均可恢复。",
+      "simplified_copy": {
+        "title": "Claude API可续接长回应，每次请求仍独立计费",
+        "summary": "Anthropic于12月22日推出Resumable Messages beta，让同一回应跨多次API请求完成。",
+        "highlights": [
+          "达输出上限、服务器超时或pause_turn时，可回传续接token。",
+          "SDK可限制续接次数；每次请求计费，先前输出再计作输入。"
+        ],
+        "why": "编辑推论：长篇市场研究可续接而不必另起回应，会改变报告生成的重试流程；工程团队须同时限制次数及预算。",
+        "next_step": "用一份长报告草稿验证续接、重复内容及总费用，设置最大续接次数。",
+        "detail": "长报告若在段落或工具调用中途停止，整合程序需要分辨真正完成与暂停。续接功能提供另一条处理路径，不能因此假设每种停止都会取得token。测试时应保存完整内容区块及请求记录，检查重新组合后有没有重复段落或缺失，再把每次续接的输入与输出费用合计，决定是否适合日常报告制作。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+      "reviewed_at_hkt": "2026-12-28T07:14:00.000+08:00"
+    },
+    {
+      "url": "https://claude.com/changelog/projects-can-message-each-other",
+      "title_zh_hant": "Claude項目可互傳訊息，首次連接須批准",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“项目、消息、单次批准、持续授权”。保留个人Pro/Max/Ultra beta范围，不把最新文档中组织设置扩写为首发全部企业可用；消息与跨项目读取文件不是同一权限。",
+      "simplified_copy": {
+        "title": "Claude项目可互传消息，首次连接须批准",
+        "summary": "Anthropic于12月22日在Pro、Max及Ultra推出项目互传消息beta。",
+        "highlights": [
+          "一个项目可向另一个用户自有项目传送问题或工作决定。",
+          "首次传送可选批准一次或持续批准，亦可在项目设置关闭。"
+        ],
+        "why": "编辑推论：活动网站与Newsletter项目能直接交接决定，会改变跨制作流程的传话方式；负责人应限定接收项目及持续授权。",
+        "next_step": "以测试项目传一项已批准活动规格，先用单次批准检查收件方与回复。",
+        "detail": "跨项目传话可以减少重贴规格的步骤，亦可能把尚未批准的决定带到另一份交付物。可先选择明确的活动规格测试，要求消息包含版本及来源，再检查接收项目的理解。持续批准应按需要开启；消息功能不应与全面读取另一项目的文件、记忆或指示混为一谈，两者的数据范围须分开确认。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+      "reviewed_at_hkt": "2026-12-28T07:13:56.000+08:00"
+    },
+    {
+      "url": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
+      "title_zh_hant": "Picsart Firegoat同步生成短片與聲音，提供Turbo版本",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“首尾帧、分辨率、音频参考、点数”。5至15秒在两份官方资料一致；有冲突的最高分辨率及参考数不写入事实，Turbo较少点数不等于广告ROI改善。",
+      "simplified_copy": {
+        "title": "Picsart Firegoat同步生成短片与声音，提供Turbo版本",
+        "summary": "Picsart于12月23日推出Firegoat 1.0及Turbo，可生成5至15秒有声短片。",
+        "highlights": [
+          "可使用文字、首尾画面或图片、视频及音频参考。",
+          "公司指Turbo耗用较少点数；生成前操作画面显示费用。"
+        ],
+        "why": "编辑推论：声画一并生成，影响产品揭示短片的试稿方式；制作团队应比较首尾画面保留度、声画对齐与修改成本。",
+        "next_step": "以已授权产品首尾画面比对两版本，保存生成点数与重做次数。",
+        "detail": "产品揭示短片需要准确呈现包装与最后定格，不能只看第一眼的动态效果。可以同一组首尾素材比较两版本，再核对品牌文字、对象形状及声画时间。官方不同页面的最高分辨率及参考文件数量有差异，本稿不采用这些上限；实际制作前应按操作画面选项与显示点数确认，亦不把较低生成点数等同已证实广告回报。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+      "reviewed_at_hkt": "2026-12-28T07:18:55.000+08:00"
+    },
+    {
+      "url": "https://claude.com/resources/articles/claude-3d-builds",
+      "title_zh_hant": "Claude 3D Builds把描述變成立體設計，仍屬beta",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“三维设计、草图、CAD文件、导出”。beta及个人方案范围保留；压力模拟属估算，不写成实物安全认证，制作商复核为建议而非已完成测试。",
+      "simplified_copy": {
+        "title": "Claude 3D Builds把描述变成立体设计，仍属beta",
+        "summary": "Anthropic于12月21日向Pro、Max及Ultra推出Claude 3D Builds beta。",
+        "highlights": [
+          "可从描述、照片、草图或CAD文件建立及修改3D设计。",
+          "可模拟并导出制作文件；承重或安全相关部件仍需实物测试。"
+        ],
+        "why": "编辑推论：活动道具可先做可修改原型，改变设计与制作商的交接；团队应核对尺寸、组装与修改后文件，再安排制作。",
+        "next_step": "以非承重展示道具试作，请制作商核对尺寸及组装文件。",
+        "detail": "立体预览能协助沟通外观，不能取代实物与制作条件的核对。活动道具团队可先用明确尺寸的展示件，测试从草图、修订到导出文件的交接，再请制作商检查材料与组装方法。模拟及压力测试只属估算，不应把画面中的通过结果当成安全证明；使用额度及修订次数亦应纳入制作预算。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+      "reviewed_at_hkt": "2026-12-28T07:16:33.000+08:00"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "title_zh_hant": "ChatGPT與Codex加入聲音生成，尚未提供API",
+      "review_scope": [
+        "title",
+        "summary",
+        "highlights",
+        "why",
+        "next_step",
+        "detail",
+        "dates",
+        "qualifiers"
+      ],
+      "simplified_editorial_note": "简体用“环境声、声音生成、音频输入、后期制作”。日期来自12月23日正式更新；付费方案、较高推理及额度保留，不能写成API可用或可编辑上传音轨。",
+      "simplified_copy": {
+        "title": "ChatGPT与Codex加入声音生成，尚未提供API",
+        "summary": "OpenAI于12月23日宣布，Codex及ChatGPT Work加入文字指示的声音生成。",
+        "highlights": [
+          "全球付费方案网页及桌面提供；ChatGPT须启用较高推理，并受额度限制。",
+          "可调整声音时间及音量；不支持API、声音克隆或音频文件输入。"
+        ],
+        "why": "编辑推论：原型可在制作环境内补环境声，会改变动画试片的声音交接；团队可先按时间点验收，再决定正式后期需求。",
+        "next_step": "替自有动画原型列出环境声时间表，核对音量、提示时间及使用额度。",
+        "detail": "在原型内加入环境声，能让客户较早理解节奏，仍须把试片与正式交付规格分开。声音验收可按时间表检查每个提示是否出现在正确画面，并确认后续修改是否影响其他段落。此功能从文字建立新声音，并非上传录音的修复工具；需要API接入或既有声轨处理的团队，应保留原来的后期安排。"
+      },
+      "decision": "approved_for_ai_assisted_localization",
+      "method": "AI-assisted same-assistant localization; no independent human proofreader.",
+      "reviewed_at_hkt": "2026-12-28T07:16:41.000+08:00"
+    }
+  ],
+  "reviewed_at_hkt": "2026-12-28T07:20:05+08:00"
+}
